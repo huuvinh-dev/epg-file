@@ -1,0 +1,1496 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="cubmu">
+  <channel id="TransTV.id@cubmu">
+    <display-name lang="id">Trans TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/80179c07-c157-4652-ac80-511c7147c192.jpg" />
+  </channel>
+  <channel id="Trans7.id@cubmu">
+    <display-name lang="id">Trans 7</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3c7dc353-e69a-4837-b183-68d18e84c217.jpg" />
+  </channel>
+  <channel id="CNNIndonesia.id@cubmu">
+    <display-name lang="id">CNN Indonesia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/93ff736a-e106-4218-b043-2ee05cecd91a.jpg" />
+  </channel>
+  <channel id="CNBCIndonesia.id@cubmu">
+    <display-name lang="id">CNBC Indonesia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/ea2f3817-add8-44b7-b222-664cacd221ca.jpg" />
+  </channel>
+  <channel id="MetroTV.id@cubmu">
+    <display-name lang="id">Metro TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/cfc9d256-0421-447e-9aae-431db3de77c3.png" />
+  </channel>
+  <channel id="tvOne.id@cubmu">
+    <display-name lang="id">TVOne</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/930c8097-dc6b-4161-b414-d7a70b0b8b98.png" />
+  </channel>
+  <channel id="SCTV.id@cubmu">
+    <display-name lang="id">SCTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3277a6c8-1294-418c-920b-575e598f0804.png" />
+  </channel>
+  <channel id="Indosiar.id@cubmu">
+    <display-name lang="id">Indosiar</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2b5324cd-4e2b-4bf3-9d83-eba44af6dd0f.png" />
+  </channel>
+  <channel id="RCTI.id@cubmu">
+    <display-name lang="id">RCTI</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/15c10f90-4304-4410-a418-67891b5c185d.png" />
+  </channel>
+  <channel id="GTV.id@cubmu">
+    <display-name lang="id">GTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/419ddbb6-dc83-4e1a-89e6-13c6c9422577.png" />
+  </channel>
+  <channel id="JakTV.id@cubmu">
+    <display-name lang="id">JakTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/912d53a1-8222-40e0-8e97-affb43129850.jpg" />
+  </channel>
+  <channel id="BTV.id@cubmu">
+    <display-name lang="id">BTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e1d6bd56-4209-4337-b0f7-553fb6fdec9a.png" />
+  </channel>
+  <channel id="KompasTV.id@cubmu">
+    <display-name lang="id">Kompas TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f0771c7b-d473-4fa4-ad0f-cdffd4bc0ac5.jpg" />
+  </channel>
+  <channel id="MDTV.id@cubmu">
+    <display-name lang="id">MDTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/b717b7b9-4dab-4e80-8221-9bd42d3f26f1.png" />
+  </channel>
+  <channel id="RajawaliTV.id@cubmu">
+    <display-name lang="id">RTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f4bd6cd9-d8a5-4f42-8dce-7f332ec55940.jpg" />
+  </channel>
+  <channel id="MNCTV.id@cubmu">
+    <display-name lang="id">MNC TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/788c4e9e-363d-47f7-9ef5-6ee1d9dd2619.png" />
+  </channel>
+  <channel id="TVRI.id@cubmu">
+    <display-name lang="id">TVRI</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6e55c83f-b399-4884-8b57-273acb663344.png" />
+  </channel>
+  <channel id="ANTV.id@cubmu">
+    <display-name lang="id">ANTV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/0a26e9fb-75fd-4470-952c-7e344610960e.png" />
+  </channel>
+  <channel id="JTV.id@cubmu">
+    <display-name lang="id">jtv</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/52d0d978-6550-4935-9899-aa78db628fff.png" />
+  </channel>
+  <channel id="BeritaSatu.id@cubmu">
+    <display-name lang="id">Berita Satu</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/c2f01ed0-b8ba-45ae-8b44-dc09e69aaaa9.png" />
+  </channel>
+  <channel id="GarudaTV.id@cubmu">
+    <display-name lang="id">Garuda TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dc7d7072-39d4-4978-bc34-4e7654fe4469.jpg" />
+  </channel>
+  <channel id="tvNMoviesAsia.id@cubmu">
+    <display-name lang="id">tvN MOVIES</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/075daf54-e65a-41f2-aae9-ba30a4fcb1df.png" />
+  </channel>
+  <channel id="CelestialMoviesIndonesia.id@cubmu">
+    <display-name lang="id">Celestial Movies</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/771a5b11-05b8-47aa-8ef4-a16abd32ad4e.jpg" />
+  </channel>
+  <channel id="BioskopIndonesia.id@cubmu">
+    <display-name lang="id">Bioskop Indonesia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e3276355-306c-4ed8-8f06-725bcc8247c1.png" />
+  </channel>
+  <channel id="Thrill.id@cubmu">
+    <display-name lang="id">Thrill</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/1d42a257-9bca-473c-b7d4-f766e9e9043a.jpg" />
+  </channel>
+  <channel id="MoviesNews.id@cubmu">
+    <display-name lang="id">Movies News</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/8c6fb1a8-44f6-4d20-9093-fb4bb93bc5cd.jpg" />
+  </channel>
+  <channel id="CartoonTVPremium.id@cubmu">
+    <display-name lang="id">Cartoon TV Premium</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6e735e2f-e7db-47ec-b13b-23d3a0342124.jpg" />
+  </channel>
+  <channel id="CartoonTV.id@cubmu">
+    <display-name lang="id">Cartoon TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9e422d53-5c00-49ea-8422-e2a3f1e03f70.jpg" />
+  </channel>
+  <channel id="DuniaAnak.id@cubmu">
+    <display-name lang="id">Dunia Anak</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/76e39ba2-62b9-4f96-90ae-3de803edb400.png" />
+  </channel>
+  <channel id="CartoonTVClassic.id@cubmu">
+    <display-name lang="id">Cartoon TV Classic</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/87c43b67-b234-41a8-b188-ae6b498a40b4.jpg" />
+  </channel>
+  <channel id="Knowledge+.id@cubmu">
+    <display-name lang="id">Knowledge+</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/96641a38-47bd-479c-8e6d-efa73e7f618d.jpg" />
+  </channel>
+  <channel id="CGTNDocumentary.id@cubmu">
+    <display-name lang="id">CGTN Documentary</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/7cbb5733-87c4-43c5-afa8-ab01c2075132.jpg" />
+  </channel>
+  <channel id="tvNAsia.id@cubmu">
+    <display-name lang="id">tvN</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e43d0bda-6951-430d-bda0-344a1563295f.png" />
+  </channel>
+  <channel id="K+.id@cubmu">
+    <display-name lang="id">K+</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e8760c1b-231f-4ee0-ae34-953e2766d061.jpg" />
+  </channel>
+  <channel id="NHKWorldPremium.id@cubmu">
+    <display-name lang="id">NHK World Premium</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9edbe0b9-984f-4e57-8746-44007e64d4dd.png" />
+  </channel>
+  <channel id="ChannelJowo.id@cubmu">
+    <display-name lang="id">Channel Jowo</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/64efefa1-5f19-47e4-ac3d-7a871b590a23.jpg" />
+  </channel>
+  <channel id="nsert.id@cubmu">
+    <display-name lang="id">!nsert</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9c5d7ed9-28c5-4c82-9ccc-ad99173e3360.png" />
+  </channel>
+  <channel id="DuniaLain.id@cubmu">
+    <display-name lang="id">Dunia Lain</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/36a196c6-7aa6-4a92-8f1a-aa91b8c5e74b.png" />
+  </channel>
+  <channel id="CCTV4Asia.cn@cubmu">
+    <display-name lang="id">CCTV4</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/934d3d55-c1c5-4570-afc4-428e0bf0c86d.png" />
+  </channel>
+  <channel id="TV5MondeAsia.fr@cubmu">
+    <display-name lang="id">TV5 Monde</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/fb33f9d0-75ea-409d-8898-9d8111c4211c.png" />
+  </channel>
+  <channel id="OneTV.in@cubmu">
+    <display-name lang="id">One TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/1b5b6dab-c6e7-4109-8813-273c05910c53.jpg" />
+  </channel>
+  <channel id="TravelTV.id@cubmu">
+    <display-name lang="id">Travel TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9a3142d7-c566-476f-b6f8-d0d7350b2733.jpg" />
+  </channel>
+  <channel id="EatNGo.id@cubmu">
+    <display-name lang="id">Eat N Go</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/96eaf2cb-49fd-4710-b3bf-1d3b6833a1d5.png" />
+  </channel>
+  <channel id="FashionTV.id@cubmu">
+    <display-name lang="id">Fashion TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/edc764c8-f879-4c80-aa9e-b7ba8bff73f7.jpg" />
+  </channel>
+  <channel id="CookingTV.id@cubmu">
+    <display-name lang="id">Cooking TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3afdd138-2f44-4825-9917-7615972095c1.jpg" />
+  </channel>
+  <channel id="GamingTV.id@cubmu">
+    <display-name lang="id">Gaming TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dcbc4bc6-19c3-4719-9ee7-587aa3edffea.jpg" />
+  </channel>
+  <channel id="DensFoodChannel.id@cubmu">
+    <display-name lang="id">DENS Food Channel</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2dbb1a79-69ac-4b91-9e9a-1d42e79963b5.jpg" />
+  </channel>
+  <channel id="DensPlay.id@cubmu">
+    <display-name lang="id">DENS Play Channel</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/2e8b912a-015c-41c4-97bf-ea248c0b35e0.jpg" />
+  </channel>
+  <channel id="SuperyachtTV.id@cubmu">
+    <display-name lang="id">Superyacht TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/eaa4d0a4-af9f-4fc6-96a7-5d9427a9d41a.jpg" />
+  </channel>
+  <channel id="DensShowBiz.id@cubmu">
+    <display-name lang="id">DENS Show Bizz</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/a06f0dd7-751f-442a-98bc-e6cad4b4f18d.jpg" />
+  </channel>
+  <channel id="MusikIndonesia.id@cubmu">
+    <display-name lang="id">Musik Indonesia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/5532f74e-07ee-4a70-b7d4-b5233778381d.png" />
+  </channel>
+  <channel id="SongTV.id@cubmu">
+    <display-name lang="id">Song TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3974fd33-9c3a-44b2-acdb-66c90f9492e5.jpg" />
+  </channel>
+  <channel id="ABCAustralia.id@cubmu">
+    <display-name lang="id">ABC Australia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6053f9d9-32f3-4edd-b721-1c2254e63d6d.png" />
+  </channel>
+  <channel id="ChannelNewsAsia.id@cubmu">
+    <display-name lang="id">Channel NewsAsia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/10dc34b0-674b-42fe-901f-d75a45de415a.png" />
+  </channel>
+  <channel id="CNBCAsia.id@cubmu">
+    <display-name lang="id">CNBC Asia</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/dc57da9a-b87b-4145-b2ac-fead00387d1e.jpg" />
+  </channel>
+  <channel id="AlJazeera.id@cubmu">
+    <display-name lang="id">Al Jazeera</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/120d8d56-bd33-442d-b3c1-9c7581e5d18a.png" />
+  </channel>
+  <channel id="Euronews.id@cubmu">
+    <display-name lang="id">Euronews</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/6103dc48-c4c7-4d33-8105-01de2d3cca44.png" />
+  </channel>
+  <channel id="France24.id@cubmu">
+    <display-name lang="id">France 24</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/3888cfeb-554b-4ae9-81f6-2e44a707f2b1.png" />
+  </channel>
+  <channel id="CGTN.id@cubmu">
+    <display-name lang="id">CGTN</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/b222c8a2-83eb-40d4-a716-ead1379d7b9e.jpg" />
+  </channel>
+  <channel id="RussiaToday.id@cubmu">
+    <display-name lang="id">Russia Today</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/423c22b4-75af-470c-92b9-0ce3406c8f75.jpg" />
+  </channel>
+  <channel id="Arirang.id@cubmu">
+    <display-name lang="id">Arirang</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/0d652a6e-a7c8-4561-8ea8-c9f37acfd9a4.png" />
+  </channel>
+  <channel id="WionTV.id@cubmu">
+    <display-name lang="id">Wion TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/7f7b868a-ce07-46c1-bd1d-fa1ec36dc8f1.png" />
+  </channel>
+  <channel id="AlQuranAlKareem.id@cubmu">
+    <display-name lang="id">Al Quran Al Kareem</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/aa008aca-68fe-4efe-9918-2fd4c6b97884.png" />
+  </channel>
+  <channel id="TVMu.id@cubmu">
+    <display-name lang="id">tvMU</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/1b908432-e3a7-4d39-ba32-1acc69966989.jpg" />
+  </channel>
+  <channel id="TV9Nusantara.id@cubmu">
+    <display-name lang="id">TV9</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/8f63ea40-deea-4756-b93a-d19a9a3dbe2a.jpg" />
+  </channel>
+  <channel id="NabawiTV.id@cubmu">
+    <display-name lang="id">Nabawi TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/9e6c3b4e-129e-4fcb-963e-957098927079.jpg" />
+  </channel>
+  <channel id="DayStar.id@cubmu">
+    <display-name lang="id">DayStar</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/84b254cf-472f-47ab-9ddb-29d2114f180c.jpg" />
+  </channel>
+  <channel id="DAAITV.id@cubmu">
+    <display-name lang="id">DAAI TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/706612c8-0d26-483e-b2fd-6baf2dec262b.jpg" />
+  </channel>
+  <channel id="HopeChannel.id@cubmu">
+    <display-name lang="id">Hope Channel</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/56c72279-6125-4b52-8460-9fe65b7905fc.png" />
+  </channel>
+  <channel id="PijarTV.id@cubmu">
+    <display-name lang="id">Pijar TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/d721bd65-1913-45a9-925a-f13b1c831d52.jpg" />
+  </channel>
+  <channel id="Khazanah.id@cubmu">
+    <display-name lang="id">Khazanah</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/a445911e-df40-413d-b4d5-59cff4b342cc.png" />
+  </channel>
+  <channel id="TVRISport.id@cubmu">
+    <display-name lang="id">TVRI Sport</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/0be1fcc1-0579-4332-ab7f-9f45e989fb85.png" />
+  </channel>
+  <channel id="GolfPlusID.id@cubmu">
+    <display-name lang="id">Golf Plus ID</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/e5009dc7-2cae-4c8a-aa38-36bc224f7b8b.jpg" />
+  </channel>
+  <channel id="FootballTV.id@cubmu">
+    <display-name lang="id">Football TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/df2bdc3d-9bc6-43ca-a4e6-2002d47fdac1.jpg" />
+  </channel>
+  <channel id="SportsTV.id@cubmu">
+    <display-name lang="id">Sports TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/f974ea07-54bf-4463-854a-fbbe51a70cc3.jpg" />
+  </channel>
+  <channel id="XtremSports.id@cubmu">
+    <display-name lang="id">Xtrem Sports</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/17f217c6-7009-45de-a54e-e7b15fa5f061.jpg" />
+  </channel>
+  <channel id="SpeedTV.id@cubmu">
+    <display-name lang="id">Speed TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/8e4b7fc8-624a-4d99-ae7c-a75ed13ede9a.jpg" />
+  </channel>
+  <channel id="FightTVPremium.id@cubmu">
+    <display-name lang="id">Fight TV Premium</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/65030d16-c4fc-4c89-9b03-1b809797964f.jpg" />
+  </channel>
+  <channel id="PSJTV.id@cubmu">
+    <display-name lang="id">PSJ TV</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/310a7a17-0149-4623-b375-5fa1a47f2484.jpg" />
+  </channel>
+  <channel id="LigaSentraID.id@cubmu">
+    <display-name lang="id">Liga Sentra ID</display-name>
+    <icon src="https://servicebuss.transvision.co.id/hospitality/v1/files/channel_image/7cee0423-16d7-4797-85b4-21ffb25a476b.jpg" />
+  </channel>
+  <programme channel="TransTV.id@cubmu" start="20261205002000 +0700" stop="20261205015000 +0700">
+    <title lang="id">CNN Indonesia Prime News</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205015000 +0700" stop="20261205025000 +0700">
+    <title lang="id">Berchandya</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205025000 +0700" stop="20261205043000 +0700">
+    <title lang="id">Bo Bo Ho</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205043000 +0700" stop="20261205050000 +0700">
+    <title lang="id">Perjalanan Tiga Wanita</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205050000 +0700" stop="20261205063000 +0700">
+    <title lang="id">Islam Itu Indah</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205063000 +0700" stop="20261205073000 +0700">
+    <title lang="id">Insert Pagi</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205073000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Kajian Hati</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205090000 +0700" stop="20261205100000 +0700">
+    <title lang="id">Arjuna Mencari Cinta</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205100000 +0700" stop="20261205113000 +0700">
+    <title lang="id">Ambyar In Weekend</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205113000 +0700" stop="20261205123000 +0700">
+    <title lang="id">Insert</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205123000 +0700" stop="20261205133000 +0700">
+    <title lang="id">The Little Talkchow</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205133000 +0700" stop="20261205140000 +0700">
+    <title lang="id">Masak Anti Ribet</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205140000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Brownis On The Weekend</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205150000 +0700" stop="20261205160000 +0700">
+    <title lang="id">Insert Investigasi</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205160000 +0700" stop="20261205170000 +0700">
+    <title lang="id">Sehari Jadi Ratu</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205170000 +0700" stop="20261205180000 +0700">
+    <title lang="id">Bikin Laper</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205180000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Insert Story</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205190000 +0700" stop="20261205200000 +0700">
+    <title lang="id">Kejora Show</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205200000 +0700" stop="20261205220000 +0700">
+    <title lang="id">Bioskop TransTV</title>
+  </programme>
+  <programme channel="TransTV.id@cubmu" start="20261205220000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Bioskop TransTV</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205001500 +0700" stop="20261205004500 +0700">
+    <title lang="id">Redaksi Malam</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205004500 +0700" stop="20261205013000 +0700">
+    <title lang="id">Sport7</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205013000 +0700" stop="20261205020000 +0700">
+    <title lang="id">Best Fishing</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205020000 +0700" stop="20261205023000 +0700">
+    <title lang="id">Dracin</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205023000 +0700" stop="20261205031500 +0700">
+    <title lang="id">On The Spot</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205031500 +0700" stop="20261205040000 +0700">
+    <title lang="id">LOL Comediha!</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205040000 +0700" stop="20261205044500 +0700">
+    <title lang="id">Apa Kata Dunia</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205044500 +0700" stop="20261205053000 +0700">
+    <title lang="id">Pesantrend</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205053000 +0700" stop="20261205063000 +0700">
+    <title lang="id">Redaksi Pagi Akhir Pekan</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205063000 +0700" stop="20261205073000 +0700">
+    <title lang="id">Spotlite</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205073000 +0700" stop="20261205083000 +0700">
+    <title lang="id">Selebrita Pagi On The Weekend</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205083000 +0700" stop="20261205091500 +0700">
+    <title lang="id">Bikin Seneng</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205091500 +0700" stop="20261205101500 +0700">
+    <title lang="id">Heits Abis</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205101500 +0700" stop="20261205111500 +0700">
+    <title lang="id">Obrolan Tiap Waktu</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205111500 +0700" stop="20261205120000 +0700">
+    <title lang="id">Enaknya Mantul</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205120000 +0700" stop="20261205124500 +0700">
+    <title lang="id">Jejak Petualangan</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205124500 +0700" stop="20261205133000 +0700">
+    <title lang="id">The Explorer</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205133000 +0700" stop="20261205141500 +0700">
+    <title lang="id">Mancing Mania Strike Back</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205141500 +0700" stop="20261205151500 +0700">
+    <title lang="id">Redaksi Akhir Pekan</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205151500 +0700" stop="20261205160000 +0700">
+    <title lang="id">Cuan Bos</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205160000 +0700" stop="20261205170000 +0700">
+    <title lang="id">Makan Receh</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205170000 +0700" stop="20261205180000 +0700">
+    <title lang="id">Selebrita on The Weekend</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205180000 +0700" stop="20261205183000 +0700">
+    <title lang="id">Legenda Bertuah</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205183000 +0700" stop="20261205191500 +0700">
+    <title lang="id">Secret Story</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205191500 +0700" stop="20261205200000 +0700">
+    <title lang="id">POV - Pasti Obrolan Viral</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205200000 +0700" stop="20261205213000 +0700">
+    <title lang="id">Arisan</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205213000 +0700" stop="20261205224500 +0700">
+    <title lang="id">BTS</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205224500 +0700" stop="20261205233000 +0700">
+    <title lang="id">The Police</title>
+  </programme>
+  <programme channel="Trans7.id@cubmu" start="20261205233000 +0700" stop="20261206011500 +0700">
+    <title lang="id">Theater</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205001500 +0700" stop="20261205004500 +0700">
+    <title lang="id">Redaksi Malam</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205004500 +0700" stop="20261205020000 +0700">
+    <title lang="id">CNN Indonesia News Hour</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205020000 +0700" stop="20261205031500 +0700">
+    <title lang="id">CNN Indonesia Newsroom</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205031500 +0700" stop="20261205034500 +0700">
+    <title lang="id">Redaksi Malam</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205034500 +0700" stop="20261205041500 +0700">
+    <title lang="id">CNN Indonesia News Update</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205041500 +0700" stop="20261205044500 +0700">
+    <title lang="id">Redaksi</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205044500 +0700" stop="20261205053000 +0700">
+    <title lang="id">Gapai Kemuliaan</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205053000 +0700" stop="20261205063000 +0700">
+    <title lang="id">Redaksi Pagi Akhir Pekan</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205063000 +0700" stop="20261205073000 +0700">
+    <title lang="id">CNN Indonesia New Day</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205073000 +0700" stop="20261205083000 +0700">
+    <title lang="id">Good Morning</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205083000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Redaksi Pagi Akhir Pekan</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205090000 +0700" stop="20261205093000 +0700">
+    <title lang="id">Lacak Kriminal</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205093000 +0700" stop="20261205100000 +0700">
+    <title lang="id">CNN Indonesia Today</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205100000 +0700" stop="20261205103000 +0700">
+    <title lang="id">CNN Indonesia New Day</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205103000 +0700" stop="20261205110000 +0700">
+    <title lang="id">CNN Indonesia Health</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205110000 +0700" stop="20261205123000 +0700">
+    <title lang="id">CNN Indonesia News Hour</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205123000 +0700" stop="20261205130000 +0700">
+    <title lang="id">CNN Indonesia Sports</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205130000 +0700" stop="20261205140000 +0700">
+    <title lang="id">Insight With Desi Anwar</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205140000 +0700" stop="20261205141500 +0700">
+    <title lang="id">CNN Indonesia Today</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205141500 +0700" stop="20261205151500 +0700">
+    <title lang="id">Redaksi Akhir Pekan</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205151500 +0700" stop="20261205160000 +0700">
+    <title lang="id">Lacak Kriminal</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205160000 +0700" stop="20261205181500 +0700">
+    <title lang="id">CNN Indonesia Newsroom</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205181500 +0700" stop="20261205190000 +0700">
+    <title lang="id">Redaksi Akhir Pekan</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205190000 +0700" stop="20261205203000 +0700">
+    <title lang="id">Prime News</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205203000 +0700" stop="20261205210000 +0700">
+    <title lang="id">Redaksi Malam</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205210000 +0700" stop="20261205213000 +0700">
+    <title lang="id">Lacak Kriminal</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205213000 +0700" stop="20261205220000 +0700">
+    <title lang="id">CNN Indonesia Drive</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205220000 +0700" stop="20261205224500 +0700">
+    <title lang="id">Redaksi Akhir Pekan</title>
+  </programme>
+  <programme channel="CNNIndonesia.id@cubmu" start="20261205224500 +0700" stop="20261206001500 +0700">
+    <title lang="id">Prime News</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205000000 +0700" stop="20261205020000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205020000 +0700" stop="20261205030000 +0700">
+    <title lang="id">A Minute Insight</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205030000 +0700" stop="20261205033000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205033000 +0700" stop="20261205040000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205040000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Closing Bell</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205060000 +0700" stop="20261205073000 +0700">
+    <title lang="id">Evening Up</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205073000 +0700" stop="20261205080000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205080000 +0700" stop="20261205100000 +0700">
+    <title lang="id">Squawk Box</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205100000 +0700" stop="20261205103000 +0700">
+    <title lang="id">Tech A Look</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205103000 +0700" stop="20261205110000 +0700">
+    <title lang="id">Tech A Look</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205110000 +0700" stop="20261205113000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205113000 +0700" stop="20261205120000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205120000 +0700" stop="20261205140000 +0700">
+    <title lang="id">Sharia Money: BPR Syariah Awards 2026</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205140000 +0700" stop="20261205143000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205143000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205150000 +0700" stop="20261205170000 +0700">
+    <title lang="id">Closing Bell</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205170000 +0700" stop="20261205183000 +0700">
+    <title lang="id">Evening Up</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205183000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205190000 +0700" stop="20261205193000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205193000 +0700" stop="20261205200000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205200000 +0700" stop="20261205203000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205203000 +0700" stop="20261205210000 +0700">
+    <title lang="id">Big Stories Of The Week</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205210000 +0700" stop="20261205213000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205213000 +0700" stop="20261205220000 +0700">
+    <title lang="id">Number's Bite</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205220000 +0700" stop="20261205223000 +0700">
+    <title lang="id">Number's Bite</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205223000 +0700" stop="20261205230000 +0700">
+    <title lang="id">Number's Bite</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205230000 +0700" stop="20261205233000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="CNBCIndonesia.id@cubmu" start="20261205233000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Cuap Cuap Cuan</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205003000 +0700" stop="20261205014500 +0700">
+    <title lang="id">FTV Utama</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205014500 +0700" stop="20261205030000 +0700">
+    <title lang="id">Sinema Malam</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205030000 +0700" stop="20261205040000 +0700">
+    <title lang="id">Sinema Dini Hari</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205040000 +0700" stop="20261205043000 +0700">
+    <title lang="id">Barakallah</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205043000 +0700" stop="20261205050000 +0700">
+    <title lang="id">Buser</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205050000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Liputan 6 Pagi - Live</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205060000 +0700" stop="20261205070000 +0700">
+    <title lang="id">Halo Selebriti</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205070000 +0700" stop="20261205080000 +0700">
+    <title lang="id">Pop Up !</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205080000 +0700" stop="20261205100000 +0700">
+    <title lang="id">FTV Pagi Spesial</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205100000 +0700" stop="20261205120000 +0700">
+    <title lang="id">FTV Pagi</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205120000 +0700" stop="20261205123000 +0700">
+    <title lang="id">Liputan 6 Siang - Live</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205123000 +0700" stop="20261205141500 +0700">
+    <title lang="id">Samudra Cinta</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205141500 +0700" stop="20261205171500 +0700">
+    <title lang="id">Karnaval SCTV - Live</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205171500 +0700" stop="20261205193000 +0700">
+    <title lang="id">Cinta Seluas Samudra</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205193000 +0700" stop="20261205211500 +0700">
+    <title lang="id">Wajah Cinta Yang Lain</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205211500 +0700" stop="20261205230000 +0700">
+    <title lang="id">Kesetiaan</title>
+  </programme>
+  <programme channel="SCTV.id@cubmu" start="20261205230000 +0700" stop="20261206003000 +0700">
+    <title lang="id">FTV Primetime</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205010000 +0700" stop="20261205030000 +0700">
+    <title lang="id">Mega Film Asia: Viral Factor</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205030000 +0700" stop="20261205043000 +0700">
+    <title lang="id">Mega Film Asia: Rich And Famous</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205043000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Fokus Pagi</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205060000 +0700" stop="20261205070000 +0700">
+    <title lang="id">Merangkai Kisah Indah</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205070000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Kisah Nyata Pagi</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205090000 +0700" stop="20261205100000 +0700">
+    <title lang="id">Best Kiss</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205100000 +0700" stop="20261205103000 +0700">
+    <title lang="id">Patroli Siang</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205103000 +0700" stop="20261205110000 +0700">
+    <title lang="id">Fokus Siang</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205110000 +0700" stop="20261205130000 +0700">
+    <title lang="id">Kisah Nyata Siang</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205130000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Kisah Nyata Sore Spesial</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205150000 +0700" stop="20261205173000 +0700">
+    <title lang="id">BRI Super League 2026/27</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205173000 +0700" stop="20261205183000 +0700">
+    <title lang="id">Merangkai Kisah Indah</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205183000 +0700" stop="20261205210000 +0700">
+    <title lang="id">BRI Super League 2026/27</title>
+  </programme>
+  <programme channel="Indosiar.id@cubmu" start="20261205210000 +0700" stop="20261206010000 +0700">
+    <title lang="id">D'Academy 8 - Best Of Top 8 Result Malam Kedua</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205000100 +0700" stop="20261205021500 +0700">
+    <title lang="id">Jangan Bercerai Bunda</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205021500 +0700" stop="20261205043000 +0700">
+    <title lang="id">RCTI Sport</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205043000 +0700" stop="20261205054500 +0700">
+    <title lang="id">Anak Jalanan</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205054500 +0700" stop="20261205080000 +0700">
+    <title lang="id">Semangat Pagi Upin &amp; Ipin</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205080000 +0700" stop="20261205101500 +0700">
+    <title lang="id">Entong</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205101500 +0700" stop="20261205104500 +0700">
+    <title lang="id">Titus The Detective</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205104500 +0700" stop="20261205120000 +0700">
+    <title lang="id">Terbaik Itu Kamu Serazi</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205120000 +0700" stop="20261205163000 +0700">
+    <title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205163000 +0700" stop="20261205173000 +0700">
+    <title lang="id">Oke Chef</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205173000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Tertulis Untuk Kita</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205190000 +0700" stop="20261205203000 +0700">
+    <title lang="id">Terikat Janji</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205203000 +0700" stop="20261205220000 +0700">
+    <title lang="id">Terbaik Itu Kamu</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205220000 +0700" stop="20261205230000 +0700">
+    <title lang="id">Microdrama+</title>
+  </programme>
+  <programme channel="RCTI.id@cubmu" start="20261205230000 +0700" stop="20261206000100 +0700">
+    <title lang="id">Layar Drama RCTI</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205000000 +0700" stop="20261205013000 +0700">
+    <title lang="id">Sinema Spesial - Western</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205013000 +0700" stop="20261205020000 +0700">
+    <title lang="id">Mr Bean</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205020000 +0700" stop="20261205021500 +0700">
+    <title lang="id">Total Football: Highlight</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205021500 +0700" stop="20261205043000 +0700">
+    <title lang="id">Serie A Liga Italia</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205043000 +0700" stop="20261205051500 +0700">
+    <title lang="id">Total Football: Inside</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205051500 +0700" stop="20261205060000 +0700">
+    <title lang="id">Bikin Mewek</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205060000 +0700" stop="20261205093000 +0700">
+    <title lang="id">Mega Bollywood</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205093000 +0700" stop="20261205130000 +0700">
+    <title lang="id">Mega Bollywood</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205130000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Jhanak</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205150000 +0700" stop="20261205173000 +0700">
+    <title lang="id">Sayali</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205173000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Sinema Laga Klasik</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205190000 +0700" stop="20261205201500 +0700">
+    <title lang="id">Pursuit Of Jade</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205201500 +0700" stop="20261205220000 +0700">
+    <title lang="id">Alas Roban</title>
+  </programme>
+  <programme channel="ANTV.id@cubmu" start="20261205220000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Mega Hollywood</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205001500 +0700" stop="20261205020500 +0700">
+    <title lang="id">Confession - 2022</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205020500 +0700" stop="20261205034500 +0700">
+    <title lang="id">Sleep</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205034500 +0700" stop="20261205053500 +0700">
+    <title lang="id">Secret: Untold Melody</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205053500 +0700" stop="20261205073000 +0700">
+    <title lang="id">Pilot</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205073000 +0700" stop="20261205093000 +0700">
+    <title lang="id">The King's Warden</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205093000 +0700" stop="20261205112500 +0700">
+    <title lang="id">The Girl On A Bulldozer</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205112500 +0700" stop="20261205132000 +0700">
+    <title lang="id">4PM</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205132000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Dragon Inn Part 1: The City Of Sadness</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205150000 +0700" stop="20261205170500 +0700">
+    <title lang="id">The Night Owl</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205170500 +0700" stop="20261205190000 +0700">
+    <title lang="id">Pipeline</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205190000 +0700" stop="20261205210000 +0700">
+    <title lang="id">I, The Executioner</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205210000 +0700" stop="20261205224500 +0700">
+    <title lang="id">Number One</title>
+  </programme>
+  <programme channel="tvNMoviesAsia.id@cubmu" start="20261205224500 +0700" stop="20261206004000 +0700">
+    <title lang="id">The Bad Guys: Reign Of Chaos</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205012000 +0700" stop="20261205031000 +0700">
+    <title lang="id">The Accidental Spy</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205031000 +0700" stop="20261205044500 +0700">
+    <title lang="id">Never Leave</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205044500 +0700" stop="20261205063000 +0700">
+    <title lang="id">The White Storm 2: Drug Lords</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205063000 +0700" stop="20261205082000 +0700">
+    <title lang="id">Whisper of Silent Body</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205082000 +0700" stop="20261205101500 +0700">
+    <title lang="id">The Lost Bladesman</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205101500 +0700" stop="20261205115000 +0700">
+    <title lang="id">Cop Shop Babes</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205115000 +0700" stop="20261205131500 +0700">
+    <title lang="id">Hidden Heroine</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205131500 +0700" stop="20261205145500 +0700">
+    <title lang="id">Mr. Possessed</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205145500 +0700" stop="20261205163000 +0700">
+    <title lang="id">Love Punch</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205163000 +0700" stop="20261205181000 +0700">
+    <title lang="id">Hong Kong Playboys</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205181000 +0700" stop="20261205200000 +0700">
+    <title lang="id">Lifeline</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205200000 +0700" stop="20261205212000 +0700">
+    <title lang="id">Furious Attack</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205212000 +0700" stop="20261205225500 +0700">
+    <title lang="id">Fight Back to School III</title>
+  </programme>
+  <programme channel="CelestialMoviesIndonesia.id@cubmu" start="20261205225500 +0700" stop="20261206003000 +0700">
+    <title lang="id">Mid-night Two</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205000000 +0700" stop="20261205013000 +0700">
+    <title lang="id">Ketukan Yang Mengancam</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205013000 +0700" stop="20261205030000 +0700">
+    <title lang="id">Misteri Di Rusun 313</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205030000 +0700" stop="20261205043000 +0700">
+    <title lang="id">Toko Kr. Amat: Teko 1001 Malam</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205043000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Kasih Tak Santai</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205060000 +0700" stop="20261205073000 +0700">
+    <title lang="id">Saka Si Manusia Ikan</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205073000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Misteri Ronggeng Sawah</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205090000 +0700" stop="20261205103000 +0700">
+    <title lang="id">Kalau Lupa Jangan Cinta</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205103000 +0700" stop="20261205120000 +0700">
+    <title lang="id">Bodyguard Cantik Si Badut</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205120000 +0700" stop="20261205133000 +0700">
+    <title lang="id">Bangkitnya Rawa Rontek</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205133000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Cinta Lutung Kasarung</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205150000 +0700" stop="20261205163000 +0700">
+    <title lang="id">Salon Madam: Rambut Api</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205163000 +0700" stop="20261205180000 +0700">
+    <title lang="id">Silat Boy The Series 5</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205180000 +0700" stop="20261205193000 +0700">
+    <title lang="id">Cinta Dalam Dompet</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205193000 +0700" stop="20261205210000 +0700">
+    <title lang="id">Ada Cinta Di Atas Genteng</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205210000 +0700" stop="20261205223000 +0700">
+    <title lang="id">Toko Kr. Amat Gelang Tulang</title>
+  </programme>
+  <programme channel="BioskopIndonesia.id@cubmu" start="20261205223000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Manusia Ikan Jatuh Cinta</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205000000 +0700" stop="20261205050000 +0700">
+    <title lang="id">Music Lullaby</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205050000 +0700" stop="20261205053000 +0700">
+    <title lang="id">Si Otan</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205053000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Petualangan Sains</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205060000 +0700" stop="20261205070000 +0700">
+    <title lang="id">Superkids</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205070000 +0700" stop="20261205073000 +0700">
+    <title lang="id">Bocah Ngapa(K) Ya</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205073000 +0700" stop="20261205080000 +0700">
+    <title lang="id">Belajar Bahasa Inggris</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205080000 +0700" stop="20261205083000 +0700">
+    <title lang="id">Kegiatan Anak Indonesia</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205083000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Amazing Kids</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205090000 +0700" stop="20261205094500 +0700">
+    <title lang="id">My Trip My Advanture Kids</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205094500 +0700" stop="20261205100000 +0700">
+    <title lang="id">Dunia Air</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205100000 +0700" stop="20261205103000 +0700">
+    <title lang="id">Kuala S2</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205103000 +0700" stop="20261205110000 +0700">
+    <title lang="id">Bocah Petualang</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205110000 +0700" stop="20261205113000 +0700">
+    <title lang="id">Dunia Binatang</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205113000 +0700" stop="20261205120000 +0700">
+    <title lang="id">Belajar Bahasa Mandarin</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205120000 +0700" stop="20261205123000 +0700">
+    <title lang="id">Si Otan</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205123000 +0700" stop="20261205130000 +0700">
+    <title lang="id">Plentis Kentus</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205130000 +0700" stop="20261205133000 +0700">
+    <title lang="id">Bocah Ngapa(K) Ya</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205133000 +0700" stop="20261205140000 +0700">
+    <title lang="id">Belajar Bahasa Mandarin</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205140000 +0700" stop="20261205143000 +0700">
+    <title lang="id">Kuala S2</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205143000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Bocah Petualang</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205150000 +0700" stop="20261205153000 +0700">
+    <title lang="id">Kegiatan Anak Indonesia</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205153000 +0700" stop="20261205160000 +0700">
+    <title lang="id">Amazing Kids</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205160000 +0700" stop="20261205164500 +0700">
+    <title lang="id">My Trip My Advanture Kids</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205164500 +0700" stop="20261205170000 +0700">
+    <title lang="id">Dunia Air</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205170000 +0700" stop="20261205173000 +0700">
+    <title lang="id">Bocah Ngapa(K) Ya</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205173000 +0700" stop="20261205180000 +0700">
+    <title lang="id">Belajar Bahasa Inggris</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205180000 +0700" stop="20261205183000 +0700">
+    <title lang="id">Kuala S2</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205183000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Plentis Kentus</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205190000 +0700" stop="20261205193000 +0700">
+    <title lang="id">Dunia Binatang</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205193000 +0700" stop="20261205200000 +0700">
+    <title lang="id">Belajar Bahasa Mandarin</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205200000 +0700" stop="20261205203000 +0700">
+    <title lang="id">Bocah Petualang</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205203000 +0700" stop="20261205210000 +0700">
+    <title lang="id">Petualangan Sains</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205210000 +0700" stop="20261205214500 +0700">
+    <title lang="id">Superkids</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205214500 +0700" stop="20261205220000 +0700">
+    <title lang="id">Dunia Air</title>
+  </programme>
+  <programme channel="DuniaAnak.id@cubmu" start="20261205220000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Music Lullaby</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205011500 +0700" stop="20261205023500 +0700">
+    <title lang="id">Sixth Sense: B-side</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205023500 +0700" stop="20261205035000 +0700">
+    <title lang="id">The Practical Guide to Love</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205035000 +0700" stop="20261205050000 +0700">
+    <title lang="id">The Practical Guide to Love</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205050000 +0700" stop="20261205064500 +0700">
+    <title lang="id">GBRB: Joy Pops Laugh Pops</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205064500 +0700" stop="20261205074500 +0700">
+    <title lang="id">Walking Through The Village</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205074500 +0700" stop="20261205080000 +0700">
+    <title lang="id">You Can Cook With Sam Kim</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205080000 +0700" stop="20261205090000 +0700">
+    <title lang="id">The Ordinary Jackpot</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205090000 +0700" stop="20261205100000 +0700">
+    <title lang="id">The Ordinary Jackpot</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205100000 +0700" stop="20261205111500 +0700">
+    <title lang="id">The Practical Guide to Love</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205111500 +0700" stop="20261205130500 +0700">
+    <title lang="id">World Dice Tour 4</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205130500 +0700" stop="20261205145500 +0700">
+    <title lang="id">Europe Outside Your Tent: Romantic Italy</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205145500 +0700" stop="20261205164000 +0700">
+    <title lang="id">GBRB: Joy Pops Laugh Pops</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205164000 +0700" stop="20261205174000 +0700">
+    <title lang="id">Walking Through The Village</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205174000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Sixth Sense: B-side</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205190000 +0700" stop="20261205201500 +0700">
+    <title lang="id">The Practical Guide to Love</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205201500 +0700" stop="20261205220500 +0700">
+    <title lang="id">World Dice Tour 4</title>
+  </programme>
+  <programme channel="tvNAsia.id@cubmu" start="20261205220500 +0700" stop="20261206001500 +0700">
+    <title lang="id">Europe Outside Your Tent: Romantic Italy</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205000000 +0700" stop="20261205011500 +0700">
+    <title lang="id">Family by Choice</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205011500 +0700" stop="20261205014500 +0700">
+    <title lang="id">My Military Valentine</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205014500 +0700" stop="20261205023000 +0700">
+    <title lang="id">My Military Valentine</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205023000 +0700" stop="20261205034500 +0700">
+    <title lang="id">Show Champion</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205034500 +0700" stop="20261205050000 +0700">
+    <title lang="id">Mother and Mom</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205050000 +0700" stop="20261205060000 +0700">
+    <title lang="id">The Villain of Romance</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205060000 +0700" stop="20261205074500 +0700">
+    <title lang="id">The Game of Queen Bee</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205074500 +0700" stop="20261205090000 +0700">
+    <title lang="id">Family by Choice</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205090000 +0700" stop="20261205093000 +0700">
+    <title lang="id">My Military Valentine</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205093000 +0700" stop="20261205101500 +0700">
+    <title lang="id">My Military Valentine</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205101500 +0700" stop="20261205113000 +0700">
+    <title lang="id">My Daughter, Geum Sa-wol</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205113000 +0700" stop="20261205124500 +0700">
+    <title lang="id">My Daughter, Geum Sa-wol</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205124500 +0700" stop="20261205140000 +0700">
+    <title lang="id">Show Champion</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205140000 +0700" stop="20261205151500 +0700">
+    <title lang="id">Mother and Mom</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205151500 +0700" stop="20261205163000 +0700">
+    <title lang="id">Family by Choice</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205163000 +0700" stop="20261205170000 +0700">
+    <title lang="id">My Military Valentine</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205170000 +0700" stop="20261205174500 +0700">
+    <title lang="id">My Military Valentine</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205174500 +0700" stop="20261205190000 +0700">
+    <title lang="id">Show Champion</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205190000 +0700" stop="20261205193000 +0700">
+    <title lang="id">Branding in Seongsu</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205193000 +0700" stop="20261205201500 +0700">
+    <title lang="id">Branding in Seongsu</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205201500 +0700" stop="20261205204500 +0700">
+    <title lang="id">Branding in Seongsu</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205204500 +0700" stop="20261205213000 +0700">
+    <title lang="id">Branding in Seongsu</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205213000 +0700" stop="20261205231500 +0700">
+    <title lang="id">Knowing Bros</title>
+  </programme>
+  <programme channel="K+.id@cubmu" start="20261205231500 +0700" stop="20261206003000 +0700">
+    <title lang="id">Show Champion</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205000000 +0700" stop="20261205004500 +0700">
+    <title lang="id">Yang Tak Terungkap</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205004500 +0700" stop="20261205010000 +0700">
+    <title lang="id">Kabar Mistis</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205010000 +0700" stop="20261205014500 +0700">
+    <title lang="id">Centhini</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205014500 +0700" stop="20261205023000 +0700">
+    <title lang="id">Secret Story</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205023000 +0700" stop="20261205030000 +0700">
+    <title lang="id">Misteri Dunia</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205030000 +0700" stop="20261205033000 +0700">
+    <title lang="id">Pajri</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205033000 +0700" stop="20261205040000 +0700">
+    <title lang="id">Kampung Horor</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205040000 +0700" stop="20261205043000 +0700">
+    <title lang="id">Ssstt Jangan Sendirian</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205043000 +0700" stop="20261205051500 +0700">
+    <title lang="id">Liga Paranormal</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205051500 +0700" stop="20261205060000 +0700">
+    <title lang="id">Ghost Hunter</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205060000 +0700" stop="20261205061500 +0700">
+    <title lang="id">Kabar Mistis</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205061500 +0700" stop="20261205070000 +0700">
+    <title lang="id">Gost</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205070000 +0700" stop="20261205074500 +0700">
+    <title lang="id">Kisah Nyata</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205074500 +0700" stop="20261205081500 +0700">
+    <title lang="id">Dua Dunia</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205081500 +0700" stop="20261205084500 +0700">
+    <title lang="id">Misteri Tempat Angker</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205084500 +0700" stop="20261205091500 +0700">
+    <title lang="id">Project Malam</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205091500 +0700" stop="20261205094500 +0700">
+    <title lang="id">Seram</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205094500 +0700" stop="20261205103000 +0700">
+    <title lang="id">Jangan Nonton Sendirian</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205103000 +0700" stop="20261205111500 +0700">
+    <title lang="id">Yang Tak Terungkap</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205111500 +0700" stop="20261205113000 +0700">
+    <title lang="id">Kabar Mistis</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205113000 +0700" stop="20261205121500 +0700">
+    <title lang="id">Centhini</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205121500 +0700" stop="20261205130000 +0700">
+    <title lang="id">Secret Story</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205130000 +0700" stop="20261205133000 +0700">
+    <title lang="id">Misteri Dunia</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205133000 +0700" stop="20261205140000 +0700">
+    <title lang="id">Kampung Horor</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205140000 +0700" stop="20261205143000 +0700">
+    <title lang="id">Pajri</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205143000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Ssstt Jangan Sendirian</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205150000 +0700" stop="20261205154500 +0700">
+    <title lang="id">Liga Paranormal</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205154500 +0700" stop="20261205163000 +0700">
+    <title lang="id">Ghost Hunter</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205163000 +0700" stop="20261205164500 +0700">
+    <title lang="id">Kabar Mistis</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205164500 +0700" stop="20261205173000 +0700">
+    <title lang="id">Gost</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205173000 +0700" stop="20261205181500 +0700">
+    <title lang="id">Kisah Nyata</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205181500 +0700" stop="20261205184500 +0700">
+    <title lang="id">Dua Dunia</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205184500 +0700" stop="20261205191500 +0700">
+    <title lang="id">Misteri Tempat Angker</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205191500 +0700" stop="20261205194500 +0700">
+    <title lang="id">Warisan Gelap Nusantara</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205194500 +0700" stop="20261205201500 +0700">
+    <title lang="id">Ssstt Jangan Sendirian</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205201500 +0700" stop="20261205210000 +0700">
+    <title lang="id">Jangan Nonton Sendirian</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205210000 +0700" stop="20261205214500 +0700">
+    <title lang="id">Yang Tak Terungkap</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205214500 +0700" stop="20261205220000 +0700">
+    <title lang="id">Kabar Mistis</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205220000 +0700" stop="20261205224500 +0700">
+    <title lang="id">Centhini</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205224500 +0700" stop="20261205233000 +0700">
+    <title lang="id">Secret Story</title>
+  </programme>
+  <programme channel="DuniaLain.id@cubmu" start="20261205233000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Misteri Dunia</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205000000 +0700" stop="20261205003000 +0700">
+    <title lang="id">Best Fishing</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205003000 +0700" stop="20261205010000 +0700">
+    <title lang="id">Coolinary</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205010000 +0700" stop="20261205013000 +0700">
+    <title lang="id">Masak - Masak</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205013000 +0700" stop="20261205020000 +0700">
+    <title lang="id">Food And Fashion</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205020000 +0700" stop="20261205023000 +0700">
+    <title lang="id">Jejak Anak Negeri</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205023000 +0700" stop="20261205030000 +0700">
+    <title lang="id">YOLO</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205030000 +0700" stop="20261205033000 +0700">
+    <title lang="id">Jejak Si Gundul</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205033000 +0700" stop="20261205040000 +0700">
+    <title lang="id">Keliling Indonesia Santuy</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205040000 +0700" stop="20261205043000 +0700">
+    <title lang="id">Makan Receh</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205043000 +0700" stop="20261205050000 +0700">
+    <title lang="id">Enaknya Mantul</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205050000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Tanah Air Beta</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205060000 +0700" stop="20261205070000 +0700">
+    <title lang="id">Bikin Laper</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205070000 +0700" stop="20261205080000 +0700">
+    <title lang="id">My Trip My Adventure</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205080000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Brownis Jalan - Jalan</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205090000 +0700" stop="20261205093000 +0700">
+    <title lang="id">Jejak Anak Negeri</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205093000 +0700" stop="20261205100000 +0700">
+    <title lang="id">Masak - Masak</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205100000 +0700" stop="20261205103000 +0700">
+    <title lang="id">Jejak Si Gundul</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205103000 +0700" stop="20261205110000 +0700">
+    <title lang="id">OK Cuan</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205110000 +0700" stop="20261205120000 +0700">
+    <title lang="id">Tanah Air Beta</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205120000 +0700" stop="20261205123000 +0700">
+    <title lang="id">Coolinary</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205123000 +0700" stop="20261205133000 +0700">
+    <title lang="id">Bikin Laper</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205133000 +0700" stop="20261205143000 +0700">
+    <title lang="id">My Trip My Adventure</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205143000 +0700" stop="20261205153000 +0700">
+    <title lang="id">Brownis Jalan - Jalan</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205153000 +0700" stop="20261205160000 +0700">
+    <title lang="id">Jejak Anak Negeri</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205160000 +0700" stop="20261205163000 +0700">
+    <title lang="id">Masak - Masak</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205163000 +0700" stop="20261205170000 +0700">
+    <title lang="id">YOLO</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205170000 +0700" stop="20261205173000 +0700">
+    <title lang="id">Ragam Indonesia</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205173000 +0700" stop="20261205183000 +0700">
+    <title lang="id">Tanah Air Beta</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205183000 +0700" stop="20261205193000 +0700">
+    <title lang="id">Bikin Laper</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205193000 +0700" stop="20261205200000 +0700">
+    <title lang="id">Coolinary</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205200000 +0700" stop="20261205210000 +0700">
+    <title lang="id">My Trip My Adventure</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205210000 +0700" stop="20261205220000 +0700">
+    <title lang="id">Brownis Jalan - Jalan</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205220000 +0700" stop="20261205223000 +0700">
+    <title lang="id">Jejak Anak Negeri</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205223000 +0700" stop="20261205230000 +0700">
+    <title lang="id">Masak - Masak</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205230000 +0700" stop="20261205233000 +0700">
+    <title lang="id">Enah Bikin Enak</title>
+  </programme>
+  <programme channel="EatNGo.id@cubmu" start="20261205233000 +0700" stop="20261206000000 +0700">
+    <title lang="id">YOLO</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205000000 +0700" stop="20261205003000 +0700">
+    <title lang="id">Senggol Endol</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205003000 +0700" stop="20261205013000 +0700">
+    <title lang="id">Kang Gendang</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205013000 +0700" stop="20261205020000 +0700">
+    <title lang="id">Ngudut</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205020000 +0700" stop="20261205030000 +0700">
+    <title lang="id">Dangdut Wuenak Puol</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205030000 +0700" stop="20261205033000 +0700">
+    <title lang="id">Pokok'e Joged</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205033000 +0700" stop="20261205040000 +0700">
+    <title lang="id">K-Dut</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205040000 +0700" stop="20261205050000 +0700">
+    <title lang="id">Senandung Pria</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205050000 +0700" stop="20261205060000 +0700">
+    <title lang="id">Female Picks</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205060000 +0700" stop="20261205063000 +0700">
+    <title lang="id">New Release</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205063000 +0700" stop="20261205070000 +0700">
+    <title lang="id">Music Update S1</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205070000 +0700" stop="20261205080000 +0700">
+    <title lang="id">Best Indonesian Soundtrack</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205080000 +0700" stop="20261205090000 +0700">
+    <title lang="id">Indie Lokal</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205090000 +0700" stop="20261205093000 +0700">
+    <title lang="id">Mixtape</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205093000 +0700" stop="20261205100000 +0700">
+    <title lang="id">Music Update S1</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205100000 +0700" stop="20261205110000 +0700">
+    <title lang="id">Senandung Pria</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205110000 +0700" stop="20261205120000 +0700">
+    <title lang="id">Indonesian Top 10</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205120000 +0700" stop="20261205130000 +0700">
+    <title lang="id">Music For Us</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205130000 +0700" stop="20261205133000 +0700">
+    <title lang="id">Senggol Endol</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205133000 +0700" stop="20261205140000 +0700">
+    <title lang="id">Ngudut</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205140000 +0700" stop="20261205150000 +0700">
+    <title lang="id">Dangdut Wuenak Puol</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205150000 +0700" stop="20261205153000 +0700">
+    <title lang="id">Pokok'e Joged</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205153000 +0700" stop="20261205160000 +0700">
+    <title lang="id">K-Dut</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205160000 +0700" stop="20261205163000 +0700">
+    <title lang="id">Music Update S1</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205163000 +0700" stop="20261205170000 +0700">
+    <title lang="id">Music Update S1</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205170000 +0700" stop="20261205180000 +0700">
+    <title lang="id">Best Indonesian Soundtrack</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205180000 +0700" stop="20261205190000 +0700">
+    <title lang="id">Indie Lokal</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205190000 +0700" stop="20261205200000 +0700">
+    <title lang="id">Indonesian Top 10</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205200000 +0700" stop="20261205210000 +0700">
+    <title lang="id">Senandung Pria</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205210000 +0700" stop="20261205220000 +0700">
+    <title lang="id">Female Picks</title>
+  </programme>
+  <programme channel="MusikIndonesia.id@cubmu" start="20261205220000 +0700" stop="20261206000000 +0700">
+    <title lang="id">Mixtape</title>
+  </programme>
+</tv>

@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="hkstv">
+  <channel id="hkstv.hk@hkstv">
+    <display-name lang="zh">HKSTV</display-name>
+  </channel>
+  <programme channel="hkstv.hk@hkstv" start="20261205001100 +0800" stop="20261205003900 +0800">
+    <title lang="zh">映像</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205004100 +0800" stop="20261205010600 +0800">
+    <title lang="zh">独爱东南</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205011100 +0800" stop="20261205014000 +0800">
+    <title lang="zh">文化超声</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205014500 +0800" stop="20261205020000 +0800">
+    <title lang="zh">亚洲人物</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205020500 +0800" stop="20261205022000 +0800">
+    <title lang="zh">亚洲人物</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205022500 +0800" stop="20261205024000 +0800">
+    <title lang="zh">亚洲人物</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205024500 +0800" stop="20261205030000 +0800">
+    <title lang="zh">亚洲人物</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205030400 +0800" stop="20261205033200 +0800">
+    <title lang="zh">香港故事</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205033500 +0800" stop="20261205040300 +0800">
+    <title lang="zh">映像</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205040500 +0800" stop="20261205043000 +0800">
+    <title lang="zh">守心人</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205043200 +0800" stop="20261205044700 +0800">
+    <title lang="zh">那点财经事</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205045000 +0800" stop="20261205051800 +0800">
+    <title lang="zh">高朋满座</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205052000 +0800" stop="20261205054000 +0800">
+    <title lang="zh">香江唱皖</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205054500 +0800" stop="20261205061400 +0800">
+    <title lang="zh">文化超声</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205061500 +0800" stop="20261205064300 +0800">
+    <title lang="zh">香港故事</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205064500 +0800" stop="20261205071300 +0800">
+    <title lang="zh">东边西边</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205071500 +0800" stop="20261205072500 +0800">
+    <title lang="zh">印象重庆</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205072500 +0800" stop="20261205073400 +0800">
+    <title lang="zh">重生之路</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205073800 +0800" stop="20261205080300 +0800">
+    <title lang="zh">独爱东南</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205080500 +0800" stop="20261205082500 +0800">
+    <title lang="zh">香江唱皖</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205083000 +0800" stop="20261205085800 +0800">
+    <title lang="zh">映像</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205090000 +0800" stop="20261205103700 +0800">
+    <title lang="zh">港视剧场</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205104500 +0800" stop="20261205111300 +0800">
+    <title lang="zh">高朋满座</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205111500 +0800" stop="20261205112500 +0800">
+    <title lang="zh">印象重庆</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205112600 +0800" stop="20261205113300 +0800">
+    <title lang="zh">韵味莒南</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205113400 +0800" stop="20261205115400 +0800">
+    <title lang="zh">香江唱皖</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205115500 +0800" stop="20261205122300 +0800">
+    <title lang="zh">映像</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205123000 +0800" stop="20261205124500 +0800">
+    <title lang="zh">那点财经事</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205124500 +0800" stop="20261205130500 +0800">
+    <title lang="zh">西望成都</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205130700 +0800" stop="20261205133200 +0800">
+    <title lang="zh">中国烙印</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205133500 +0800" stop="20261205140200 +0800">
+    <title lang="zh">香港精神</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205140600 +0800" stop="20261205141700 +0800">
+    <title lang="zh">寿乡密码</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205141800 +0800" stop="20261205143300 +0800">
+    <title lang="zh">美丽中国-岚山味道</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205143000 +0800" stop="20261205145500 +0800">
+    <title lang="zh">中国烙印</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205150100 +0800" stop="20261205152800 +0800">
+    <title lang="zh">香港精神</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205153000 +0800" stop="20261205155000 +0800">
+    <title lang="zh">西望成都</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205155000 +0800" stop="20261205160000 +0800">
+    <title lang="zh">印象重庆</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205160000 +0800" stop="20261205173700 +0800">
+    <title lang="zh">港视剧场</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205173800 +0800" stop="20261205175800 +0800">
+    <title lang="zh">西望成都</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205180000 +0800" stop="20261205181000 +0800">
+    <title lang="zh">新闻纵览</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205181500 +0800" stop="20261205183100 +0800">
+    <title lang="zh">亚洲青年说</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205183200 +0800" stop="20261205185700 +0800">
+    <title lang="zh">中国烙印</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205190000 +0800" stop="20261205191500 +0800">
+    <title lang="zh">那点财经事</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205191700 +0800" stop="20261205192700 +0800">
+    <title lang="zh">印象重庆</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205193000 +0800" stop="20261205200000 +0800">
+    <title lang="zh">美丽中华行</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205200000 +0800" stop="20261205202100 +0800">
+    <title lang="zh">童言有艺</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205202100 +0800" stop="20261205203000 +0800">
+    <title lang="zh">非凡讲述</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205203000 +0800" stop="20261205205500 +0800">
+    <title lang="zh">西望成都</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205205800 +0800" stop="20261205211800 +0800">
+    <title lang="zh">美丽中国-岚山味道</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205211900 +0800" stop="20261205212900 +0800">
+    <title lang="zh">印象重庆</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205213000 +0800" stop="20261205214100 +0800">
+    <title lang="zh">寿乡密码</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205214200 +0800" stop="20261205215300 +0800">
+    <title lang="zh">寿乡密码</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205215700 +0800" stop="20261205221700 +0800">
+    <title lang="zh">岚山味道</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205221800 +0800" stop="20261205222600 +0800">
+    <title lang="zh">美丽中国-岚山味道</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205222800 +0800" stop="20261205225300 +0800">
+    <title lang="zh">中国烙印</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205230100 +0800" stop="20261205231600 +0800">
+    <title lang="zh">黄山非遗•大师说</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205232000 +0800" stop="20261205234800 +0800">
+    <title lang="zh">香港故事</title>
+  </programme>
+  <programme channel="hkstv.hk@hkstv" start="20261205235000 +0800" stop="20261206000500 +0800">
+    <title lang="zh">那点财经事</title>
+  </programme>
+</tv>

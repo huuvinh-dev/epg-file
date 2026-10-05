@@ -1,0 +1,1027 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="taiwanplus">
+  <channel id="TaiwanPlusTV.tw@taiwanplus">
+    <display-name lang="en">TaiwanPlus TV</display-name>
+  </channel>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204080000 +0800" stop="20261204083000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204083000 +0800" stop="20261204090000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204090000 +0800" stop="20261204093000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204093000 +0800" stop="20261204100000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204100000 +0800" stop="20261204103000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204103000 +0800" stop="20261204110000 +0800">
+    <title lang="en">Top of the Wave</title>
+    <desc lang="en">"Top of the Wave” is a documentary series that follows Taiwan’s surfing culture and the spirit of its young generation.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204110000 +0800" stop="20261204113000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204113000 +0800" stop="20261204120000 +0800">
+    <title lang="en">The Bikeman in Taiwan</title>
+    <desc lang="en">Centered on Taiwan’s Cycle Route No. 1, the program follows a Danish cycling enthusiast on a journey around the island.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204120000 +0800" stop="20261204123000 +0800">
+    <title lang="en">Pup Nation</title>
+    <desc lang="en">Who let these dogs out? Sit, heel and roll alongside Taiwan’s furry friends in this dog-centric docuseries.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204123000 +0800" stop="20261204130000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204130000 +0800" stop="20261204133000 +0800">
+    <title lang="en">Pedal On</title>
+    <desc lang="en">This show introduces many different types of cycling routes.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204133000 +0800" stop="20261204134500 +0800">
+    <title lang="en">For Real With Brandon O'Neal</title>
+    <desc lang="en">Each episode concludes with Brandon giving back to the locals he encounters along the way.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204134500 +0800" stop="20261204140000 +0800">
+    <title lang="en">In Case You Missed It</title>
+    <desc lang="en">Don't miss In Case You Missed It on TaiwanPlus, showcasing the best informative and captivating feature stories from our archives.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204140000 +0800" stop="20261204143000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204143000 +0800" stop="20261204150000 +0800">
+    <title lang="en">Have You Eaten Yet? Tasting Taiwan</title>
+    <desc lang="en">Tasting Taiwan is a documentary series that centers around Taiwanese cuisine, blending local history and culture. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204150000 +0800" stop="20261204153000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204153000 +0800" stop="20261204160000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204160000 +0800" stop="20261204163000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204163000 +0800" stop="20261204170000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204170000 +0800" stop="20261204173000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204173000 +0800" stop="20261204174500 +0800">
+    <title lang="en">For Real With Brandon O'Neal</title>
+    <desc lang="en">Each episode concludes with Brandon giving back to the locals he encounters along the way.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204174500 +0800" stop="20261204180000 +0800">
+    <title lang="en">In Case You Missed It</title>
+    <desc lang="en">Don't miss In Case You Missed It on TaiwanPlus, showcasing the best informative and captivating feature stories from our archives.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204180000 +0800" stop="20261204183000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204183000 +0800" stop="20261204190000 +0800">
+    <title lang="en">Have You Eaten Yet? Tasting Taiwan</title>
+    <desc lang="en">Tasting Taiwan is a documentary series that centers around Taiwanese cuisine, blending local history and culture. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204190000 +0800" stop="20261204193000 +0800">
+    <title lang="en">Pedal On</title>
+    <desc lang="en">This show introduces many different types of cycling routes.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204193000 +0800" stop="20261204200000 +0800">
+    <title lang="en">The Bikeman in Taiwan</title>
+    <desc lang="en">Centered on Taiwan’s Cycle Route No. 1, the program follows a Danish cycling enthusiast on a journey around the island.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204200000 +0800" stop="20261204201500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204201500 +0800" stop="20261204205500 +0800">
+    <title lang="en">Top of the Wave</title>
+    <desc lang="en">"Top of the Wave” is a documentary series that follows Taiwan’s surfing culture and the spirit of its young generation.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204205500 +0800" stop="20261204210000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204210000 +0800" stop="20261204211500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204211500 +0800" stop="20261204213000 +0800">
+    <title lang="en">Straight to the Source</title>
+    <desc lang="en">Join our flavorful journey through Taiwan's culinary treasures! From farm to plate, explore ingredient stories.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204213000 +0800" stop="20261204220000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204220000 +0800" stop="20261204221500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204221500 +0800" stop="20261204223000 +0800">
+    <title lang="en">For Real With Brandon O'Neal</title>
+    <desc lang="en">Each episode concludes with Brandon giving back to the locals he encounters along the way.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204223000 +0800" stop="20261204225500 +0800">
+    <title lang="en">In Case You Missed It</title>
+    <desc lang="en">Don't miss In Case You Missed It on TaiwanPlus, showcasing the best informative and captivating feature stories from our archives.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204225500 +0800" stop="20261204230000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204230000 +0800" stop="20261204231500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204231500 +0800" stop="20261204233000 +0800">
+    <title lang="en">The Jennie Show Podcast</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261204233000 +0800" stop="20261205000000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205000000 +0800" stop="20261205003000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205003000 +0800" stop="20261205010000 +0800">
+    <title lang="en">Pup Nation</title>
+    <desc lang="en">Who let these dogs out? Sit, heel and roll alongside Taiwan’s furry friends in this dog-centric docuseries.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205010000 +0800" stop="20261205011500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205011500 +0800" stop="20261205013000 +0800">
+    <title lang="en">Jason’sTable：Fruit Laboratory</title>
+    <desc lang="en">Join MasterChef's Jason Wang on a journey to uncover the delightful fruits of Formosa.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205013000 +0800" stop="20261205015500 +0800">
+    <title lang="en">Top of the Wave</title>
+    <desc lang="en">"Top of the Wave” is a documentary series that follows Taiwan’s surfing culture and the spirit of its young generation.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205015500 +0800" stop="20261205020000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205020000 +0800" stop="20261205023000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205023000 +0800" stop="20261205030000 +0800">
+    <title lang="en">Pedal On</title>
+    <desc lang="en">This show introduces many different types of cycling routes.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205030000 +0800" stop="20261205031500 +0800">
+    <title lang="en">For Real With Brandon O'Neal</title>
+    <desc lang="en">Each episode concludes with Brandon giving back to the locals he encounters along the way.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205031500 +0800" stop="20261205033000 +0800">
+    <title lang="en">In Case You Missed It</title>
+    <desc lang="en">Don't miss In Case You Missed It on TaiwanPlus, showcasing the best informative and captivating feature stories from our archives.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205033000 +0800" stop="20261205040000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205040000 +0800" stop="20261205043000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205043000 +0800" stop="20261205050000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205050000 +0800" stop="20261205053000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205053000 +0800" stop="20261205060000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205060000 +0800" stop="20261205063000 +0800">
+    <title lang="en">Top of the Wave</title>
+    <desc lang="en">"Top of the Wave” is a documentary series that follows Taiwan’s surfing culture and the spirit of its young generation.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205063000 +0800" stop="20261205070000 +0800">
+    <title lang="en">The Chain Maker</title>
+    <desc lang="en">From Taiwan to the world, The Chain Maker is a flagship program decoding the stories behind AI, chips, finance, and innovation.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205070000 +0800" stop="20261205073000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205073000 +0800" stop="20261205080000 +0800">
+    <title lang="en">The Bikeman in Taiwan</title>
+    <desc lang="en">Centered on Taiwan’s Cycle Route No. 1, the program follows a Danish cycling enthusiast on a journey around the island.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205080000 +0800" stop="20261205083000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205083000 +0800" stop="20261205090000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205090000 +0800" stop="20261205093000 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205093000 +0800" stop="20261205100000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205100000 +0800" stop="20261205110000 +0800">
+    <title lang="en">Come Away With Me</title>
+    <desc lang="en">Climb towering mountains and explore centuries-old monuments in this journey to all corners of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205110000 +0800" stop="20261205113000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205113000 +0800" stop="20261205120000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205120000 +0800" stop="20261205130000 +0800">
+    <title lang="en">Close Your Eyes Before It's Dark</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205130000 +0800" stop="20261205140000 +0800">
+    <title lang="en">Inside Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205140000 +0800" stop="20261205143000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205143000 +0800" stop="20261205150000 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205150000 +0800" stop="20261205151500 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205151500 +0800" stop="20261205153000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205153000 +0800" stop="20261205160000 +0800">
+    <title lang="en">The Chain Maker</title>
+    <desc lang="en">From Taiwan to the world, The Chain Maker is a flagship program decoding the stories behind AI, chips, finance, and innovation. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205160000 +0800" stop="20261205163000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205163000 +0800" stop="20261205170000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205170000 +0800" stop="20261205180000 +0800">
+    <title lang="en">Inside Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205180000 +0800" stop="20261205181500 +0800">
+    <title lang="en">For Real With Brandon O'Neal</title>
+    <desc lang="en">Each episode concludes with Brandon giving back to the locals he encounters along the way.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205181500 +0800" stop="20261205183000 +0800">
+    <title lang="en">In Case You Missed It</title>
+    <desc lang="en">Don't miss In Case You Missed It on TaiwanPlus, showcasing the best informative and captivating feature stories from our archives.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205183000 +0800" stop="20261205193000 +0800">
+    <title lang="en">The Eternal Farm Villages</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205193000 +0800" stop="20261205200000 +0800">
+    <title lang="en">Songs of Our Ancestors</title>
+    <desc lang="en">Songs of Our Ancestors is a new music documentary series that takes a personal journey through Taiwan's Indigenous cultures</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205200000 +0800" stop="20261205203000 +0800">
+    <title lang="en">The Chain Maker</title>
+    <desc lang="en">From Taiwan to the world, The Chain Maker is a flagship program decoding the stories behind AI, chips, finance, and innovation. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205203000 +0800" stop="20261205213000 +0800">
+    <title lang="en">Come Away With Me</title>
+    <desc lang="en">Climb towering mountains and explore centuries-old monuments in this journey to all corners of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205213000 +0800" stop="20261205214500 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205214500 +0800" stop="20261205220000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205220000 +0800" stop="20261205221500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205221500 +0800" stop="20261205224500 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205224500 +0800" stop="20261205230000 +0800">
+    <title lang="en">Taiwan Calling</title>
+    <desc lang="en">Taiwan Calling is a mini-doc series exploring Taiwan's diverse independent music scene.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261205230000 +0800" stop="20261206000000 +0800">
+    <title lang="en">Inside Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206000000 +0800" stop="20261206003000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206003000 +0800" stop="20261206010000 +0800">
+    <title lang="en">The Chain Maker</title>
+    <desc lang="en">From Taiwan to the world, The Chain Maker is a flagship program decoding the stories behind AI, chips, finance, and innovation. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206010000 +0800" stop="20261206011500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206011500 +0800" stop="20261206013000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206013000 +0800" stop="20261206023000 +0800">
+    <title lang="en">The Eternal Farm Villages</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206023000 +0800" stop="20261206030000 +0800">
+    <title lang="en">Penghu Stone Weir</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206030000 +0800" stop="20261206033000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206033000 +0800" stop="20261206034500 +0800">
+    <title lang="en">For Real With Brandon O'Neal</title>
+    <desc lang="en">Each episode concludes with Brandon giving back to the locals he encounters along the way.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206034500 +0800" stop="20261206040000 +0800">
+    <title lang="en">In Case You Missed It</title>
+    <desc lang="en">Don't miss In Case You Missed It on TaiwanPlus, showcasing the best informative and captivating feature stories from our archives.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206040000 +0800" stop="20261206041500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206041500 +0800" stop="20261206043000 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206043000 +0800" stop="20261206050000 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206050000 +0800" stop="20261206053000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206053000 +0800" stop="20261206063000 +0800">
+    <title lang="en">Come Away With Me</title>
+    <desc lang="en">Climb towering mountains and explore centuries-old monuments in this journey to all corners of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206063000 +0800" stop="20261206070000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206070000 +0800" stop="20261206073000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206073000 +0800" stop="20261206074500 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206074500 +0800" stop="20261206080000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206080000 +0800" stop="20261206081500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206081500 +0800" stop="20261206083000 +0800">
+    <title lang="en">Jason’sTable：Fruit Laboratory</title>
+    <desc lang="en">Join MasterChef's Jason Wang on a journey to uncover the delightful fruits of Formosa.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206083000 +0800" stop="20261206090000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206090000 +0800" stop="20261206093000 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206093000 +0800" stop="20261206094500 +0800">
+    <title lang="en">Rebel Artist S2</title>
+    <desc lang="en">“Rebel Artist” is a documentary series highlighting rising stars in punk, hip hop, and street culture.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206094500 +0800" stop="20261206100000 +0800">
+    <title lang="en">Taiwan Calling</title>
+    <desc lang="en">Taiwan Calling is a mini-doc series exploring Taiwan's diverse independent music scene.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206100000 +0800" stop="20261206110000 +0800">
+    <title lang="en">Show Me Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206110000 +0800" stop="20261206111500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206111500 +0800" stop="20261206113000 +0800">
+    <title lang="en">Jason’sTable：Fruit Laboratory</title>
+    <desc lang="en">Join MasterChef's Jason Wang on a journey to uncover the delightful fruits of Formosa.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206113000 +0800" stop="20261206120000 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206120000 +0800" stop="20261206130000 +0800">
+    <title lang="en">Gilded Silicon: The Crystal Heart of AI</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206130000 +0800" stop="20261206140000 +0800">
+    <title lang="en">Inside Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206140000 +0800" stop="20261206141500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206141500 +0800" stop="20261206143000 +0800">
+    <title lang="en">Jason’sTable：Fruit Laboratory</title>
+    <desc lang="en">Join MasterChef's Jason Wang on a journey to uncover the delightful fruits of Formosa.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206143000 +0800" stop="20261206150000 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206150000 +0800" stop="20261206151500 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206151500 +0800" stop="20261206153000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206153000 +0800" stop="20261206160000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206160000 +0800" stop="20261206163000 +0800">
+    <title lang="en">The Best Place to Have Babies</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206163000 +0800" stop="20261206170000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206170000 +0800" stop="20261206180000 +0800">
+    <title lang="en">Inside Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206180000 +0800" stop="20261206183000 +0800">
+    <title lang="en">DC Insiders S3</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206183000 +0800" stop="20261206193000 +0800">
+    <title lang="en">Gilded Silicon: The Crystal Heart of AI</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206193000 +0800" stop="20261206200000 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206200000 +0800" stop="20261206203000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206203000 +0800" stop="20261206213000 +0800">
+    <title lang="en">Show Me Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206213000 +0800" stop="20261206214500 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206214500 +0800" stop="20261206220000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206220000 +0800" stop="20261206221500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206221500 +0800" stop="20261206224500 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206224500 +0800" stop="20261206230000 +0800">
+    <title lang="en">Jason’sTable：Fruit Laboratory</title>
+    <desc lang="en">Join MasterChef's Jason Wang on a journey to uncover the delightful fruits of Formosa.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261206230000 +0800" stop="20261207000000 +0800">
+    <title lang="en">Inside Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207000000 +0800" stop="20261207003000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207003000 +0800" stop="20261207010000 +0800">
+    <title lang="en">T-Flash</title>
+    <desc lang="en">T-Flash is a tech magazine show that discovers what matters and why Taiwan's innovations are making an impact worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207010000 +0800" stop="20261207011500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207011500 +0800" stop="20261207013000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207013000 +0800" stop="20261207023000 +0800">
+    <title lang="en">Gilded Silicon: The Crystal Heart of AI</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207023000 +0800" stop="20261207030000 +0800">
+    <title lang="en">Botanical Wonders</title>
+    <desc lang="en">Join plant biologist Trevor Padgett and chef and amateur plant enthusiast Jason Wang as they explore Taiwan’s unique plants.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207030000 +0800" stop="20261207031500 +0800">
+    <title lang="en">Rebel Artist S2</title>
+    <desc lang="en">“Rebel Artist” is a documentary series highlighting rising stars in punk, hip hop, and street culture.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207031500 +0800" stop="20261207033000 +0800">
+    <title lang="en">Jason’sTable：Fruit Laboratory</title>
+    <desc lang="en">Join MasterChef's Jason Wang on a journey to uncover the delightful fruits of Formosa.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207033000 +0800" stop="20261207040000 +0800">
+    <title lang="en">DC Insiders S3</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207040000 +0800" stop="20261207041500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207041500 +0800" stop="20261207043000 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207043000 +0800" stop="20261207050000 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207050000 +0800" stop="20261207053000 +0800">
+    <title lang="en">The Best Place to Have Babies</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207053000 +0800" stop="20261207063000 +0800">
+    <title lang="en">Show Me Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207063000 +0800" stop="20261207070000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207070000 +0800" stop="20261207073000 +0800">
+    <title lang="en">Taiwan：Unfiltered</title>
+    <desc lang="en">Taiwan: Unfiltered explores how young Taiwanese navigate social change, systemic challenges, and an uncertain future.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207073000 +0800" stop="20261207074500 +0800">
+    <title lang="en">Here's What Happened</title>
+    <desc lang="en">Recap the week's top news stories in our 15-minute newscast. We bring you the most important events from Taiwan and worldwide.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207074500 +0800" stop="20261207080000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207080000 +0800" stop="20261207081500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207081500 +0800" stop="20261207083000 +0800">
+    <title lang="en">Rebel Artist S2</title>
+    <desc lang="en">“Rebel Artist” is a documentary series highlighting rising stars in punk, hip hop, and street culture.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207083000 +0800" stop="20261207090000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207090000 +0800" stop="20261207093000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207093000 +0800" stop="20261207094500 +0800">
+    <title lang="en">Straight to the Source</title>
+    <desc lang="en">Join our flavorful journey through Taiwan's culinary treasures! From farm to plate, explore ingredient stories.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207094500 +0800" stop="20261207100000 +0800">
+    <title lang="en">The Jennie Show Podcast</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207100000 +0800" stop="20261207103000 +0800">
+    <title lang="en">Spirits of Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207103000 +0800" stop="20261207110000 +0800">
+    <title lang="en">The Open Set: Night Market Sessions</title>
+    <desc lang="en">The Open Set: Night Market Sessions is a 6-episode series that showcases the musical talents of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207110000 +0800" stop="20261207111500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207111500 +0800" stop="20261207113000 +0800">
+    <title lang="en">Rebel Artist S2</title>
+    <desc lang="en">“Rebel Artist” is a documentary series highlighting rising stars in punk, hip hop, and street culture.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207113000 +0800" stop="20261207120000 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207120000 +0800" stop="20261207123000 +0800">
+    <title lang="en">Top of the Wave</title>
+    <desc lang="en">"Top of the Wave” is a documentary series that follows Taiwan’s surfing culture and the spirit of its young generation.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207123000 +0800" stop="20261207130000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207130000 +0800" stop="20261207140000 +0800">
+    <title lang="en">Come Away With Me</title>
+    <desc lang="en">Climb towering mountains and explore centuries-old monuments in this journey to all corners of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207140000 +0800" stop="20261207141500 +0800">
+    <title lang="en">What's Up Taiwan Weekend Edition </title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207141500 +0800" stop="20261207143000 +0800">
+    <title lang="en">Rebel Artist S2</title>
+    <desc lang="en">“Rebel Artist” is a documentary series highlighting rising stars in punk, hip hop, and street culture.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207143000 +0800" stop="20261207144500 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207144500 +0800" stop="20261207150000 +0800">
+    <title lang="en">Taiwan Top5 S2</title>
+    <desc lang="en">Taiwan, ranked: get the (semi-)official breakdown of all the country has to offer.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207150000 +0800" stop="20261207153000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207153000 +0800" stop="20261207160000 +0800">
+    <title lang="en">Spirits of Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207160000 +0800" stop="20261207163000 +0800">
+    <title lang="en">DC Insiders S3</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207163000 +0800" stop="20261207170000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207170000 +0800" stop="20261207173000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207173000 +0800" stop="20261207180000 +0800">
+    <title lang="en">Have You Eaten Yet? Tasting Taiwan</title>
+    <desc lang="en">Tasting Taiwan is a documentary series that centers around Taiwanese cuisine, blending local history and culture. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207180000 +0800" stop="20261207183000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207183000 +0800" stop="20261207184500 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207184500 +0800" stop="20261207193000 +0800">
+    <title lang="en">Linking 368 Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207193000 +0800" stop="20261207200000 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207200000 +0800" stop="20261207201500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207201500 +0800" stop="20261207205500 +0800">
+    <title lang="en">The Open Set: Night Market Sessions</title>
+    <desc lang="en">The Open Set: Night Market Sessions is a 6-episode series that showcases the musical talents of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207205500 +0800" stop="20261207210000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207210000 +0800" stop="20261207211500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207211500 +0800" stop="20261207213000 +0800">
+    <title lang="en">Taiwan Top5 S2</title>
+    <desc lang="en">Taiwan, ranked: get the (semi-)official breakdown of all the country has to offer.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207213000 +0800" stop="20261207220000 +0800">
+    <title lang="en">Spirits of Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207220000 +0800" stop="20261207221500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207221500 +0800" stop="20261207225500 +0800">
+    <title lang="en">Have You Eaten Yet? Tasting Taiwan</title>
+    <desc lang="en">Tasting Taiwan is a documentary series that centers around Taiwanese cuisine, blending local history and culture. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207225500 +0800" stop="20261207230000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207230000 +0800" stop="20261207231500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207231500 +0800" stop="20261207233000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261207233000 +0800" stop="20261208000000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208000000 +0800" stop="20261208003000 +0800">
+    <title lang="en">DC Insiders S3</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208003000 +0800" stop="20261208010000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208010000 +0800" stop="20261208011500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208011500 +0800" stop="20261208013000 +0800">
+    <title lang="en">Explore With Mandarin Radicals</title>
+    <desc lang="en">Explore With Mandarin Radicals teaches Chinese language and culture through travel, interaction, and hands-on activities.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208013000 +0800" stop="20261208015500 +0800">
+    <title lang="en">The Open Set: Night Market Sessions</title>
+    <desc lang="en">The Open Set: Night Market Sessions is a 6-episode series that showcases the musical talents of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208015500 +0800" stop="20261208020000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208020000 +0800" stop="20261208023000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208023000 +0800" stop="20261208033000 +0800">
+    <title lang="en">Come Away With Me</title>
+    <desc lang="en">Climb towering mountains and explore centuries-old monuments in this journey to all corners of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208033000 +0800" stop="20261208040000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208040000 +0800" stop="20261208043000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208043000 +0800" stop="20261208050000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208050000 +0800" stop="20261208053000 +0800">
+    <title lang="en">The Taipei Tonight Show S4</title>
+    <desc lang="en">Each episode of the show interviews different guests, artists, and singers from various industries. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208053000 +0800" stop="20261208060000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208060000 +0800" stop="20261208063000 +0800">
+    <title lang="en">The Open Set: Night Market Sessions</title>
+    <desc lang="en">The Open Set: Night Market Sessions is a 6-episode series that showcases the musical talents of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208063000 +0800" stop="20261208064500 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208064500 +0800" stop="20261208070000 +0800">
+    <title lang="en">Explore With Mandarin Radicals</title>
+    <desc lang="en">Explore With Mandarin Radicals teaches Chinese language and culture through travel, interaction, and hands-on activities.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208070000 +0800" stop="20261208073000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208073000 +0800" stop="20261208080000 +0800">
+    <title lang="en">Generation Why</title>
+    <desc lang="en">Gen Z hosts and guests explore the social trends shaping Taiwan—and what they reveal about a changing world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208080000 +0800" stop="20261208083000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208083000 +0800" stop="20261208090000 +0800">
+    <title lang="en">Hidden Gem Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208090000 +0800" stop="20261208093000 +0800">
+    <title lang="en">Shipwrecks Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208093000 +0800" stop="20261208100000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208100000 +0800" stop="20261208103000 +0800">
+    <title lang="en">Viva La Vita</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208103000 +0800" stop="20261208110000 +0800">
+    <title lang="en">The Ultimate Top 10 Dive Spots</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208110000 +0800" stop="20261208113000 +0800">
+    <title lang="en">Hidden Gem Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208113000 +0800" stop="20261208120000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208120000 +0800" stop="20261208123000 +0800">
+    <title lang="en">The Open Set: Night Market Sessions</title>
+    <desc lang="en">The Open Set: Night Market Sessions is a 6-episode series that showcases the musical talents of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208123000 +0800" stop="20261208130000 +0800">
+    <title lang="en">Shipwrecks Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208130000 +0800" stop="20261208140000 +0800">
+    <title lang="en">Show Me Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208140000 +0800" stop="20261208143000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208143000 +0800" stop="20261208144500 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208144500 +0800" stop="20261208150000 +0800">
+    <title lang="en">Taiwan Top5 S2</title>
+    <desc lang="en">Taiwan, ranked: get the (semi-)official breakdown of all the country has to offer.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208150000 +0800" stop="20261208153000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208153000 +0800" stop="20261208160000 +0800">
+    <title lang="en">Viva La Vita</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208160000 +0800" stop="20261208163000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208163000 +0800" stop="20261208170000 +0800">
+    <title lang="en">Hidden Gem Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208170000 +0800" stop="20261208173000 +0800">
+    <title lang="en">Shipwrecks Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208173000 +0800" stop="20261208180000 +0800">
+    <title lang="en">Finding Formosa</title>
+    <desc lang="en">Discover the diverse tapestry of Taiwan in this documentary series, unveiling the country's unique society.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208180000 +0800" stop="20261208183000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208183000 +0800" stop="20261208184500 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208184500 +0800" stop="20261208193000 +0800">
+    <title lang="en">Linking 368 Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208193000 +0800" stop="20261208200000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208200000 +0800" stop="20261208201500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208201500 +0800" stop="20261208205500 +0800">
+    <title lang="en">The Ultimate Top 10 Dive Spots</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208205500 +0800" stop="20261208210000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208210000 +0800" stop="20261208211500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208211500 +0800" stop="20261208213000 +0800">
+    <title lang="en">Taiwan Top5 S2</title>
+    <desc lang="en">Taiwan, ranked: get the (semi-)official breakdown of all the country has to offer.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208213000 +0800" stop="20261208220000 +0800">
+    <title lang="en">Viva La Vita</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208220000 +0800" stop="20261208221500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208221500 +0800" stop="20261208225500 +0800">
+    <title lang="en">Finding Formosa</title>
+    <desc lang="en">Discover the diverse tapestry of Taiwan in this documentary series, unveiling the country's unique society.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208225500 +0800" stop="20261208230000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208230000 +0800" stop="20261208231500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208231500 +0800" stop="20261208233000 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261208233000 +0800" stop="20261209000000 +0800">
+    <title lang="en">Shipwrecks Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209000000 +0800" stop="20261209003000 +0800">
+    <title lang="en">Hidden Gem Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209003000 +0800" stop="20261209010000 +0800">
+    <title lang="en">The Open Set: Night Market Sessions</title>
+    <desc lang="en">The Open Set: Night Market Sessions is a 6-episode series that showcases the musical talents of Taiwan.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209010000 +0800" stop="20261209011500 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 15-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209011500 +0800" stop="20261209013000 +0800">
+    <title lang="en">Explore With Mandarin Radicals</title>
+    <desc lang="en">Explore With Mandarin Radicals teaches Chinese language and culture through travel, interaction, and hands-on activities.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209013000 +0800" stop="20261209015500 +0800">
+    <title lang="en">The Ultimate Top 10 Dive Spots</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209015500 +0800" stop="20261209020000 +0800">
+    <title lang="en">Eye on the Weather</title>
+    <desc lang="en">Bringing you the latest on weather in Taiwan and around the world.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209020000 +0800" stop="20261209023000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209023000 +0800" stop="20261209033000 +0800">
+    <title lang="en">Show Me Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209033000 +0800" stop="20261209040000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209040000 +0800" stop="20261209043000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209043000 +0800" stop="20261209050000 +0800">
+    <title lang="en">Shipwrecks Taiwan</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209050000 +0800" stop="20261209053000 +0800">
+    <title lang="en">Taiwan Talks</title>
+    <desc lang="en">Taiwan Talks, our flagship current affairs program, analyzes the latest global developments from a Taiwan perspective.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209053000 +0800" stop="20261209060000 +0800">
+    <title lang="en">TaiwanPlus News </title>
+    <desc lang="en">Get the latest news and analysis from Taiwan and the world in our 30-minute flagship program.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209060000 +0800" stop="20261209063000 +0800">
+    <title lang="en">The Ultimate Top 10 Dive Spots</title>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209063000 +0800" stop="20261209064500 +0800">
+    <title lang="en">Zoom In, Zoom Out</title>
+    <desc lang="en">Zoom in on the news with people who are impacting Taiwan and the world. </desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209064500 +0800" stop="20261209070000 +0800">
+    <title lang="en">Explore With Mandarin Radicals</title>
+    <desc lang="en">Explore With Mandarin Radicals teaches Chinese language and culture through travel, interaction, and hands-on activities.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209070000 +0800" stop="20261209073000 +0800">
+    <title lang="en">What's Up Taiwan!</title>
+    <desc lang="en">Catch the latest from Taiwan in our 30-minute newscast.</desc>
+  </programme>
+  <programme channel="TaiwanPlusTV.tw@taiwanplus" start="20261209073000 +0800" stop="20261209080000 +0800">
+    <title lang="en">Satoyama: Wild Neighbors</title>
+    <desc lang="en">Satoyama: Wild Neighbors is a three-episode series that discovers how humans and wildlife live side by side.</desc>
+  </programme>
+</tv>

@@ -1,0 +1,750 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="tv_tokyo_co_jp">
+  <channel id="BSTVTokyo.jp@SD@tv_tokyo_co_jp">
+    <display-name lang="ja">BSテレ東</display-name>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/logo--bstvtokyo.svg" />
+  </channel>
+  <channel id="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp">
+    <display-name lang="ja">BSテレ東 4K</display-name>
+    <icon src="https://www2.myjcom.jp/special/common/channel_logo/bs_tv_tokyo_4k.jpg" />
+  </channel>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205030000 +0800" stop="20261205043000 +0800">
+    <title lang="zh">マル得！ショッピング　週末早起きＳＰ</title>
+    <desc lang="zh">ジャパネットたかたのテレビショッピング！毎週土曜早朝4時～5時半にレギュラー番組でお届け！ジャパネットならではの大特価商品が登場？お見逃しなく！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205043000 +0800" stop="20261205050000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205050000 +0800" stop="20261205053000 +0800">
+    <title lang="zh">ＢＳテレ東Ｓｈｏｐ</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/d8/03/3ea08bb71ba8c28055d125af30e3.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205053000 +0800" stop="20261205060000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205060000 +0800" stop="20261205063000 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205063000 +0800" stop="20261205070000 +0800">
+    <title lang="zh">孝太郎の爽快ゴルフバトル！【上重聡と真剣バトル！第3戦】</title>
+    <desc lang="zh">ゴルフに情熱を注ぐ俳優・小泉孝太郎がゲストと１対１の真剣勝負！ゴルフのレベルアップを図り、夢のパープレーを目指します。ゲストはフリーアナウンサーの上重聡！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/b4/7c/9bfe9cec6820fd12a1ba7445bc08.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205070000 +0800" stop="20261205073000 +0800">
+    <title lang="zh">おんがく交差点【電子楽器『バイカウントオルガン』の奥深さ】</title>
+    <desc lang="zh">▼ゲストは、プラハ国際オルガンコンクール第1位のオルガニスト東方理紗さん！▼今回は、教会のパイプオルガンを再現した電子楽器『バイカウントオルガン』をご紹介！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/4bb5332105bbd165ae573bf0621fb1c8.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205073000 +0800" stop="20261205080000 +0800">
+    <title lang="zh">エンター・ザ・ミュージック　シベリウス「交響曲第1番」</title>
+    <desc lang="zh">シベリウスの故郷への思いが詰まった「交響曲第1番」を特集。その時代背景や楽曲の特徴を紐解きながら、藤岡幸夫と国立音楽大学オーケストラの共演の模様をお送りする。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/17/3e/987c37b2c60158ea6b41d11024f8.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205080000 +0800" stop="20261205083000 +0800">
+    <title lang="zh">一柳良雄が問う　日本の未来【労働生産性を底上げする現場のエコシステム】</title>
+    <desc lang="zh">▼日本のGDPを増やす鍵は、中小企業の生産性にある。▼AIによる現場の変革から、日本経済の可能性を一柳良雄が探る。（2026年11月28日の再放送）</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/965ae3d67b1d9d458d72be39838f4d8c.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205083000 +0800" stop="20261205090000 +0800">
+    <title lang="zh">ＴＨＥ名門校【桐朋女子中学校・高等学校】</title>
+    <desc lang="zh">▼京大含む国公立大18人、難関私大82人合格の女子校▼高2以降81科目から授業を選択！進路を見据えて学べる環境▼1970年に通知表を廃止！生徒一人ひとりと面談</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/c0/88/c2cb736e933c8c0ec76075ee984f.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205090000 +0800" stop="20261205095500 +0800">
+    <title lang="zh">モーサテサタデー【アメリカ株の23時間取引開始へ】</title>
+    <desc lang="zh">▼日本時間の昼間にアメリカ株の取引開始へ…投資家や証券会社はどう備える？注意点は？▼個人型の確定拠出年金（ｉＤｅＣｏ）拡充でどう変わる？</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/82/94/55df67e4b85121cc9bb0b04fe000.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205095500 +0800" stop="20261205100000 +0800">
+    <title lang="zh">ガイド</title>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205100000 +0800" stop="20261205103000 +0800">
+    <title lang="zh">ジャパ得！ショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205103000 +0800" stop="20261205123000 +0800">
+    <title lang="zh">土曜お昼のミステリー『弁護士　水木邦夫　残り火』伊東四朗</title>
+    <desc lang="zh">冤罪を多く扱った元弁護士・水木(伊東四朗)の前に立花(渡辺いっけい)が現れる。捕まった通り魔犯は冤罪だと主張。救ってほしいとの願いを受け、法廷に戻る決意をする！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/18caa135d993bc8efcec2f3a79d76b85.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205123000 +0800" stop="20261205125900 +0800">
+    <title lang="zh">美と健康の健やかタイム</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205125900 +0800" stop="20261205133000 +0800">
+    <title lang="zh">美と健康の健やかタイム</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205133000 +0800" stop="20261205150000 +0800">
+    <title lang="zh">ウイニング競馬</title>
+    <desc lang="zh">【中山】１０Ｒ鹿島特別　　　　１１ＲステイヤーズＳ（ＧII）【阪神】１１Ｒ鳴尾記念（ＧIII）【中京】１１Ｒ飛騨ステークス</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/b4/52/5ff519276452d900dfae5cf78df6.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205150000 +0800" stop="20261205173000 +0800">
+    <title lang="zh">マル得！ショッピング</title>
+    <desc lang="zh">ジャパネットたかたテレビショッピング。今だけの期間限定商品をお得に手にする大チャンス！さらに生放送だからできる旬な商品をご紹介します！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205173000 +0800" stop="20261205195400 +0800">
+    <title lang="zh">第５９回　日本作詩大賞▼生放送で大賞が今夜決定！今年は厳選１３作品がノミネート</title>
+    <desc lang="zh">豪華歌手が熱唱！青山新・市川由紀乃・伍代夏子・純烈・田川寿美・辰巳ゆうと・中村美律子・松原健之・水森かおり・三山ひろし・モナキ・杜このみ・山内惠介（50音順）</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/e1/47/18bc32db919e7409d5f9337d9bed.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205195400 +0800" stop="20261205200000 +0800">
+    <title lang="zh">教えて！ドクター　家族の健康</title>
+    <desc lang="zh">生活習慣病を中心とした病気と主体的に向き合うために必要な情報を木佐彩子と専門医が紐解いていく。【聞き手】木佐彩子（フリーアナウンサー）</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/a4a77e70ffa6037f3e39ec6dceaab739.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205200000 +0800" stop="20261205205500 +0800">
+    <title lang="zh">ワタシが日本に住む理由【密着４年！震災復興の地で…１人農業！細腕フランス女性】</title>
+    <desc lang="zh">リアル・北の国から？５千坪の荒れ畑を開墾▼収入はジャガイモだけ…お手伝いはヤギ？▼会津なまりにハテナ？頼みの綱は赤べこ？▼チェンソー振り回し…腕太くなりました！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/fb/ff/b3e8d35276ab4d006836e7740353.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205205500 +0800" stop="20261205210000 +0800">
+    <title lang="zh">全力イノベーターズ～未来を創る挑戦者たち～</title>
+    <desc lang="zh">「今よりもっといい未来に…」今までにないものづくりや仕組みづくりに挑戦する若者たちを追いかけ、可能性を応援していきます。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/cc/45/4aecba09c633be0beb2e170ec9df.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205210000 +0800" stop="20261205213000 +0800">
+    <title lang="zh">オードリー春日の知らない街で自腹せんべろ【東急東横線・祐天寺駅】大物芸人乱入！</title>
+    <desc lang="zh">目黒区「祐天寺駅」には素敵な女将の小料理店&amp;amp;ロシア水餃子が名物の酒場&amp;amp;レモンサワー発祥店などオシャレで魅力的な飲食店が続々。さらに突然の大物芸人の乱入に春日仰天</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/0f/73/aebe9788635bacce5d1dfd412b81.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205213000 +0800" stop="20261205215400 +0800">
+    <title lang="zh">卓球ＰＲＯＪＥＣＴ２０２８　【特別版】▼水谷隼が卓球NIPPONのキーマンを直撃！</title>
+    <desc lang="zh">アジア選手権で卓球王国中国を倒しアジアNo.1に輝いた女子日本代表▼女子の指揮をとる中澤鋭監督が緊急出演！世界卓球2028団体戦となる福岡大会で世界一になるための策とは</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/ac/cf/d8b1d97c05f1941afdee90ea6995.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205215400 +0800" stop="20261205220000 +0800">
+    <title lang="zh">わたしのヒュッゲ【ブロードキャスター／ピーター・バラカン（前編）】</title>
+    <desc lang="zh">自宅の「音楽室」には数え切れないほどのレコードやＣＤが積まれている。中でも60年前にロンドンで買った、彼の人生を左右することになる1枚のアルバムはいまだに宝物。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/05/e7/6f1349c8296ccb98044207b8a471.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205220000 +0800" stop="20261205223000 +0800">
+    <title lang="zh">ファッション通信　【Focus　on　Paris2　-2027　S/S-】</title>
+    <desc lang="zh">スペシャル来日取材の「ラコステ」、「トム　フォード」「リック・オウエンス」、「アクセップ」のアトリエ潜入など、パリの今を味わい尽くそう！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/c7/44/08f64ef5ec05bc3c5c9418446047.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205223000 +0800" stop="20261205230000 +0800">
+    <title lang="zh">新美の巨人たち「特急ラピート」大阪を駆ける！独特なデザインの秘密は錦秋の京都に</title>
+    <desc lang="zh">大阪なんばと関空をつなぐ「特急ラピート」。唯一無二の姿を生んだのは鉄道車両初挑戦の建築家！レトロフューチャーの美学…デザイン誕生の秘密が錦秋の京都に。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/7c/c4/49b5659011edf1ce017fe392c935.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205230000 +0800" stop="20261205233000 +0800">
+    <title lang="zh">私があなたといる理由２　第９話【許せない過去】</title>
+    <desc lang="zh">グアムを舞台に8人の男女が“本物の愛”と“許し”を模索するヒューマンドラマ▼想い合う平川と文枝。2人の行き着く未来とは。ゆかりを想う池松も、大きな決断をする。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/83/85/25a99ce4f4dc12f3e89cc2cc3dde.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261205233000 +0800" stop="20261206000000 +0800">
+    <title lang="zh">ショップジャパン</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206000000 +0800" stop="20261206002900 +0800">
+    <title lang="zh">スポーツリアライブ</title>
+    <desc lang="zh">“アスリートやその試合に秘められた「Real」を伝え、スポーツの「Live」が体感できる番組”をコンセプトに、野球・サッカー・五輪種目などを独自目線でお届けします！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/1f/a4/ff1303c072c36558ac8da8d1706a.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206002900 +0800" stop="20261206003400 +0800">
+    <title lang="zh">ＷＥＥＫＬＹ　ＰＩＮＧ　ＰＯＮＧ　ＮＥＷＳ</title>
+    <desc lang="zh">PING　PONG(卓球)の魅力をお届けする全く新しい形のニュース番組が誕生！卓球伝道師の福澤朗をMCに迎え、解説委員には謎のパンダ二頭という異色のメンバーでお送りします！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/57/a4/07fce95f9d0bbe6b064c26cfbc43.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206003400 +0800" stop="20261206003900 +0800">
+    <title lang="zh">Ｄの旋律～ダンスと音楽のシンフォニー～</title>
+    <desc lang="zh">ヴァイオリニスト古澤巖が奏でる名曲にのせて、日本の社交ダンス界のトップダンサーがダンスを披露する。今宵は「Paganinista」</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206003900 +0800" stop="20261206010800 +0800">
+    <title lang="zh">ショップジャパン</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206010800 +0800" stop="20261206013300 +0800">
+    <title lang="zh">美のショッピング</title>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206013300 +0800" stop="20261206020200 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206020200 +0800" stop="20261206023100 +0800">
+    <title lang="zh">トクトク健康セレクション</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206023100 +0800" stop="20261206030000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206030000 +0800" stop="20261206033000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206033000 +0800" stop="20261206040000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206040000 +0800" stop="20261206043000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206043000 +0800" stop="20261206060000 +0800">
+    <title lang="zh">ＢＳものスタサンデー</title>
+    <desc lang="zh">「も」っといい商品を教えて！！「の」んびりしてはいられない「ス」ぐに買いたくなっちゃう商品を「タ」っぷりとご紹介するショッピング番組</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206060000 +0800" stop="20261206063000 +0800">
+    <title lang="zh">ポケットモンスター【災厄のパルデア　――驀進】</title>
+    <desc lang="zh">さいやくポケモンたちに歯が立たなかったリコたち。さいやくポケモンたちはなぜ暴れるのか？その4匹がテーブルシティへ向かっている報せが。このままだと学園祭が危ない！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/58/d2/24913e236bbfeec6b6783845d2e6.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206063000 +0800" stop="20261206070000 +0800">
+    <title lang="zh">ゴルフ交遊抄【前田智徳×川上憲伸】</title>
+    <desc lang="zh">ゴルフを楽しみ人生を語らう素敵な友と来てくれたのは元プロ野球選手の前田智徳さんと川上憲伸さん！今回はゲスト同士が対決するニアピン三番勝負スペシャル！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/56/77/3f9eaa2ca8a0cbab7450420a1b1f.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206070000 +0800" stop="20261206080000 +0800">
+    <title lang="zh">ゴルフ侍、見参！【真剣勝負！小達敏昭プロｖｓトップアマチュア】</title>
+    <desc lang="zh">ホームコースを代表するトップアマが、シニアプロにハンデ無しの真剣勝負を挑む。“アマの意地VSプロのプライド”ここにゴルフの奥義が凝縮されている！◆４Ｋ制作</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/07/65/8f1e9e30bcc55fe282d81d7bc820.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206080000 +0800" stop="20261206083000 +0800">
+    <title lang="zh">孝太郎の爽快ゴルフバトル！【上重聡と真剣バトル！最終戦】</title>
+    <desc lang="zh">ゴルフに情熱を注ぐ俳優・小泉孝太郎がゲストと１対１の真剣勝負！ゴルフのレベルアップを図り、夢のパープレーを目指します。ゲストはフリーアナウンサーの上重聡！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/52/c6/324d4a4df3ca70d4c7938bc34479.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206083000 +0800" stop="20261206090000 +0800">
+    <title lang="zh">日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】</title>
+    <desc lang="zh">▼財源プロジェクトチームの座長だが…消費税減税に反対？▼防衛力強化は喫緊の課題でも…財政的に一定の限度？▼日本のアート市場活性化に尽力…国際的な存在感は？</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/4b/1c/75a3ea2d969f05d8db2403246d4b.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206090000 +0800" stop="20261206093000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206093000 +0800" stop="20261206102500 +0800">
+    <title lang="zh">なないろ日和！</title>
+    <desc lang="zh">薬丸裕英と香坂みゆきのＭＣでお送りする『なにかいいことありそうな』生活情報番組！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/59/82/186fd92f8ae4929f2b5e301048c9.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206102500 +0800" stop="20261206105500 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206105500 +0800" stop="20261206130000 +0800">
+    <title lang="zh">傑作ミステリー『西村京太郎サスペンス　トラベルライター青木亜木子』主演・友近</title>
+    <desc lang="zh">『湯煙の中の殺意』旅行誌の記者・青木亜木子が取材先の伊豆の旅館で不審な手紙を発見した直後、旅館の美人姉妹の姉が遺体となって発見されて…≪出演≫友近、泉谷しげる(他)</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/1ed6e5c2c7b87b54efabad35a1a8780f.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206130000 +0800" stop="20261206133000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206133000 +0800" stop="20261206140000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206140000 +0800" stop="20261206150000 +0800">
+    <title lang="zh">となりのスゴイ家【葉山・海まで1分！木の温もり感じる家▼形を変えられる!?家】</title>
+    <desc lang="zh">葉山の海まで徒歩１分の好立地！海が好きな夫婦が建てたスゴイ家▼２５帖超ＬＤＫに薪ストーブ＆ヌックでくつろげる～ぅ！▼生活に合わせて進化！用途が選べる地下室って？</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/8f/85/215ccc649c57d1aa7082fc904ee2.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206150000 +0800" stop="20261206155400 +0800">
+    <title lang="zh">ＢＯＡＴ　ＲＡＣＥプレミア　全力ＹＥＬＬ！ボートレーススピリッツ</title>
+    <desc lang="zh">磯山さやか＆渡辺将司＆野沢春日とボートレースを全力で応援！レーサーの素顔や魅力を紹介！　レースは蒲郡GI、徳山GI、大村の３つを生中継！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/8b/ca/4a67d3dcf018c9950724c5fd46ce.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206155400 +0800" stop="20261206164500 +0800">
+    <title lang="zh">虎ノ門市場スペシャル</title>
+    <desc lang="zh">日本全国の食文化をお伝えします。地方に伝わる昔ながらの伝統の味や、いま進化を遂げている新しい味など、こだわりの生産者や料理人に密着取材します。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/98/df/c6e17fa5b82a58e5c09ce2d2b258.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206164500 +0800" stop="20261206171500 +0800">
+    <title lang="zh">飯尾和樹の『ずん喫茶』＜東急池上線沿線＞の飯尾さんも通った名店は…ピザが絶品！</title>
+    <desc lang="zh">喫茶店が大好きな“ずんの飯尾和樹”の喫茶店めぐり旅。美味しいコーヒーに、マスターや常連さんと愉快なおしゃべり。入店から退店まで飯尾さん目線で楽しむ喫茶店番組</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/e3/5c/6ac674b15ae1163184bc7703eb04.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206171500 +0800" stop="20261206175500 +0800">
+    <title lang="zh">孤独のグルメSeason3　＃９「練馬区小竹向原のローストポークサンドイッチ朝食」</title>
+    <desc lang="zh">異色のグルメコミックを松重豊主演で実写ドラマ化！輸入雑貨商を営む井之頭五郎は仕事で訪れた町で、ふと店に立ち寄り食事をするのだが…。今回は「小竹向原」。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/592a569b6b10b89597e1aae7421e1f40.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206175500 +0800" stop="20261206180000 +0800">
+    <title lang="zh">ガイド</title>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206180000 +0800" stop="20261206200000 +0800">
+    <title lang="zh">あの年この歌【坂本九、西城秀樹】昭和～令和ニッポンを元気にした希望の歌！</title>
+    <desc lang="zh">▼昭和54年の大ヒット！西城秀樹のアノ名曲▼三波春夫＆中村八大の大阪万博テーマ曲！▼巨人の星、アタックNo1アニメ主題歌特集▼坂本九、小泉今日子、氷川きよし、ZARD他</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/2e/d4/3387bdc7838346dd81d2770de806.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206200000 +0800" stop="20261206205500 +0800">
+    <title lang="zh">スゴイ家【デザイン賞2冠】9分割(秘)間取り平屋▼【5.4m吹き抜け】巨大本棚</title>
+    <desc lang="zh">▼【2024グッドデザイン賞＆ウッドデザイン賞】杉の化粧垂木が美しい回遊大空間▼【レス・イズ・モア】装飾を削ぎ落とした洗練の大空間▼視線遮る中庭＆カフェ風キッチン</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/c5/61/c6f83874988ab162d30bc7ec9d14.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206205500 +0800" stop="20261206210000 +0800">
+    <title lang="zh">全力イノベーターズ～未来を創る挑戦者たち～</title>
+    <desc lang="zh">「今よりもっといい未来に…」今までにないものづくりや仕組みづくりに挑戦する若者たちを追いかけ、可能性を応援していきます。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/cc/45/4aecba09c633be0beb2e170ec9df.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206210000 +0800" stop="20261206213000 +0800">
+    <title lang="zh">【中小企業奮闘記】グロースの翼　～むさし野自然農場（埼玉県三芳町）</title>
+    <desc lang="zh">江戸時代から続くサツマイモ農家▼１０代目は法科大学院から就農へ▼生産・加工・流通販売で作物の価値を高める▼焼きだけではない広がるアレンジ▼大人気のイモカフェ拝見</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/88/ce/3563dfcb0b2e46596a3328d9e01b.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206213000 +0800" stop="20261206222500 +0800">
+    <title lang="zh">ガイアの夜明け【激変!インバウンド新時代「ニッポンの文化」で大逆転！】</title>
+    <desc lang="zh">2025年の訪日外国人客は過去最高の4268万人。インバウンド新時代、“ニッポンの文化”は地域の未来を変えられるのか。その挑戦に密着する。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/22/66/fa07420c7d6627f108b904ef2e2c.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206222500 +0800" stop="20261206225500 +0800">
+    <title lang="zh">辰巳琢郎の葡萄酒浪漫【ゲスト：髭男爵・ひぐち君　加藤夕夏】</title>
+    <desc lang="zh">今回はスタジオを飛び出し北海道・余市へ！旅のお供はお笑い芸人・髭男爵ひぐち君と俳優の加藤夕夏さん！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/be642590d0d484647640a0b22819aede.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206225500 +0800" stop="20261206230000 +0800">
+    <title lang="zh">シネマアディクト『大富豪になるための正しい殺し方』</title>
+    <desc lang="zh">莫大な遺産と“ふさわしい人生”を取り戻すため、男が挑んだ計画とは？　グレン・パウエル主演『大富豪になるための正しい殺し方』（公開中）を渡邉美穂がオススメ！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/9c/bf/ac6b7bc1a677a52d8ab70724d978.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206230000 +0800" stop="20261206234000 +0800">
+    <title lang="zh">まめとむぎ</title>
+    <desc lang="zh">社内不倫で仕事も恋も失った麦。思い出の居酒屋〈大豆堂〉で店主・まめと出会い、塩麹作りをきっかけに発酵の魅力に目覚め、どん底から再出発し、店の立て直しを始める。</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/57/66/e7c2ce7fb51da71766484a8a7b4f.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261206234000 +0800" stop="20261207001000 +0800">
+    <title lang="zh">ライフトレード　第9話　クズのフルコース夫に痛烈ビンタ！！</title>
+    <desc lang="zh">沼系イケメン黒服が明かすホスト時代の過ちと猛毒母との因縁。主婦は娘を殴った夫に痛烈ビンタを食らわせ家を飛び出し、キャバ嬢と主婦と娘の奇妙な3人共同生活が開始！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/42/3a/c45ab4c9d77b6b0b009ef5f1b1ca.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207001000 +0800" stop="20261207004000 +0800">
+    <title lang="zh">Hello!　Music　Lab。</title>
+    <desc lang="zh">ハロー！プロジェクトの楽曲に焦点を当てた音楽番組▼ハロプロメンバーリクエストランキング！２冠メンバーが特別歌唱▼モー娘。小田さくら卒業前ラストメッセージ</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/67/93/8ad37805f8d3af4c502d31a07a2f.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207004000 +0800" stop="20261207005600 +0800">
+    <title lang="zh">スポーツリアライブ</title>
+    <desc lang="zh">“アスリートやその試合に秘められた「Real」を伝え、スポーツの「Live」が体感できる番組”をコンセプトに、野球・サッカー・五輪種目などを独自目線でお届けします！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/1f/a4/ff1303c072c36558ac8da8d1706a.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207005600 +0800" stop="20261207010500 +0800">
+    <title lang="zh">シネマアディクト『ハウスメイド』</title>
+    <desc lang="zh">住み込み家政婦として雇われた女性が見た、豪邸の秘密とは…。ベストセラー小説を映画化した予測不能のサスペンス『ハウスメイド』（公開中）を渡邉美穂がオススメ！</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/9c/bf/ac6b7bc1a677a52d8ab70724d978.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207010500 +0800" stop="20261207013500 +0800">
+    <title lang="zh">嘘をついた私たちEP9【なりたい自分】</title>
+    <desc lang="zh">桜(渡邉美穂)に会いに行ったすず(浅川梨奈)はみの(池田匡志)との子を妊娠したとわかる。一方、三田(砂田将宏)はみのに会いに行く。荒んでいたみのにも気持ちの変化が訪れ…</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/e4/55/4a49ad4cdf98702a1a154f64b168.jpg" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207013500 +0800" stop="20261207020400 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207020400 +0800" stop="20261207023300 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207023300 +0800" stop="20261207030200 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo.jp@SD@tv_tokyo_co_jp" start="20261207030200 +0800" stop="20261207033100 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.bs-tvtokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo.png" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205030000 +0800" stop="20261205043000 +0800">
+    <title lang="zh">マル得！ショッピング　週末早起きＳＰ</title>
+    <desc lang="zh">ジャパネットたかたのテレビショッピング！毎週土曜早朝4時～5時半にレギュラー番組でお届け！ジャパネットならではの大特価商品が登場？お見逃しなく！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205043000 +0800" stop="20261205050000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205050000 +0800" stop="20261205053000 +0800">
+    <title lang="zh">ＢＳテレ東Ｓｈｏｐ</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205053000 +0800" stop="20261205060000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205060000 +0800" stop="20261205063000 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205063000 +0800" stop="20261205070000 +0800">
+    <title lang="zh">孝太郎の爽快ゴルフバトル！【上重聡と真剣バトル！第3戦】</title>
+    <desc lang="zh">ゴルフに情熱を注ぐ俳優・小泉孝太郎がゲストと１対１の真剣勝負！ゴルフのレベルアップを図り、夢のパープレーを目指します。ゲストはフリーアナウンサーの上重聡！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205070000 +0800" stop="20261205073000 +0800">
+    <title lang="zh">おんがく交差点【電子楽器『バイカウントオルガン』の奥深さ】</title>
+    <desc lang="zh">▼ゲストは、プラハ国際オルガンコンクール第1位のオルガニスト東方理紗さん！▼今回は、教会のパイプオルガンを再現した電子楽器『バイカウントオルガン』をご紹介！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205073000 +0800" stop="20261205080000 +0800">
+    <title lang="zh">エンター・ザ・ミュージック　シベリウス「交響曲第1番」</title>
+    <desc lang="zh">シベリウスの故郷への思いが詰まった「交響曲第1番」を特集。その時代背景や楽曲の特徴を紐解きながら、藤岡幸夫と国立音楽大学オーケストラの共演の模様をお送りする。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205080000 +0800" stop="20261205083000 +0800">
+    <title lang="zh">一柳良雄が問う　日本の未来【労働生産性を底上げする現場のエコシステム】</title>
+    <desc lang="zh">▼日本のGDPを増やす鍵は、中小企業の生産性にある。▼AIによる現場の変革から、日本経済の可能性を一柳良雄が探る。（2026年11月28日の再放送）</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205083000 +0800" stop="20261205090000 +0800">
+    <title lang="zh">ＴＨＥ名門校【桐朋女子中学校・高等学校】</title>
+    <desc lang="zh">▼京大含む国公立大18人、難関私大82人合格の女子校▼高2以降81科目から授業を選択！進路を見据えて学べる環境▼1970年に通知表を廃止！生徒一人ひとりと面談</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205090000 +0800" stop="20261205095500 +0800">
+    <title lang="zh">モーサテサタデー【アメリカ株の23時間取引開始へ】</title>
+    <desc lang="zh">▼日本時間の昼間にアメリカ株の取引開始へ…投資家や証券会社はどう備える？注意点は？▼個人型の確定拠出年金（ｉＤｅＣｏ）拡充でどう変わる？</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205095500 +0800" stop="20261205100000 +0800">
+    <title lang="zh">ガイド</title>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205100000 +0800" stop="20261205103000 +0800">
+    <title lang="zh">ジャパ得！ショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205103000 +0800" stop="20261205123000 +0800">
+    <title lang="zh">土曜お昼のミステリー『弁護士　水木邦夫　残り火』伊東四朗</title>
+    <desc lang="zh">冤罪を多く扱った元弁護士・水木(伊東四朗)の前に立花(渡辺いっけい)が現れる。捕まった通り魔犯は冤罪だと主張。救ってほしいとの願いを受け、法廷に戻る決意をする！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205123000 +0800" stop="20261205125900 +0800">
+    <title lang="zh">美と健康の健やかタイム</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205125900 +0800" stop="20261205133000 +0800">
+    <title lang="zh">美と健康の健やかタイム</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205133000 +0800" stop="20261205150000 +0800">
+    <title lang="zh">ウイニング競馬</title>
+    <desc lang="zh">【中山】１０Ｒ鹿島特別　　　　１１ＲステイヤーズＳ（ＧⅡ）【阪神】１１Ｒ鳴尾記念（ＧⅢ）【中京】１１Ｒ飛騨ステークス</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205150000 +0800" stop="20261205173000 +0800">
+    <title lang="zh">マル得！ショッピング</title>
+    <desc lang="zh">ジャパネットたかたテレビショッピング。今だけの期間限定商品をお得に手にする大チャンス！さらに生放送だからできる旬な商品をご紹介します！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205173000 +0800" stop="20261205195400 +0800">
+    <title lang="zh">第５９回　日本作詩大賞▼生放送で大賞が今夜決定！今年は厳選１３作品がノミネート</title>
+    <desc lang="zh">豪華歌手が熱唱！青山新・市川由紀乃・伍代夏子・純烈・田川寿美・辰巳ゆうと・中村美律子・松原健之・水森かおり・三山ひろし・モナキ・杜このみ・山内惠介（50音順）</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205195400 +0800" stop="20261205200000 +0800">
+    <title lang="zh">教えて！ドクター　家族の健康</title>
+    <desc lang="zh">生活習慣病を中心とした病気と主体的に向き合うために必要な情報を木佐彩子と専門医が紐解いていく。【聞き手】木佐彩子（フリーアナウンサー）</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205200000 +0800" stop="20261205205500 +0800">
+    <title lang="zh">ワタシが日本に住む理由【密着４年！震災復興の地で…１人農業！細腕フランス女性】</title>
+    <desc lang="zh">リアル・北の国から？５千坪の荒れ畑を開墾▼収入はジャガイモだけ…お手伝いはヤギ？▼会津なまりにハテナ？頼みの綱は赤べこ？▼チェンソー振り回し…腕太くなりました！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205205500 +0800" stop="20261205210000 +0800">
+    <title lang="zh">全力イノベーターズ～未来を創る挑戦者たち～</title>
+    <desc lang="zh">「今よりもっといい未来に…」今までにないものづくりや仕組みづくりに挑戦する若者たちを追いかけ、可能性を応援していきます。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205210000 +0800" stop="20261205213000 +0800">
+    <title lang="zh">オードリー春日の知らない街で自腹せんべろ【東急東横線・祐天寺駅】大物芸人乱入！</title>
+    <desc lang="zh">目黒区「祐天寺駅」には素敵な女将の小料理店&amp;amp;ロシア水餃子が名物の酒場&amp;amp;レモンサワー発祥店などオシャレで魅力的な飲食店が続々。さらに突然の大物芸人の乱入に春日仰天</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205213000 +0800" stop="20261205215400 +0800">
+    <title lang="zh">卓球ＰＲＯＪＥＣＴ２０２８　【特別版】▼水谷隼が卓球NIPPONのキーマンを直撃！</title>
+    <desc lang="zh">アジア選手権で卓球王国中国を倒しアジアNo.1に輝いた女子日本代表▼女子の指揮をとる中澤鋭監督が緊急出演！世界卓球2028団体戦となる福岡大会で世界一になるための策とは</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205215400 +0800" stop="20261205220000 +0800">
+    <title lang="zh">わたしのヒュッゲ【ブロードキャスター／ピーター・バラカン（前編）】</title>
+    <desc lang="zh">自宅の「音楽室」には数え切れないほどのレコードやＣＤが積まれている。中でも60年前にロンドンで買った、彼の人生を左右することになる1枚のアルバムはいまだに宝物。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205220000 +0800" stop="20261205223000 +0800">
+    <title lang="zh">ファッション通信　【Focus　on　Paris2　-2027　S/S-】</title>
+    <desc lang="zh">スペシャル来日取材の「ラコステ」、「トム　フォード」「リック・オウエンス」、「アクセップ」のアトリエ潜入など、パリの今を味わい尽くそう！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205223000 +0800" stop="20261205230000 +0800">
+    <title lang="zh">新美の巨人たち「特急ラピート」大阪を駆ける！独特なデザインの秘密は錦秋の京都に</title>
+    <desc lang="zh">大阪なんばと関空をつなぐ「特急ラピート」。唯一無二の姿を生んだのは鉄道車両初挑戦の建築家！レトロフューチャーの美学…デザイン誕生の秘密が錦秋の京都に。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205230000 +0800" stop="20261205233000 +0800">
+    <title lang="zh">私があなたといる理由２　第９話【許せない過去】</title>
+    <desc lang="zh">グアムを舞台に8人の男女が“本物の愛”と“許し”を模索するヒューマンドラマ▼想い合う平川と文枝。2人の行き着く未来とは。ゆかりを想う池松も、大きな決断をする。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261205233000 +0800" stop="20261206000000 +0800">
+    <title lang="zh">ショップジャパン</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206000000 +0800" stop="20261206002900 +0800">
+    <title lang="zh">スポーツリアライブ</title>
+    <desc lang="zh">“アスリートやその試合に秘められた「Real」を伝え、スポーツの「Live」が体感できる番組”をコンセプトに、野球・サッカー・五輪種目などを独自目線でお届けします！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206002900 +0800" stop="20261206003400 +0800">
+    <title lang="zh">ＷＥＥＫＬＹ　ＰＩＮＧ　ＰＯＮＧ　ＮＥＷＳ</title>
+    <desc lang="zh">PING　PONG(卓球)の魅力をお届けする全く新しい形のニュース番組が誕生！卓球伝道師の福澤朗をMCに迎え、解説委員には謎のパンダ二頭という異色のメンバーでお送りします！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206003400 +0800" stop="20261206003900 +0800">
+    <title lang="zh">Ｄの旋律～ダンスと音楽のシンフォニー～</title>
+    <desc lang="zh">ヴァイオリニスト古澤巖が奏でる名曲にのせて、日本の社交ダンス界のトップダンサーがダンスを披露する。今宵は「Paganinista」</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206003900 +0800" stop="20261206010800 +0800">
+    <title lang="zh">ショップジャパン</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206010800 +0800" stop="20261206013300 +0800">
+    <title lang="zh">美のショッピング</title>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206013300 +0800" stop="20261206020200 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206020200 +0800" stop="20261206023100 +0800">
+    <title lang="zh">トクトク健康セレクション</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206023100 +0800" stop="20261206030000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206030000 +0800" stop="20261206033000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206033000 +0800" stop="20261206040000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206040000 +0800" stop="20261206043000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206043000 +0800" stop="20261206060000 +0800">
+    <title lang="zh">ＢＳものスタサンデー</title>
+    <desc lang="zh">「も」っといい商品を教えて！！「の」んびりしてはいられない「ス」ぐに買いたくなっちゃう商品を「タ」っぷりとご紹介するショッピング番組</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206060000 +0800" stop="20261206063000 +0800">
+    <title lang="zh">ポケットモンスター【災厄のパルデア　――驀進】</title>
+    <desc lang="zh">さいやくポケモンたちに歯が立たなかったリコたち。さいやくポケモンたちはなぜ暴れるのか？その4匹がテーブルシティへ向かっている報せが。このままだと学園祭が危ない！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206063000 +0800" stop="20261206070000 +0800">
+    <title lang="zh">ゴルフ交遊抄【前田智徳×川上憲伸】</title>
+    <desc lang="zh">ゴルフを楽しみ人生を語らう素敵な友と来てくれたのは元プロ野球選手の前田智徳さんと川上憲伸さん！今回はゲスト同士が対決するニアピン三番勝負スペシャル！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206070000 +0800" stop="20261206080000 +0800">
+    <title lang="zh">ゴルフ侍、見参！【真剣勝負！小達敏昭プロｖｓトップアマチュア】</title>
+    <desc lang="zh">ホームコースを代表するトップアマが、シニアプロにハンデ無しの真剣勝負を挑む。“アマの意地VSプロのプライド”ここにゴルフの奥義が凝縮されている！◆４Ｋ制作</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206080000 +0800" stop="20261206083000 +0800">
+    <title lang="zh">孝太郎の爽快ゴルフバトル！【上重聡と真剣バトル！最終戦】</title>
+    <desc lang="zh">ゴルフに情熱を注ぐ俳優・小泉孝太郎がゲストと１対１の真剣勝負！ゴルフのレベルアップを図り、夢のパープレーを目指します。ゲストはフリーアナウンサーの上重聡！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206083000 +0800" stop="20261206090000 +0800">
+    <title lang="zh">日曜サロン【河野太郎（自民党）…「防衛予算は優先順位が必要」】</title>
+    <desc lang="zh">▼財源プロジェクトチームの座長だが…消費税減税に反対？▼防衛力強化は喫緊の課題でも…財政的に一定の限度？▼日本のアート市場活性化に尽力…国際的な存在感は？</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206090000 +0800" stop="20261206093000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206093000 +0800" stop="20261206102500 +0800">
+    <title lang="zh">なないろ日和！</title>
+    <desc lang="zh">薬丸裕英と香坂みゆきのＭＣでお送りする『なにかいいことありそうな』生活情報番組！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206102500 +0800" stop="20261206105500 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206105500 +0800" stop="20261206130000 +0800">
+    <title lang="zh">傑作ミステリー『西村京太郎サスペンス　トラベルライター青木亜木子』主演・友近</title>
+    <desc lang="zh">『湯煙の中の殺意』旅行誌の記者・青木亜木子が取材先の伊豆の旅館で不審な手紙を発見した直後、旅館の美人姉妹の姉が遺体となって発見されて…≪出演≫友近、泉谷しげる</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206130000 +0800" stop="20261206133000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206133000 +0800" stop="20261206140000 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206140000 +0800" stop="20261206150000 +0800">
+    <title lang="zh">となりのスゴイ家【葉山・海まで1分！木の温もり感じる家▼形を変えられる!?家】</title>
+    <desc lang="zh">葉山の海まで徒歩１分の好立地！海が好きな夫婦が建てたスゴイ家▼２５帖超ＬＤＫに薪ストーブ＆ヌックでくつろげる～ぅ！▼生活に合わせて進化！用途が選べる地下室って？</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206150000 +0800" stop="20261206155400 +0800">
+    <title lang="zh">ＢＯＡＴ　ＲＡＣＥプレミア　全力ＹＥＬＬ！ボートレーススピリッツ</title>
+    <desc lang="zh">磯山さやか＆渡辺将司＆野沢春日とボートレースを全力で応援！レーサーの素顔や魅力を紹介！　レースは蒲郡GⅠ、徳山GⅠ、大村の３つを生中継！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206155400 +0800" stop="20261206164500 +0800">
+    <title lang="zh">虎ノ門市場スペシャル</title>
+    <desc lang="zh">日本全国の食文化をお伝えします。地方に伝わる昔ながらの伝統の味や、いま進化を遂げている新しい味など、こだわりの生産者や料理人に密着取材します。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206164500 +0800" stop="20261206171500 +0800">
+    <title lang="zh">飯尾和樹の『ずん喫茶』＜東急池上線沿線＞の飯尾さんも通った名店は…ピザが絶品！</title>
+    <desc lang="zh">喫茶店が大好きな“ずんの飯尾和樹”の喫茶店めぐり旅。美味しいコーヒーに、マスターや常連さんと愉快なおしゃべり。入店から退店まで飯尾さん目線で楽しむ喫茶店番組</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206171500 +0800" stop="20261206175500 +0800">
+    <title lang="zh">孤独のグルメSeason3　＃９「練馬区小竹向原のローストポークサンドイッチ朝食」</title>
+    <desc lang="zh">異色のグルメコミックを松重豊主演で実写ドラマ化！輸入雑貨商を営む井之頭五郎は仕事で訪れた町で、ふと店に立ち寄り食事をするのだが…。今回は「小竹向原」。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206175500 +0800" stop="20261206180000 +0800">
+    <title lang="zh">ガイド</title>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206180000 +0800" stop="20261206200000 +0800">
+    <title lang="zh">あの年この歌【坂本九、西城秀樹】昭和～令和ニッポンを元気にした希望の歌！</title>
+    <desc lang="zh">▼昭和54年の大ヒット！西城秀樹のアノ名曲▼三波春夫＆中村八大の大阪万博テーマ曲！▼巨人の星、アタックNo1アニメ主題歌特集▼坂本九、小泉今日子、氷川きよし、ZARD他</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206200000 +0800" stop="20261206205500 +0800">
+    <title lang="zh">スゴイ家【デザイン賞2冠】9分割[秘]間取り平屋▼【5.4m吹き抜け】巨大本棚</title>
+    <desc lang="zh">▼【2024グッドデザイン賞＆ウッドデザイン賞】杉の化粧垂木が美しい回遊大空間▼【レス・イズ・モア】装飾を削ぎ落とした洗練の大空間▼視線遮る中庭＆カフェ風キッチン</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206205500 +0800" stop="20261206210000 +0800">
+    <title lang="zh">全力イノベーターズ～未来を創る挑戦者たち～</title>
+    <desc lang="zh">「今よりもっといい未来に…」今までにないものづくりや仕組みづくりに挑戦する若者たちを追いかけ、可能性を応援していきます。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206210000 +0800" stop="20261206213000 +0800">
+    <title lang="zh">【中小企業奮闘記】グロースの翼　～むさし野自然農場（埼玉県三芳町）</title>
+    <desc lang="zh">江戸時代から続くサツマイモ農家▼１０代目は法科大学院から就農へ▼生産・加工・流通販売で作物の価値を高める▼焼きだけではない広がるアレンジ▼大人気のイモカフェ拝見</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206213000 +0800" stop="20261206222500 +0800">
+    <title lang="zh">ガイアの夜明け【激変!インバウンド新時代「ニッポンの文化」で大逆転！】</title>
+    <desc lang="zh">2025年の訪日外国人客は過去最高の4268万人。インバウンド新時代、“ニッポンの文化”は地域の未来を変えられるのか。その挑戦に密着する。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206222500 +0800" stop="20261206225500 +0800">
+    <title lang="zh">辰巳琢郎の葡萄酒浪漫【ゲスト：髭男爵・ひぐち君　加藤夕夏】</title>
+    <desc lang="zh">今回はスタジオを飛び出し北海道・余市へ！旅のお供はお笑い芸人・髭男爵ひぐち君と俳優の加藤夕夏さん！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206225500 +0800" stop="20261206230000 +0800">
+    <title lang="zh">シネマアディクト『大富豪になるための正しい殺し方』</title>
+    <desc lang="zh">莫大な遺産と“ふさわしい人生”を取り戻すため、男が挑んだ計画とは？　グレン・パウエル主演『大富豪になるための正しい殺し方』（公開中）を渡邉美穂がオススメ！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206230000 +0800" stop="20261206234000 +0800">
+    <title lang="zh">まめとむぎ</title>
+    <desc lang="zh">社内不倫で仕事も恋も失った麦。思い出の居酒屋〈大豆堂〉で店主・まめと出会い、塩麹作りをきっかけに発酵の魅力に目覚め、どん底から再出発し、店の立て直しを始める。</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261206234000 +0800" stop="20261207001000 +0800">
+    <title lang="zh">ライフトレード　第9話　クズのフルコース夫に痛烈ビンタ！！</title>
+    <desc lang="zh">沼系イケメン黒服が明かすホスト時代の過ちと猛毒母との因縁。主婦は娘を殴った夫に痛烈ビンタを食らわせ家を飛び出し、キャバ嬢と主婦と娘の奇妙な3人共同生活が開始！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207001000 +0800" stop="20261207004000 +0800">
+    <title lang="zh">Hello!　Music　Lab。</title>
+    <desc lang="zh">ハロー！プロジェクトの楽曲に焦点を当てた音楽番組▼ハロプロメンバーリクエストランキング！２冠メンバーが特別歌唱▼モー娘。小田さくら卒業前ラストメッセージ</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207004000 +0800" stop="20261207005600 +0800">
+    <title lang="zh">スポーツリアライブ</title>
+    <desc lang="zh">“アスリートやその試合に秘められた「Real」を伝え、スポーツの「Live」が体感できる番組”をコンセプトに、野球・サッカー・五輪種目などを独自目線でお届けします！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207005600 +0800" stop="20261207010500 +0800">
+    <title lang="zh">シネマアディクト『ハウスメイド』</title>
+    <desc lang="zh">住み込み家政婦として雇われた女性が見た、豪邸の秘密とは…。ベストセラー小説を映画化した予測不能のサスペンス『ハウスメイド』（公開中）を渡邉美穂がオススメ！</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207010500 +0800" stop="20261207013500 +0800">
+    <title lang="zh">嘘をついた私たちEP9【なりたい自分】</title>
+    <desc lang="zh">桜(渡邉美穂)に会いに行ったすず(浅川梨奈)はみの(池田匡志)との子を妊娠したとわかる。一方、三田(砂田将宏)はみのに会いに行く。荒んでいたみのにも気持ちの変化が訪れ…</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207013500 +0800" stop="20261207020400 +0800">
+    <title lang="zh">美と健康のショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207020400 +0800" stop="20261207023300 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+  <programme channel="BSTVTokyo4K.jp@SD@tv_tokyo_co_jp" start="20261207023300 +0800" stop="20261207030200 +0800">
+    <title lang="zh">テレビショッピング</title>
+    <desc lang="zh">便利な商品をお届け</desc>
+    <icon src="https://www.tv-tokyo.co.jp/tbcms/assets/images/alt_bs-tv-tokyo-4k.png?width=320&amp;height=180&amp;color=ffffff" />
+  </programme>
+</tv>

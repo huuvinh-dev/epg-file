@@ -1,0 +1,808 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="tvb">
+  <channel id="TVBPlus.hk@tvb">
+    <display-name lang="en">TVB Plus</display-name>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </channel>
+  <channel id="TVBNewsChannel.hk@tvb">
+    <display-name lang="zh">無綫新聞台</display-name>
+    <display-name lang="en">TVB News Channel</display-name>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </channel>
+  <channel id="Jade.hk@tvb">
+    <display-name lang="zh">翡翠台</display-name>
+    <display-name lang="en">Jade</display-name>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </channel>
+  <channel id="Pearl.hk@tvb">
+    <display-name lang="zh">明珠台</display-name>
+    <display-name lang="en">Pearl</display-name>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </channel>
+  <programme channel="TVBPlus.hk@tvb" start="20261205060000 +0800" stop="20261205063000 +0800">
+    <title lang="zh">兄弟幫[粵]</title>
+    <desc lang="zh">歌手衛詩早前跟隨教會遠赴盧旺達、烏干達兩個非洲國家，探訪窮困家庭和學童，得着不淺！當地衛生、治安情況較差，啟程前有甚麼要準備？這趟旅程，衛詩攜同木結他和當地家庭分享音樂，並細聽他們的故事。她亦試過在孤兒院為病童祈禱，竟見證到信仰力量？另一次買肉送往學校，小朋友臉上的喜悅神情更教她難忘！眼見當地人生活樸素簡單，卻容易滿足、喜樂，衛詩覺得要更珍惜現時擁有的一切！她還計劃明夏邀同姐姐衛蘭，再向非洲出發。</desc>
+    <credits>
+      <actor>林盛斌</actor>
+      <actor>梁競徽</actor>
+      <actor>王梓軒</actor>
+      <actor>范振鋒</actor>
+      <actor>陳國峰</actor>
+      <actor>吳業坤</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/gV8z-TSsO5QzIP7P9qfH3vnqGAc=/0x0/public/programme/banner/202302/b0880ed7-a802-4f99-8f66-51af0bb3e856.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205063000 +0800" stop="20261205070000 +0800">
+    <title lang="zh">兄弟幫[粵]</title>
+    <desc lang="zh">歌手衛詩近期有不少音樂計劃，除了已推出新歌，還正籌備專輯及個人演唱會。她更透露花了一年時間寫英文歌，惟不滿意效果，究竟差在哪裡？為了迎合市場，或多或少限制了歌手的音樂風格。衛詩坦言不想唱K歌，較喜歡R&amp;B曲風，並有意推出更多快歌與福音作品。衛詩與姐姐衛蘭感情深厚，經常一起登台表演，也會在家中Jam歌。出道多年，衛詩自覺成熟不少，愛情觀亦有所改變。她自揭現時單身，希望可找到一個有默契的結婚對象。</desc>
+    <credits>
+      <actor>林盛斌</actor>
+      <actor>梁競徽</actor>
+      <actor>王梓軒</actor>
+      <actor>范振鋒</actor>
+      <actor>陳國峰</actor>
+      <actor>吳業坤</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/gV8z-TSsO5QzIP7P9qfH3vnqGAc=/0x0/public/programme/banner/202302/b0880ed7-a802-4f99-8f66-51af0bb3e856.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205070000 +0800" stop="20261205073000 +0800">
+    <title lang="zh">娛樂新聞報道[粵]</title>
+    <desc lang="zh">每晚緊貼香港娛樂圈的消息，以至世界各地的影視娛樂新聞，報道藝人最新動態、劇集和電影宣傳、演唱會精華、頒獎禮盛況等，甚至遠赴外地採訪娛樂盛事、追蹤各地影星，專訪觀眾熟悉的歌、影、視紅人，讓大家瞬間掌握影視娛樂圈的動態和最新消息。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205073000 +0800" stop="20261205080000 +0800">
+    <title lang="zh">陝辣香辣[粵/普]</title>
+    <desc lang="zh">本集主題是長安的宵夜，先鑽進蔡家巷，品嘗獨一無二的烤魚，小巷亦因烤魚店變成宵夜勝地；宵夜當然少不了串燒，而陝西人最喜歡的串燒就是老三樣︰肉、筋、腎；最後去到中菜結合酒吧的餐廳，享受老闆做出來的家的味道</desc>
+    <icon src="https://programme.tvb.com/thumbor/ZFrzeUnACZxW704tUX9dRYqboIA=/1920x1080/public/programme/banner/202611/4d6ed687-016b-4060-9fe1-412caf81653d.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205080000 +0800" stop="20261205083000 +0800">
+    <title lang="zh">漫遊森呼吸[粵]</title>
+    <desc lang="zh">甫抵花蓮，凱晴先品嚐地道紅茶、台式馬卡龍，以古早味早餐迎接美好一天。新城的天主教船型教堂，與日本神社古蹟並存，體現和諧氣息！太魯閣公園自然風光幽美，凱晴穿過神秘隧道，沿着小錐麓步道來到繩索吊橋與山谷吊橋，刺激、穩陣，二選一！砂卡礑步道不單可以欣賞岩壁與峽谷景色，幸運時還可窺見野生獼猴的蹤影。凱晴在鳥鳴、溪水聲伴隨下漫步白楊步道，再穿上雨衣勇闖水簾洞，體驗如何？及後回到設有蒸氣室的民宿，盡情放鬆！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205083000 +0800" stop="20261205090000 +0800">
+    <title lang="zh">網紅甜卡[粵]</title>
+    <desc lang="zh">Christy、Jessica轉赴「音樂之都」維也納，探索其甜品的歷史淵源。古往今來不少名人曾到訪的地標五星級酒店，大堂、酒吧、套房均瑰麗堂皇，猶如皇宮！二人品嚐酒店的招牌巧克力蛋糕，細味流傳200多年的歷史故事……主打純素甜品的「人氣」咖啡店，牛角包不含蛋奶食材，如何提升美味？其新月外形，原來「有段古」？Veronica又引領主持拜師學造手工帽，加熱、塑形、烤焗等工序新奇有趣，盡顯工匠精湛手藝！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205090000 +0800" stop="20261205100000 +0800">
+    <title lang="zh">鎮鄉之寶[粵/普]</title>
+    <desc lang="zh">本集主持人來到馬來西亞砂勞越的隆瑟瑪多，這個倫巴旺人稱之為家的地方，是出產高原米的稻鄉。倫巴旺人以傳統的種米方法，採用自然的肥料，不添加殺蟲劑，種出了米質、香味和味道非常好的高原米，成為當地名產之一。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205100000 +0800" stop="20261205103000 +0800">
+    <title lang="zh">開卷[粵]</title>
+    <desc lang="zh">不少人容易被別人影響，這些無形的力量究竟可以有多大？又從何而來？Patrick Sir以書內例子與社會實驗，說明箇中三個關於求取同、異的篇章。女社工亦應邀前來，細談青少年如何受朋輩、社交媒體深深影響日常抉擇的實況。要令人決心慳電？直接從慳錢、環保、社會責任方向講益處，對方未必受落，但如能帶出「比較」，就有效果？有甚麼讀物可推介予無主見的人？樂文信心十足，卻不敵切入點奇怪的韻婷，因他「解錯題」！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205103000 +0800" stop="20261205110000 +0800">
+    <title lang="zh">按居按揭轉介呈獻:星二代煮飯仔[粵]</title>
+    <desc lang="zh">「星二代」Virgil知道媽媽倪晨曦愛吃蔬菜，初次下廚也特意選做豆腐沙律，還使出平常玩煮飯仔玩具的「刀功」！Virgil凡事講究細節，揀雞蛋需眼手鼻並用，切食材要跟足尺寸，連擺盤都有要求！挑戰升級，兩母子準備合力製作三文魚壽司、青瓜壽司，晨曦卻發現兒子買錯紫菜，要按鈴求助。Virgil順利捲起壽司，猶如成就解鎖，但最令他興奮的卻是洗食材步驟？親子互動充滿愛，兒子向晨曦派心心，還藉問答環節讚媽媽靚！</desc>
+    <credits>
+      <actor>焦浩軒</actor>
+      <actor>蔡景行</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/8mpoKgHS_rakijw9EdKmyEaA2wU=/1920x1080/public/programme/banner/202611/464b9404-9f07-4caf-9ce6-89b8cc7c6fac.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205110000 +0800" stop="20261205113000 +0800">
+    <title lang="zh">按居按揭轉介呈獻:星二代煮飯仔[粵]</title>
+    <desc lang="zh">周吉佩事前稱對兒子Jasper下廚沒信心，仔仔得悉後亦不甘示弱，笑言爸爸的廚藝也欠佳。先到街市買餸，人細鬼大的Jasper竟向行仔分享「識女仔」心得！仔仔先煮烏冬，吉佩想在鏡頭外聲音指導，但仔仔極有主見，執意堅持要保留洋蔥皮。父子其後拍住上包餃子，仔仔主動請纓切肉卻被拒，即場流露不滿神情……周氏父子感情如好友，在螢幕前頻頻鬥嘴。回答親子問題時，吉佩驚揭曾欺瞞仔仔一個秘密，Jasper聽罷大感愕然！</desc>
+    <credits>
+      <actor>焦浩軒</actor>
+      <actor>蔡景行</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/8mpoKgHS_rakijw9EdKmyEaA2wU=/1920x1080/public/programme/banner/202611/464b9404-9f07-4caf-9ce6-89b8cc7c6fac.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205113000 +0800" stop="20261205120000 +0800">
+    <title lang="zh">美食新聞報道[粵]</title>
+    <desc lang="zh">天氣轉冷，星廚莫燦霖帶波波進補，享用以蛇入饌的佳餚。燉蛇湯清潤甘甜；七彩炒蛇絲口感豐富；太史蛇羹真材實料，搭配臘味糯米飯是最佳組合。行仔、施焯日發掘灣仔星街一帶的特色美食，率先造訪主打Pinza（古羅馬薄餅）的餐廳，餅底經長時間發酵，口感更輕盈鬆化。辣肉腸及開心果肉腸口味Pinza各具風味；牛油果枝豆炸球及炸雞同樣酥脆惹味。二人再到以茶為主題的小店，細味蜜香紅烏龍及大紅袍迷你蛋糕卷，茶香馥郁。</desc>
+    <credits>
+      <actor>施焯日</actor>
+      <actor>倪嘉雯</actor>
+      <actor>黃婧靈</actor>
+      <actor>黃嘉雯</actor>
+      <actor>蔡景行</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/d_Mm6t57BJzVk36Tb5s0i6941ZA=/1920x1080/public/programme/banner/202404/6c2e3ef8-fbd7-41af-bc4d-d4cac33eded4.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205120000 +0800" stop="20261205122500 +0800">
+    <title lang="zh">美食新聞報道[粵]</title>
+    <desc lang="zh">食評家KC帶波波到飽覽維港海景的高級餐廳，品嚐精緻嶺南菜。以香茅、檸檬調味的冬瓜球醒胃爽口；凍滷遼參彈牙入味；紅蝦蒸蛋白鮮甜嫩滑；燒乳豬配炒酸菜及烙餅吃，風味更佳；砂鍋啫黃花魚以三款豆製調味料炮製，醬香濃郁。行仔、施焯日到老字號火鍋店打邊爐，以原隻鮮鮑、花膠等熬煮佛跳牆湯底，鮮味十足！二人再嚐不容錯過的私房菜，包括雞油花雕蛋白蒸水晶蟹配烏冬、脆皮炸子雞，以及石斑魚兩吃，炒魚球及椒鹽炸魚骨各具風味。</desc>
+    <credits>
+      <actor>施焯日</actor>
+      <actor>倪嘉雯</actor>
+      <actor>黃婧靈</actor>
+      <actor>黃嘉雯</actor>
+      <actor>蔡景行</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/d_Mm6t57BJzVk36Tb5s0i6941ZA=/1920x1080/public/programme/banner/202404/6c2e3ef8-fbd7-41af-bc4d-d4cac33eded4.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205122500 +0800" stop="20261205125500 +0800">
+    <title lang="zh">漫遊森呼吸[粵]</title>
+    <desc lang="zh">太魯閣公園東部海岸暗藏賞海秘境！凱晴從蘇花公路旁的隱秘通道前往和仁礫灘，寫意細看弧形海灣，還可探索巨大海蝕洞。位置隱蔽的崇德火車站，原來是眺望清水斷崖的最佳熱點？七星潭附近的曼波園區種植了大片花海，更保留二戰時期的戰備坑道。駕駛越野電單車暢遊山路、香蕉林，換來非一般體驗！凱晴接着勇闖漆黑的翡翠谷隧道，漫步水簾瀑布及溪澗，盡情消暑玩水！邊踩踏天鵝船邊欣賞鯉魚潭風光後，凱晴再征服鯉魚山，找到甚麼美景？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205125500 +0800" stop="20261205150000 +0800">
+    <title lang="zh">日本職業足球聯賽 2026/2027 - 浦和紅鑽 對 名古屋鯨魚[直播][粵/英]</title>
+    <desc lang="zh">日本職業足球聯賽 2026/2027 - 浦和紅鑽 對 名古屋鯨魚</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205150000 +0800" stop="20261205153000 +0800">
+    <title lang="zh">自然系女子旅行[粵]</title>
+    <desc lang="zh">台灣的露營勝地各適其適，來自香港的女生林映暉與台灣性感女神林襄，首先來到宜蘭一間日式庭園主題酒店，住的卻非一般客房，而是空間寬敞、設備一應俱全的露營車！在酒店範圍內露營，戶外享用豐盛BBQ大餐。園區內還有各種設施，映暉、林襄在湖上泛舟餵魚，親身接觸「萌寵」大軍，餵飼水豚並與羊駝來個愛的抱抱。園內還設有各種日式體驗，二人換上浴衣漫步園區、學習茶道、試做彩繪面具、品嚐滿桌的懷石料理，仿如置身日本。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205153000 +0800" stop="20261205160000 +0800">
+    <title lang="zh">陝辣香辣[粵/普]</title>
+    <desc lang="zh">本集主題是長安的宵夜，先鑽進蔡家巷，品嘗獨一無二的烤魚，小巷亦因烤魚店變成宵夜勝地；宵夜當然少不了串燒，而陝西人最喜歡的串燒就是老三樣︰肉、筋、腎；最後去到中菜結合酒吧的餐廳，享受老闆做出來的家的味道</desc>
+    <icon src="https://programme.tvb.com/thumbor/ZFrzeUnACZxW704tUX9dRYqboIA=/1920x1080/public/programme/banner/202611/4d6ed687-016b-4060-9fe1-412caf81653d.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205160000 +0800" stop="20261205163000 +0800">
+    <title lang="zh">最強生命線[粵]</title>
+    <desc lang="zh">心因性猝死是一種突發性的致命心臟疾病，常見於冠心病或心臟病患者。不定時的常規身體檢查如靜態心電圖，往往難以即時發現冠心病，但心因性猝死並非絕症，許多患者若能在發作後黃金幾分鐘內獲得適時的心肺復甦術並使用自動體外心臟去顫器進行電擊，能大大提升存活率。</desc>
+    <icon src="https://programme.tvb.com/thumbor/lj6uch3h6HXpKhgE6X-QXSUdiAE=/1920x1080/public/programme/banner/202402/60984ff9-7d28-42b6-b86c-7e70636b1c4d.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205163000 +0800" stop="20261205170000 +0800">
+    <title lang="zh">開卷[粵]</title>
+    <desc lang="zh">不少人容易被別人影響，這些無形的力量究竟可以有多大？又從何而來？Patrick Sir以書內例子與社會實驗，說明箇中三個關於求取同、異的篇章。女社工亦應邀前來，細談青少年如何受朋輩、社交媒體深深影響日常抉擇的實況。要令人決心慳電？直接從慳錢、環保、社會責任方向講益處，對方未必受落，但如能帶出「比較」，就有效果？有甚麼讀物可推介予無主見的人？樂文信心十足，卻不敵切入點奇怪的韻婷，因他「解錯題」！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205170000 +0800" stop="20261205173000 +0800">
+    <title lang="zh">東方表行 Take Your Time 呈獻:我和牠的故事[粵]</title>
+    <desc lang="zh">黃劍文家中侍奉了九位豹貓主子，為給好動的牠們足夠奔跑空間，劍文更於四年內四次搬家！回想昔日艱苦照顧移民友人遺下的老貓，劍文坦言曾感挫折，幸好遇上第一對豹貓為他重新注入力量。劍文又偕主子到海灘放電，透露不少音樂靈感於牠們陪伴下誕生！他感性提到貓咪是其情緒避風港，更是守護自己的小天使。「暫託爸媽物語」，泳芍帶曾患腹膜炎的毛孩覆診，情況如何？她亦邀好友上門助貓貓適應和陌生人相處；俊其則挑戰毛孩指令訓練。</desc>
+    <credits>
+      <actor>何泳芍</actor>
+      <actor>林俊其</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/sfZBPZOuIiu34aovCe8LSPlK2FI=/1920x1080/public/programme/banner/202611/c2c9ae76-ea73-476a-95be-d7c71cabf527.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205173000 +0800" stop="20261205180000 +0800">
+    <title lang="zh">東方表行 Take Your Time 呈獻:我和牠的故事[粵]</title>
+    <desc lang="zh">提起《美女廚房》、彭健新，這兩個關鍵字眼，務必會得出「OK仔」。愛犬OK仔離開後，曾令健哥數年難以平復，直至他遇上Cute Cute仔。自健哥接Cute Cute仔回家，工作多了，也帶來好運，非常感恩其蒞臨的同時，讓他反思過往實在令OK仔「過份忙碌」，還明白到在照顧OK仔的健康方面有所疏忽……另邊廂，暫託媽媽泳芍為兩隻貓咪做日常清潔，隨後卻發覺有事「做錯」了？爸爸俊其則為貓貓拍美照，過程有何困難？</desc>
+    <credits>
+      <actor>何泳芍</actor>
+      <actor>林俊其</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/sfZBPZOuIiu34aovCe8LSPlK2FI=/1920x1080/public/programme/banner/202611/c2c9ae76-ea73-476a-95be-d7c71cabf527.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205180000 +0800" stop="20261205183000 +0800">
+    <title lang="zh">關注關注組[粵]</title>
+    <desc lang="zh">芝士常會在焗飯、薄餅中出現之外，也可製成芝士蛋糕，食品種類多元化。大家細談各自對芝士的喜愛，黃嘉雯分享有餐廳採用原個芝士製作意粉；慧儀亦有購買減價芝士的慳錢心得。「日行」這次以芝士蛋糕為目標，外出買來美式連鎖餐廳、星級酒店與網上大熱名店的出品作比拼，哪一款較合他們胃口？大本營內會試食綿羊芝士、牛奶芝士等的四款芝士，某款讓美貽嚐出腐乳味？正好日行也準備了「東方芝士」腐乳配餅乾的吃法，大家有何評語？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205183000 +0800" stop="20261205190000 +0800">
+    <title lang="zh">貧窮限制想像[粵]</title>
+    <desc lang="zh">昂貴的Hi-Fi音響能提升非一般聽覺享受！音響專家余師傅畢生沉醉音響，當中有何魅力？其工作室佈滿各式音響設備和修理儀器，奶仔與音樂人張彥博造訪，聽他細說前級、喇叭組裝……鑑賞立體的音樂世界，竟連樂器擺位、遠近深度也能分辨？以其功力組裝價值數十萬元的「今生無悔」家庭音響，如何非同凡響？還有Hi-Fi發燒友笑談背負喇叭出門跟人比拼經歷！張彥博&lt;堅持&gt;自彈自唱，實行人機大戰！又與奶仔即興彈唱節目主題曲。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205190000 +0800" stop="20261205193000 +0800">
+    <title lang="zh">職工頭圍用膳 東京篇[粵]</title>
+    <desc lang="zh">位於東京住宅區的台式料理店，以台式「Omakase」吸引食客。店主謝天傑從台灣到日本學習廚藝，竟是因為一本日本漫畫？他滿師後自立門戶，何以反而不斷鑽研台式料理的食譜，推陳出新？謝師傅堅持每日烹調台灣菜慰勞員工，讓他們了解何謂台式風味。林沚羿這天吃到燜元蹄、潤餅、蚵仔煎及酸辣湯，十分豐盛！謝師傅煮過最「豪華」的員工餐到底有哪些佳餚？店員吃得開心之餘，還會為美食「打卡」，上載社交平台跟人分享「幸福」！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205193000 +0800" stop="20261205200000 +0800">
+    <title lang="zh">獨嘉登機指南[粵]</title>
+    <desc lang="zh">旅遊達人謝茜嘉夥「小鮮肉」蔡景行、馮皓揚，出發探索歐亞不同國家的機場秘景！東西兩條路線，行仔、羊羊均想一路向西，只好玩遊戲決勝負，誰能得償所願？主持們率先探索「主場」香港國際機場，搜羅不為人知的設施、服務及有趣景點！機場內有餅店提供獨家千層蛋糕，特別在於不能堂食？隱世酒吧供應靚景與美酒，喝特色調酒必須「計啱時間」！主持們享用貴賓室的獨立套房，除可品嚐雲吞麵等名物，還有甚麼豪華設施及尊貴服務？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205200000 +0800" stop="20261205203000 +0800">
+    <title lang="zh">獨嘉登機指南[粵]</title>
+    <desc lang="zh">新加坡樟宜機場是轉機熱點，嘉姐特意帶行仔造訪這個長居排名榜高位的「人氣」機場。寄存行李後，便可輕鬆在機場大型商場食玩買！先觀賞世界最高室內瀑布，澎湃水柱從40米高處飛瀉，氣勢壯觀！更可乘搭觀光車近距離以多角度盡情打卡！商場猶如親子樂園，嘉姐攜行仔往「放電」，在教練指導下挑戰室內攀石，從全球機場最高滑梯秒速滑下，爽！再比拼「叢林迷宮」、「魔鏡迷宮」等遊樂設施，行仔自創「有左轉左」策略，能否走出迷陣？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205203000 +0800" stop="20261205213000 +0800">
+    <title lang="zh">PET PET 觀察團[粵/日]</title>
+    <desc lang="zh">以觀察貓狗為主題的綜藝節目，捕捉牠們可愛的一舉一動！</desc>
+    <icon src="https://programme.tvb.com/thumbor/iE3u6M5rwmMM-ZdUOf9lFZnVbDA=/1920x1080/public/programme/banner/202605/0b3e7396-0bed-489c-ba55-357a4517fdd2.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205213000 +0800" stop="20261205213500 +0800">
+    <title lang="zh">六合彩[粵][馬會]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205213500 +0800" stop="20261205223000 +0800">
+    <title lang="zh">幫緊你醫緊你[粵/日]</title>
+    <desc lang="zh">當我們生病或受傷的時候，最希望有一個可靠的醫生提供意見，節目請來多個醫生，向觀眾講解各種疾病的治療方法、奇難雜症的問與答等等，助你擁有健康人生。</desc>
+    <icon src="https://programme.tvb.com/thumbor/djNbAtxuKWalJA-AJlYLpsh_c_g=/1920x1080/public/programme/banner/202603/ff46dd49-c702-4789-bd7e-658087f3d9d4.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205223000 +0800" stop="20261205230000 +0800">
+    <title lang="zh">玲玲友情報[粵]</title>
+    <desc lang="zh">數到由九人組成的香港女團始祖，不少人會想起Cookies，可惜已成過去。玲玲姐與「餅碎」區文詩(Angela)認識，一於請她來說說Cookies年代的回憶。組合內竟無所爭奪？九位少女同住一宿舍，從無爭吵？原因只有一個「忙」字！女團縱已解散，Angela一直擔當主動邀約成員相聚的角色，卻曾有一事耿耿於懷？獨立發展之後，Angela加入電台當主持，持續工作十多年為何毅然停下來，近期又為何「復出」？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205230000 +0800" stop="20261205233000 +0800">
+    <title lang="zh">紋人多故事[粵][M]</title>
+    <desc lang="zh">一個紋身，價值幾多？這視乎紋身師的性格偏好，究竟是討生活，還是為藝術而付出？James因一部美劇而接觸紋身，對紋身的藝術感特別執着，常只單純地想紋身作品夠靚，令客人滿意。有行家更笑言工作之外耐性欠奉的他，做紋身時卻極具耐性！James專注裝飾風格，樂於和被紋者從美學角度商量可怎樣做得更好，比起酬勞，他更在意客人對其「藝術品」的稱讚，甚至可提出「以『墨』易物」，建立紋身師與客人以外的另一重關係。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261205233000 +0800" stop="20261206010500 +0800">
+    <title lang="zh">賽馬預測[粵][馬會]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206010500 +0800" stop="20261206011000 +0800">
+    <title lang="zh">勁歌推介[粵][PG]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206011000 +0800" stop="20261206013500 +0800">
+    <title lang="zh">貧窮限制想像[粵]</title>
+    <desc lang="zh">昂貴的Hi-Fi音響能提升非一般聽覺享受！音響專家余師傅畢生沉醉音響，當中有何魅力？其工作室佈滿各式音響設備和修理儀器，奶仔與音樂人張彥博造訪，聽他細說前級、喇叭組裝……鑑賞立體的音樂世界，竟連樂器擺位、遠近深度也能分辨？以其功力組裝價值數十萬元的「今生無悔」家庭音響，如何非同凡響？還有Hi-Fi發燒友笑談背負喇叭出門跟人比拼經歷！張彥博&lt;堅持&gt;自彈自唱，實行人機大戰！又與奶仔即興彈唱節目主題曲。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206013500 +0800" stop="20261206020500 +0800">
+    <title lang="zh">職工頭圍用膳 東京篇[粵]</title>
+    <desc lang="zh">位於東京住宅區的台式料理店，以台式「Omakase」吸引食客。店主謝天傑從台灣到日本學習廚藝，竟是因為一本日本漫畫？他滿師後自立門戶，何以反而不斷鑽研台式料理的食譜，推陳出新？謝師傅堅持每日烹調台灣菜慰勞員工，讓他們了解何謂台式風味。林沚羿這天吃到燜元蹄、潤餅、蚵仔煎及酸辣湯，十分豐盛！謝師傅煮過最「豪華」的員工餐到底有哪些佳餚？店員吃得開心之餘，還會為美食「打卡」，上載社交平台跟人分享「幸福」！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206020500 +0800" stop="20261206023000 +0800">
+    <title lang="zh">就是愛美麗[粵/普]</title>
+    <desc lang="zh">善用帽子和手袋，可幫自己加分，成為時尚潮人。造型專家小嶼老師教大家根據臉型挑選帽子，並分享手袋搭配技巧；活力女孩辜菀允、時尚女郎梁以辰則展示愛用的百搭手袋。要畫出漂亮的眼線，難倒不少女生，「網路紅什麼」示範「手殘女」也做到的「無敵雙眼放大術」，讓雙眸變得自然有神。「愛美麗時尚」走訪台北東區一間潮流服飾店，可找到包括上海、深圳、北京、日本等地的國際設計師產品，非其他小店可比。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206023000 +0800" stop="20261206030000 +0800">
+    <title lang="zh">美食新聞報道[粵]</title>
+    <desc lang="zh">天氣轉冷，星廚莫燦霖帶波波進補，享用以蛇入饌的佳餚。燉蛇湯清潤甘甜；七彩炒蛇絲口感豐富；太史蛇羹真材實料，搭配臘味糯米飯是最佳組合。行仔、施焯日發掘灣仔星街一帶的特色美食，率先造訪主打Pinza（古羅馬薄餅）的餐廳，餅底經長時間發酵，口感更輕盈鬆化。辣肉腸及開心果肉腸口味Pinza各具風味；牛油果枝豆炸球及炸雞同樣酥脆惹味。二人再到以茶為主題的小店，細味蜜香紅烏龍及大紅袍迷你蛋糕卷，茶香馥郁。</desc>
+    <credits>
+      <actor>施焯日</actor>
+      <actor>倪嘉雯</actor>
+      <actor>黃婧靈</actor>
+      <actor>黃嘉雯</actor>
+      <actor>蔡景行</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/d_Mm6t57BJzVk36Tb5s0i6941ZA=/1920x1080/public/programme/banner/202404/6c2e3ef8-fbd7-41af-bc4d-d4cac33eded4.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206030000 +0800" stop="20261206033000 +0800">
+    <title lang="zh">美食新聞報道[粵]</title>
+    <desc lang="zh">食評家KC帶波波到飽覽維港海景的高級餐廳，品嚐精緻嶺南菜。以香茅、檸檬調味的冬瓜球醒胃爽口；凍滷遼參彈牙入味；紅蝦蒸蛋白鮮甜嫩滑；燒乳豬配炒酸菜及烙餅吃，風味更佳；砂鍋啫黃花魚以三款豆製調味料炮製，醬香濃郁。行仔、施焯日到老字號火鍋店打邊爐，以原隻鮮鮑、花膠等熬煮佛跳牆湯底，鮮味十足！二人再嚐不容錯過的私房菜，包括雞油花雕蛋白蒸水晶蟹配烏冬、脆皮炸子雞，以及石斑魚兩吃，炒魚球及椒鹽炸魚骨各具風味。</desc>
+    <credits>
+      <actor>施焯日</actor>
+      <actor>倪嘉雯</actor>
+      <actor>黃婧靈</actor>
+      <actor>黃嘉雯</actor>
+      <actor>蔡景行</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/d_Mm6t57BJzVk36Tb5s0i6941ZA=/1920x1080/public/programme/banner/202404/6c2e3ef8-fbd7-41af-bc4d-d4cac33eded4.jpeg" />
+  </programme>
+  <programme channel="TVBPlus.hk@tvb" start="20261206033000 +0800" stop="20261206043000 +0800">
+    <title lang="zh">OT無限loop</title>
+    <desc lang="zh">每晚深夜，公司仲有邊個未收工？有屋企唔返，咁搏命係愛定係責任？閉路電視全程無間斷直擊，《社畜求生101》主角阿星同阿花捱更抵夜職場血淚史！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1780885236061779_B.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205060000 +0800" stop="20261205063000 +0800">
+    <title lang="zh">香港早晨</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205063000 +0800" stop="20261205070000 +0800">
+    <title lang="zh">香港早晨</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205070000 +0800" stop="20261205073000 +0800">
+    <title lang="zh">香港早晨</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205073000 +0800" stop="20261205080000 +0800">
+    <title lang="zh">香港早晨 及 環球新聞檔案</title>
+    <icon src="https://programme.tvb.com/thumbor/V68Lz6DOFsMPWCsKIo4DHHCK66I=/1920x1080/public/programme/banner/202511/29933b6c-7abb-4dcf-a476-a0b0d52610ca.jpeg" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205080000 +0800" stop="20261205083000 +0800">
+    <title lang="zh">香港早晨</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205083000 +0800" stop="20261205090000 +0800">
+    <title lang="zh">香港早晨</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205090000 +0800" stop="20261205093000 +0800">
+    <title lang="zh">新聞報道 及 俯瞰神州 及 宅谷 Property . hk 地產資訊網特約: 周末睇樓團</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205093000 +0800" stop="20261205100000 +0800">
+    <title lang="zh">新聞報道 及 寰宇掠影 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205100000 +0800" stop="20261205103000 +0800">
+    <title lang="zh">新聞報道 及 時事多面睇</title>
+    <desc lang="zh">規管深偽
+當局在施政報告提出，研究立法規管深偽相關罪案，例如打擊詐騙等，但有學者指執法有難度，為甚麼呢？要打擊相關罪案，有議員建議要聯同其他地方執法，當局要怎樣做呢？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205103000 +0800" stop="20261205104500 +0800">
+    <title lang="zh">新聞報道 及 PicoLabb 特約: 世界觀 及 AIA Vitality 健康程式特約: 健康一分鐘</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205104500 +0800" stop="20261205110000 +0800">
+    <title lang="zh">新聞報道 及 宅谷 Property . hk 地產資訊網特約: 周末睇樓團</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205110000 +0800" stop="20261205113000 +0800">
+    <title lang="zh">新聞報道 及 寰宇掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205113000 +0800" stop="20261205120000 +0800">
+    <title lang="zh">新聞報道 及 有理說得清 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205120000 +0800" stop="20261205123000 +0800">
+    <title lang="zh">午間新聞 及 宏利保險呈獻: 灣區零距離</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205123000 +0800" stop="20261205130000 +0800">
+    <title lang="zh">午間新聞 及 滙豐Premier Elite呈獻: 《滙豐Premier Elite財富滙談》 及 時事多面睇</title>
+    <desc lang="zh">規管深偽
+當局在施政報告提出，研究立法規管深偽相關罪案，例如打擊詐騙等，但有學者指執法有難度，為甚麼呢？要打擊相關罪案，有議員建議要聯同其他地方執法，當局要怎樣做呢？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205130000 +0800" stop="20261205133000 +0800">
+    <title lang="zh">新聞報道 及 俯瞰神州 及 中華掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205133000 +0800" stop="20261205140000 +0800">
+    <title lang="zh">新聞報道 及 寰宇掠影 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205140000 +0800" stop="20261205143000 +0800">
+    <title lang="zh">新聞報道 及 AIA Vitality 健康程式特約: 健康一分鐘</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205143000 +0800" stop="20261205150000 +0800">
+    <title lang="zh">新聞報道 及 PicoLabb 特約: 世界觀</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205150000 +0800" stop="20261205153000 +0800">
+    <title lang="zh">新聞報道</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205153000 +0800" stop="20261205160000 +0800">
+    <title lang="zh">新聞報道 及 有理說得清 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205160000 +0800" stop="20261205161500 +0800">
+    <title lang="zh">新聞報道 及 PicoLabb 特約: 世界觀</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205161500 +0800" stop="20261205163000 +0800">
+    <title lang="zh">新聞報道 及 宅谷 Property . hk 地產資訊網特約: 周末睇樓團</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205163000 +0800" stop="20261205170000 +0800">
+    <title lang="zh">新聞報道 及 俯瞰神州 及 馬百良熬雞精呈獻 : 四季食療</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205170000 +0800" stop="20261205173000 +0800">
+    <title lang="zh">新聞報道 及 宏利保險呈獻: 灣區零距離 及 寰宇掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205173000 +0800" stop="20261205180000 +0800">
+    <title lang="zh">新聞報道 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205180000 +0800" stop="20261205183000 +0800">
+    <title lang="zh">新聞報道 及 宅谷 Property . hk 地產資訊網特約: 周末睇樓團</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205183000 +0800" stop="20261205190000 +0800">
+    <title lang="zh">手語新聞報道</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205190000 +0800" stop="20261205193000 +0800">
+    <title lang="zh">新聞報道</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205193000 +0800" stop="20261205200000 +0800">
+    <title lang="zh">新聞報道 及 滙豐Premier Elite呈獻: 《滙豐Premier Elite財富滙談》</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205200000 +0800" stop="20261205203000 +0800">
+    <title lang="zh">無綫8點一小時新聞</title>
+    <desc lang="zh">報道本地、兩岸及國際重要新聞，並提供香港當日天氣及預測七日天氣。</desc>
+    <icon src="https://programme.tvb.com/thumbor/GVB4X__eQXmvA-kNW_vOqNGhPfM=/1920x1080/public/programme/banner/202607/4c65b037-6cd2-414e-93e8-d3ca41b9c14a.jpeg" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205203000 +0800" stop="20261205210000 +0800">
+    <title lang="zh">時事中國 及 無綫8點一小時新聞 及 立橋人壽特約: 天氣報告</title>
+    <desc lang="zh">報道本地、兩岸及國際重要新聞，並提供香港當日天氣及預測七日天氣。</desc>
+    <icon src="https://programme.tvb.com/thumbor/GVB4X__eQXmvA-kNW_vOqNGhPfM=/1920x1080/public/programme/banner/202607/4c65b037-6cd2-414e-93e8-d3ca41b9c14a.jpeg" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205210000 +0800" stop="20261205213000 +0800">
+    <title lang="zh">新聞報道 及 寰宇掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205213000 +0800" stop="20261205215500 +0800">
+    <title lang="zh">新聞報道 及 立橋人壽特約: 天氣報告</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205215500 +0800" stop="20261205220000 +0800">
+    <title lang="zh">宅谷 Property . hk 地產資訊網特約: 周末睇樓團</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205220000 +0800" stop="20261205223000 +0800">
+    <title lang="zh">新聞報道 及 馬百良熬雞精呈獻 : 四季食療</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205223000 +0800" stop="20261205230000 +0800">
+    <title lang="zh">新聞報道 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205230000 +0800" stop="20261205233000 +0800">
+    <title lang="zh">晚間新聞 及 有理說得清</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261205233000 +0800" stop="20261206000000 +0800">
+    <title lang="zh">晚間新聞 及 時事中國</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206000000 +0800" stop="20261206003000 +0800">
+    <title lang="zh">深宵新聞報道 及 宅谷 Property . hk 地產資訊網特約: 周末睇樓團</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206003000 +0800" stop="20261206010000 +0800">
+    <title lang="zh">深宵新聞報道 及 俯瞰神州 及 中華掠影 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206010000 +0800" stop="20261206013000 +0800">
+    <title lang="zh">深宵新聞報道 及 宏利保險呈獻: 灣區零距離 及 寰宇掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206013000 +0800" stop="20261206020000 +0800">
+    <title lang="zh">深宵新聞報道 及 馬百良熬雞精呈獻 : 四季食療 及 時事中國</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206020000 +0800" stop="20261206023000 +0800">
+    <title lang="zh">深宵新聞報道 及 中華掠影 及 三日天氣預報</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206023000 +0800" stop="20261206030000 +0800">
+    <title lang="zh">新聞透視</title>
+    <desc lang="zh">《新聞透視》，每周專題報道多段香港以至國際的矚目新聞，聚焦港人最關心的民生話題，並邀請各界人士、學者、專家，一同深入探討箇中來龍去脈。</desc>
+    <icon src="https://programme.tvb.com/thumbor/IJMHkPpYo2F_x1TV7l-y3q0l_Lo=/0x0/public/programme/banner/202302/ff6eb4e1-a604-410c-9655-5655170e6604.jpeg" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206030000 +0800" stop="20261206033000 +0800">
+    <title lang="zh">深宵新聞報道 及 宏利保險呈獻: 灣區零距離 及 寰宇掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206033000 +0800" stop="20261206040000 +0800">
+    <title lang="zh">深宵新聞報道 及 俯瞰神州 及 時事中國</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206040000 +0800" stop="20261206043000 +0800">
+    <title lang="zh">深宵新聞報道 及 中華掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206043000 +0800" stop="20261206050000 +0800">
+    <title lang="zh">新聞透視 及 三日天氣預報</title>
+    <desc lang="zh">《新聞透視》，每周專題報道多段香港以至國際的矚目新聞，聚焦港人最關心的民生話題，並邀請各界人士、學者、專家，一同深入探討箇中來龍去脈。</desc>
+    <icon src="https://programme.tvb.com/thumbor/IJMHkPpYo2F_x1TV7l-y3q0l_Lo=/0x0/public/programme/banner/202302/ff6eb4e1-a604-410c-9655-5655170e6604.jpeg" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206050000 +0800" stop="20261206053000 +0800">
+    <title lang="zh">深宵新聞報道 及 寰宇掠影</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="TVBNewsChannel.hk@tvb" start="20261206053000 +0800" stop="20261206063000 +0800">
+    <title lang="zh">深宵新聞報道 及 時事中國</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422159147618_C.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205060000 +0800" stop="20261205074500 +0800">
+    <title lang="zh">香港早晨[粵] 及 環球新聞檔案[粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205074500 +0800" stop="20261205090000 +0800">
+    <title lang="zh">香港早晨[粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205090000 +0800" stop="20261205100000 +0800">
+    <title lang="zh">細味文明[粵/英]</title>
+    <desc lang="zh">遨遊全世界最受歡迎且充滿美態與魅力的旅遊勝地，欣賞美妙的天然奇景、引人入勝的古蹟、精湛的手工藝和迷人的景色。帶觀眾踏上難忘的旅程，融入夢想旅遊目的地的傳統與歷史裡。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205100000 +0800" stop="20261205103000 +0800">
+    <title lang="zh">手匠傳承[粵/韓]</title>
+    <desc lang="zh">麻雀是一種中國的傳統遊戲,是香港人聚會時常玩的遊戲. 傳統的麻雀由工匠親自雕刻並上色, 每項工序都不容有失. 雖然這項工藝已逐漸式微, 但仍然有人為保留它作出努力, 希望傳統可以承傳下去.</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205103000 +0800" stop="20261205113000 +0800">
+    <title lang="zh">文明啟航[粵/英]</title>
+    <desc lang="zh">歷史學家Bettany Hughes 再次踏上旅程，探索更多人類歷史上最引人入勝的故事，揭開世界各地鮮為人知的歷史和非凡文物。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205113000 +0800" stop="20261205120000 +0800">
+    <title lang="zh">如果這樣生活[粵][PG] 及 潮流生活誌之時尚頭條[粵]</title>
+    <desc lang="zh">李佳芯(Ali)用青春放手一搏，展開了不被看好的演藝路，就如這次西藏之旅，充滿歷險和未知。Ali踏單車從拉薩起步，途經村落小茶館與藏民同樂，親見神聖小布達拉宮，還入鄉隨俗看藏醫，怎麼被診斷出有「神經病」？經過驚險「108道拐」，Ali在珠穆朗瑪峰前，回想演藝路上的人情冷暖，到現在獲肯定，滿滿感動。Ali認識一位「樂天使者」，縱然半身癱瘓，但她的樂觀、瀟灑感染了Ali，還教Ali克服對滑雪的恐懼。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205120000 +0800" stop="20261205123000 +0800">
+    <title lang="zh">兄弟姊妹去旅行[粵]</title>
+    <desc lang="zh">在瑞士坐巴士，下車前要按鐘，還要自行按掣開門？不如參觀交通博物館，認識更多當地的交通規則，還可大玩特玩多種遊戲，難怪阿蕭說想不到參觀博物館會咁攰！乘纜車登上皮拉圖斯山看雲海，不過挑戰繩網才是重點，原來繩網可令某人的強悍形象瞬間破壞，亦令阿廉這位「長者」頓變成「少女」傾慕的對象，子羚還提議他接拍《特技人2》擔任主角……的替身！在軌道上滑行過千米落山同樣刺激，換來速度感及滿足感，為何有人成為「笑柄」？</desc>
+    <icon src="https://programme.tvb.com/thumbor/fO6IyOSZsdROzM5B9qxIwXUsnBw=/0x0/public/programme/banner/202302/82854bce-4d12-4ae3-808f-d2fc66df271d.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205123000 +0800" stop="20261205130000 +0800">
+    <title lang="zh">周六聊Teen谷[粵]</title>
+    <desc lang="zh">所謂「多語言生活」，就是日常按情境靈活切換或混用多種語言！谷主泳嘉自揭轉換詞彙時經常「卡關」，拍檔汛文亦提到曾苦惱不知如何以英語精準表達廣東話「氹人」的意思。二人更笑言吵架時容易出現詞不達意的情況，但這卻意外藏有好處？谷主們一致認為轉用不同語言，彷彿會觸發「人格切換」！汛文自覺講英文時特別文雅、溫柔，轉回粵語即變得較直白；凱婷亦笑稱自己說英語較開朗，講普通話則會多了幾分可愛！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205130000 +0800" stop="20261205131500 +0800">
+    <title lang="zh">午間新聞[粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205131500 +0800" stop="20261205132000 +0800">
+    <title lang="zh">警聲百二秒 IV[粵]</title>
+    <desc lang="zh">《警聲百二秒 IV》引領觀眾「上天下海」、甚至「穿梭過去未來」，並繼續以輕鬆有趣的系列表達方式，讓市民接收豐富的警隊資訊，說好香港警察故事。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205132000 +0800" stop="20261205142000 +0800">
+    <title lang="zh">福祿壽訓練學院[粵][PG] 及 AIA Vitality 健康程式特約：健康一分鐘[粵]</title>
+    <desc lang="zh">福祿壽把握時機，將全城熱話夫婦的忘年戀事作出模仿式「精華重溫」，還有「神秘嘉賓」唱歌送贈夫婦呢！第三輪訓練內容「生死對決」展開，率先上演「主題扮嘢對決」。鄭詠謙脫掉上衣帶來濕身互動、周百恩將自身感人故事搬到舞台、梁山山演繹難度作品&lt;愛與誠&gt;，誰人可得觀眾與專業評審張達明青睞？真唱完畢，輪到「咪咀大戰」，趙亮昭展示鋼管舞技能；葉泓聲晒長腿反串扮吳若希。陶大衛獲達明稱讚極似鄭中基，可惜略嫌有所不足……</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205142000 +0800" stop="20261205145500 +0800">
+    <title lang="zh">世界養生組織[粵]</title>
+    <desc lang="zh">今時今日問10個人有什麼願望，9個人會答:身體健康！這些日子，疫症肆虐，人人都要增強抵抗力，才能與病毒共存；拉闊點看，人類平均壽命延長了，不好好保養自己等老了體弱多病的話，苦了自己也苦了家人，怎過意得去！</desc>
+    <icon src="https://programme.tvb.com/thumbor/he8WQVx4AZOLxaydaa54UsIwLYs=/1920x1080/public/programme/banner/202403/1717d553-22cc-4a53-875c-b0d82fde6ad2.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205145500 +0800" stop="20261205152000 +0800">
+    <title lang="zh">雙祥見[粵]</title>
+    <desc lang="zh">兩位祥哥炮製時令美食大閘蟹，同時分享主持港姐的深刻經歷；MEN'S TALK環節則大肆講女，台妹、日本妹、馬拉妹，當然主菜是我們的驕傲：港女！！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205152000 +0800" stop="20261205155500 +0800">
+    <title lang="zh">地球大神秘[粵][PG]</title>
+    <desc lang="zh">全新一輯《地球大神秘》，以探秘的角度及專業的手法，深入拆解世上各種不解謎團［Secret X］。［Secret X］代表未知、極致、禁忌，以及一切等待被發現真相的代號。透過揭開隱藏於挪亞方舟的終極奧秘，得以更了解貫穿世界一切事物的「神秘的祢」，從而在陷入亂局的這一刻，找到如何活得平安及豐盛，以及尋找到永恆不滅的主宰。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205155500 +0800" stop="20261205160000 +0800">
+    <title lang="zh">勁歌推介[粵][PG]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205160000 +0800" stop="20261205163000 +0800">
+    <title lang="zh">星光魔法[粵/日]</title>
+    <desc lang="zh">祭聽完希娜的說話感到很大壓力，檸檬提議一起去看月亮地區的迎新嘉年華，誰知凱龍偷偷為她報名參加，把檸檬嚇得躲進衣櫥。比賽當日，檸檬咬緊牙關去到櫃台，終於成功克服心魔，首次登台演出。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205163000 +0800" stop="20261205170000 +0800">
+    <title lang="zh">Hands Up[粵]</title>
+    <desc lang="zh">兒童體適能教練Abby相信，只要注入創意，沉悶的體能訓練亦能變得趣味十足。這次的「WORKOUT 2GETHER」，教練率先出動橡筋帶強化下肢肌力，還讓大家兩人一組互相拉扯，而前方者更要於阻力下，盡力奔跑！至於稍後指導進行的柔軟度訓練，不但能放鬆肌肉，更有助改善兒童常見的「寒背」問題。「動物好萌友」環節，會讓大家認識高冠變色龍與巨人守宮的奧秘。牠們雖然同屬爬蟲類動物，外型、生活習性卻各有特色。</desc>
+    <credits>
+      <actor>曹銦玲</actor>
+      <actor>蔡華英</actor>
+      <actor>蔡菀庭</actor>
+      <actor>羅皓誼</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/xCvzg2pXbZCg6x8HKpi1wNVFsLQ=/0x0/public/programme/banner/202301/15b19b88-8e54-480a-b395-efceb2893686.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205170000 +0800" stop="20261205173000 +0800">
+    <title lang="zh">動物超能力[粵/英]</title>
+    <desc lang="zh">動物王國裡充滿了擁有超能力的不可思議生物！節目每一集會以不同的主題呈現，以及由不同領域的專家帶來令人震驚的知識作講解。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205173000 +0800" stop="20261205180000 +0800">
+    <title lang="zh">安妮的童話[粵/日]</title>
+    <desc lang="zh">安妮面對身邊朋友逐漸長大與結婚，心中既祝福又感到失落。菲莉帕訂婚，戴安娜出嫁，令安妮重新思考愛情、友情與人生變化。她與基爾伯特在婚禮後重拾自然相處，並開始明白自己也要尋找新的歸宿。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205180000 +0800" stop="20261205182500 +0800">
+    <title lang="zh">大敦煌[粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205182500 +0800" stop="20261205183000 +0800">
+    <title lang="zh">潮流生活誌之時尚頭條[粵]</title>
+    <desc lang="zh">香港，一個中西薈萃、新舊共融的國際都市，不論吃喝、玩樂、購物都多姿多采。節目中主持人會介紹最新的潮流資訊和生活熱話，為你發掘香港更精彩的一面，講究生活和追求時尚的你絕對不能錯過。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205183000 +0800" stop="20261205185500 +0800">
+    <title lang="zh">六點半新聞報道[粵]</title>
+    <desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205185500 +0800" stop="20261205190000 +0800">
+    <title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205190000 +0800" stop="20261205193000 +0800">
+    <title lang="zh">新聞透視[粵]</title>
+    <desc lang="zh">過去一年本港接連揭發工程醜聞，涉及住宅大廈、港鐵站、醫院等等，反映情況並非個別事件。根據法例，工程各個工序都有專業人士監督，完工時需要簽名核實質量符合標準，那為何這些工程當初能夠順利過關﹖判斷工程是否「合格」，往往需要相關專業知識，當專業人士核實機制不足以保障工程質量，做法是否需要檢討﹖</desc>
+    <icon src="https://programme.tvb.com/thumbor/IJMHkPpYo2F_x1TV7l-y3q0l_Lo=/0x0/public/programme/banner/202302/ff6eb4e1-a604-410c-9655-5655170e6604.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205193000 +0800" stop="20261205193500 +0800">
+    <title lang="zh">好嘢港多啲[粵]</title>
+    <desc lang="zh">香港特區政府帶領各個部門及單位，適時推出不同的政策措施，為本港市民、到訪旅客、來自外地的投資者提供便捷服務。香港這麼好，當然要多說一些讓大家知道。《好嘢港多啲》以輕鬆有趣的拍攝手法，配合陳豪、高海寧、張振朗、劉佩玥、周嘉洛、羅子溢、馬國明、陳懿德、陳展鵬、劉穎鏇等一眾星級藝員，透過不同角色、形象，生動地表達香港的各樣美好和優勢。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205193500 +0800" stop="20261205200000 +0800">
+    <title lang="zh">東張西望[粵]</title>
+    <desc lang="zh">《東張西望》星期一至日，緊貼追蹤社會大事、趣聞逸事，並報道娛樂圈最新動態、藝人消息，以及劇集宣傳和花絮。「今日突發」環節為大家追蹤即日熱門新聞；專題環節，深入探討大眾關心的時事、社會及民生問題，並訪問相關的專家。</desc>
+    <credits>
+      <actor>區永權</actor>
+      <actor>朱凱婷</actor>
+      <actor>Patrick Sir</actor>
+      <actor>陳懿德</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/TWPkHUoyqb0Zf_F2UeJWm7YHxpk=/0x0/public/programme/banner/202301/7209a732-e395-4dfd-ad0e-8ebbca904ec8.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205200000 +0800" stop="20261205233500 +0800">
+    <title lang="zh">歡樂滿東華2026[直播][粵]</title>
+    <desc lang="zh">群星雲集「東華」晚會，善道同行！張敬軒任開場嘉賓呼喚善心；王祖藍領藝人之家頌唱愛心。黃淑蔓啟動&lt;旋轉木馬&gt;；陳家樂變「無名氏」送暖！甄澤權施展神奇魔術，為MYNT「好感」加持。許秋怡、王書麒、彭家麗、李蕙敏牽起金曲旋律；Hey Brother與港姐攜手獻演。籃球女神劉穎鏇與張馳豪等組隊，展現投籃活力。陳曉華、阮浩棕分途挑戰高空、地面特技；關嘉敏等發放肚皮舞魅力。許廷鏗、林欣彤同台高歌，為慈善出力！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205233500 +0800" stop="20261205235000 +0800">
+    <title lang="zh">晚間新聞[粵]</title>
+    <desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205235000 +0800" stop="20261205235500 +0800">
+    <title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 潮流生活誌之時尚頭條[粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261205235500 +0800" stop="20261206005000 +0800">
+    <title lang="zh">飛虎3壯志英雄#27[粵][PG]</title>
+    <desc lang="zh">許森知道嘉軒已經發現他的身分，於是假裝願意跟警方配合。許森和嘉軒被同樣想得到DH2的東歐黑幫頭目伊萬捉住，對他們嚴刑逼供。後來他們找到機會負傷逃走，伊萬等人窮追不捨，兩人無路可逃一起跳進大海。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206005000 +0800" stop="20261206012000 +0800">
+    <title lang="zh">東張西望[粵]</title>
+    <desc lang="zh">《東張西望》星期一至日，緊貼追蹤社會大事、趣聞逸事，並報道娛樂圈最新動態、藝人消息，以及劇集宣傳和花絮。「今日突發」環節為大家追蹤即日熱門新聞；專題環節，深入探討大眾關心的時事、社會及民生問題，並訪問相關的專家。</desc>
+    <credits>
+      <actor>區永權</actor>
+      <actor>朱凱婷</actor>
+      <actor>Patrick Sir</actor>
+      <actor>陳懿德</actor>
+    </credits>
+    <icon src="https://programme.tvb.com/thumbor/TWPkHUoyqb0Zf_F2UeJWm7YHxpk=/0x0/public/programme/banner/202301/7209a732-e395-4dfd-ad0e-8ebbca904ec8.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206012000 +0800" stop="20261206015000 +0800">
+    <title lang="zh">地球大神秘[粵][PG]</title>
+    <desc lang="zh">全新一輯《地球大神秘》，以探秘的角度及專業的手法，深入拆解世上各種不解謎團［Secret X］。［Secret X］代表未知、極致、禁忌，以及一切等待被發現真相的代號。透過揭開隱藏於挪亞方舟的終極奧秘，得以更了解貫穿世界一切事物的「神秘的祢」，從而在陷入亂局的這一刻，找到如何活得平安及豐盛，以及尋找到永恆不滅的主宰。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206015000 +0800" stop="20261206020500 +0800">
+    <title lang="zh">香港原味道[粵]</title>
+    <desc lang="zh">譚玉瑛第四次領軍，帶着黃庭鋒、吳幸美、孔德賢、林正峰，還有新主持謝東閔及來自台灣的劉子碩，深入土炮食材的產地，尋找來自本港或香港製造的優質食材；亦體驗網購、外送美食新潮流。深入本地菜園、魚排、鮮果園、養雞場、茶園、食品廠、醬油廠等等，見證本地農業、漁業的發展，認識地道食材，發掘更多本地飲食智慧，品嚐每一口新鮮美味，探索每一種港產食材背後的故事。新環節「種出原味道」由庭鋒打理農田，親手種有機菜！</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206020500 +0800" stop="20261206023500 +0800">
+    <title lang="zh">兄弟姊妹去旅行[粵]</title>
+    <desc lang="zh">蕭正楠、曹永廉到錶廠親手裝嵌「明星錶」，用盡眼力及心神，老師不斷大讚perfect，何解阿廉有投訴？胡定欣、姚子羚走入家品店購物，竟然零花費買到心頭好？四人登上冰川列車向策馬特進發，阿廉期待40年後兒子向他分享搭火車經歷，被阿蕭一句KO！在策馬特行山呼吸清新空氣，不過途經又長又高吊索橋時，再度考驗定欣的畏高心魔，有何方法令她跨過吊索橋？無緣觀看黑面羊選舉，四人自製一場小圈子選舉，冠軍條件超爆笑？</desc>
+    <icon src="https://programme.tvb.com/thumbor/fO6IyOSZsdROzM5B9qxIwXUsnBw=/0x0/public/programme/banner/202302/82854bce-4d12-4ae3-808f-d2fc66df271d.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206023500 +0800" stop="20261206030000 +0800">
+    <title lang="zh">如果這樣生活[粵]</title>
+    <desc lang="zh">自小與父母分離的張頴康，一直想知道在完整的家庭生活是甚麼模樣。他探訪育有一對腦癱女兒的成都夫婦，發現悲慘逆境都可轉化成正能量，讓阿康回想起被祖母寵愛照顧的往事。出席瀘沽湖女兒國一個十四口之家的家庭飯局，更有意想不到的飯後活動！翌早，阿康跟眾男士出海，發現他們的日常生活十分寫意，應會讓每日疲於奔命工作的港人相當羨慕。阿康趁機學習當地人的語言，問起「你很漂亮」如何講時，竟換來歌唱表演？</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206030000 +0800" stop="20261206033500 +0800">
+    <title lang="zh">世界養生組織[粵]</title>
+    <desc lang="zh">今時今日問10個人有什麼願望，9個人會答:身體健康！這些日子，疫症肆虐，人人都要增強抵抗力，才能與病毒共存；拉闊點看，人類平均壽命延長了，不好好保養自己等老了體弱多病的話，苦了自己也苦了家人，怎過意得去！</desc>
+    <icon src="https://programme.tvb.com/thumbor/he8WQVx4AZOLxaydaa54UsIwLYs=/1920x1080/public/programme/banner/202403/1717d553-22cc-4a53-875c-b0d82fde6ad2.jpeg" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206033500 +0800" stop="20261206040500 +0800">
+    <title lang="zh">手匠傳承[粵/韓]</title>
+    <desc lang="zh">麻雀是一種中國的傳統遊戲,是香港人聚會時常玩的遊戲. 傳統的麻雀由工匠親自雕刻並上色, 每項工序都不容有失. 雖然這項工藝已逐漸式微, 但仍然有人為保留它作出努力, 希望傳統可以承傳下去.</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206040500 +0800" stop="20261206050000 +0800">
+    <title lang="zh">文明啟航[粵/英]</title>
+    <desc lang="zh">歷史學家Bettany Hughes 再次踏上旅程，探索更多人類歷史上最引人入勝的故事，揭開世界各地鮮為人知的歷史和非凡文物。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Jade.hk@tvb" start="20261206050000 +0800" stop="20261206060000 +0800">
+    <title lang="zh">細味文明[粵/英]</title>
+    <desc lang="zh">遨遊全世界最受歡迎且充滿美態與魅力的旅遊勝地，欣賞美妙的天然奇景、引人入勝的古蹟、精湛的手工藝和迷人的景色。帶觀眾踏上難忘的旅程，融入夢想旅遊目的地的傳統與歷史裡。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422138902172_J.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205060000 +0800" stop="20261205090000 +0800">
+    <title lang="zh">金融概要[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205090000 +0800" stop="20261205093000 +0800">
+    <title lang="zh">法國西岸滋味遊[英]</title>
+    <desc lang="zh">沉浸於充滿活力的盧華爾河區，跟大廚紀爾恩巴林希米探索那兒與海洋和河流的淵源，發掘豐富的獨特食材。從河邊和傳奇的鹽田，到優美的聖尚德蒙和那兒漂亮的海灘與鮮魚，紀爾恩都以高超廚藝把海中至寶化為美味佳餚。</desc>
+    <icon src="https://programme.tvb.com/thumbor/E4_paUBievy9lGZA8D06gKiw-mU=/1920x1080/public/programme/banner/202503/abe31739-3a97-4e60-b7d6-3e3d30f587ce.jpeg" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205093000 +0800" stop="20261205100000 +0800">
+    <title lang="zh">新造電視[英/粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205100000 +0800" stop="20261205110000 +0800">
+    <title lang="zh">權能時間[英/粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205110000 +0800" stop="20261205113000 +0800">
+    <title lang="zh">貼地鐵路遊[英]</title>
+    <desc lang="zh">米高準備從美國最南端的車站出發，去到該國最北端的車站，這集，他會與好友乘搭該國最陡斜的火車，然後與爸爸乘坐美鐵長途車，從芝加哥到洛杉磯。</desc>
+    <icon src="https://programme.tvb.com/thumbor/w1oDhY955dTBLwSU058oFlfNqKs=/1920x1080/public/programme/banner/202505/97e90c85-91d0-4144-b153-0b5f55f54293.jpeg" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205113000 +0800" stop="20261205120000 +0800">
+    <title lang="zh">明珠雜誌[英]</title>
+    <desc lang="zh">《明珠雜誌》每星期為香港及世界各地觀眾，緊貼分析本地時事及國際大事。專業記者團隊的報道遍及社會、政治、教育、醫療健康，以至經濟和商業趨勢等範疇。</desc>
+    <icon src="https://programme.tvb.com/thumbor/C3vZ3KGlUMgAVF3nqMOkOuPQsMk=/0x0/public/programme/banner/202302/21492022-c789-481a-9eec-1411508ae891.jpeg" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205120000 +0800" stop="20261205130000 +0800">
+    <title lang="zh">穹蒼下的城堡[英]</title>
+    <desc lang="zh">比利時有三百多座城堡，形態因地區與歷史背景而異。當中很多都像浮在護城河、池塘和精心設計的花園之間。它們都曾是領土權力爭奪的中心，後來又成為貴族優雅的象徵。今集我們會飛越溫嫩代爾、普克等城堡。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205130000 +0800" stop="20261205135500 +0800">
+    <title lang="zh">我要做廚神 : 澳洲篇[英]</title>
+    <desc lang="zh">今集舉行神秘盒挑戰賽，參賽者要在75分鐘內做一道藏有驚喜的菜式。德倫的綠咖喱法式泡芙和露的蛋形甜品大獲讚賞。瑪麗莎、華夫和莉安娜的菜式未達要求，成為包尾三人，面對壓力考驗，最終有一人將被淘汰。</desc>
+    <icon src="https://programme.tvb.com/thumbor/DEJd62PipLt-5enHQ3hR_UPtHaw=/1920x1080/public/programme/banner/202408/4d74f5da-b2af-449a-b1c7-023dbfb5d490.jpeg" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205135500 +0800" stop="20261205145000 +0800">
+    <title lang="zh">我要做廚神 : 澳洲篇[英]</title>
+    <desc lang="zh">尼利羅便臣要瑪麗莎、華夫和莉安娜複製其甜品:麥奎格先生的花園。瑪麗莎的作品被認為最神似，雖然莉安娜的甜品被評賣相不佳，但味道平衡。華夫的錯誤策略令他大落後且要趕忙完成，最終這令他成為第10個被淘汰的人。</desc>
+    <icon src="https://programme.tvb.com/thumbor/DEJd62PipLt-5enHQ3hR_UPtHaw=/1920x1080/public/programme/banner/202408/4d74f5da-b2af-449a-b1c7-023dbfb5d490.jpeg" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205145000 +0800" stop="20261205152000 +0800">
+    <title lang="zh">大自然守護隊[英]</title>
+    <desc lang="zh">艾雲參與一次搬遷行動，把大象家庭從數量過多的地區，搬移到貧瘠的國家公園。這任務複雜而艱險，要以麻醉藥鎮靜大象，並小心搬移整個象群。此舉可同時修復兩處地方的平衡，讓非洲野外的生態回復穩定。</desc>
+    <icon src="https://programme.tvb.com/thumbor/qrX7ZagfrTiNniUe_pRsTH61Tzs=/1920x1080/public/programme/banner/202509/987c4b41-c694-4fae-ade8-e382f5735704.jpeg" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205152000 +0800" stop="20261205153000 +0800">
+    <title lang="zh">世界真細小[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205153000 +0800" stop="20261205160000 +0800">
+    <title lang="zh">恩雨之聲[普/粵]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205160000 +0800" stop="20261205161500 +0800">
+    <title lang="zh">花生動畫[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205161500 +0800" stop="20261205163000 +0800">
+    <title lang="zh">普通話新聞報道[普]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205163000 +0800" stop="20261205170000 +0800">
+    <title lang="zh">機甲芝麻街[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205170000 +0800" stop="20261205171500 +0800">
+    <title lang="zh">湯馬仕小火車[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205171500 +0800" stop="20261205173000 +0800">
+    <title lang="zh">湯馬仕小火車[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205173000 +0800" stop="20261205180000 +0800">
+    <title lang="zh">節拍小天地[英]</title>
+    <desc lang="zh">和Monica一起投入《節拍小天地》。她利用環保回收箱中收集的日常物品，自製手工藝樂器。專業音樂家和少年樂手會到節拍小天地中即興表演。他們的樂器是Monica製作的手工藝樂器的靈感來源。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205180000 +0800" stop="20261205200500 +0800">
+    <title lang="zh">2026 Milwaukee 香港壁球公開賽準決賽[直播][粵/英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205200500 +0800" stop="20261205202500 +0800">
+    <title lang="zh">七點半新聞報道[英]</title>
+    <desc lang="zh">明珠台每日晚上七時半，以英語報道本地、兩岸及國際重要新聞，讓你洞悉各地大事。</desc>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205202500 +0800" stop="20261205203000 +0800">
+    <title lang="zh">天氣報告[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205203000 +0800" stop="20261205213000 +0800">
+    <title lang="zh">2026 Milwaukee 香港壁球公開賽[直播][粵/英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261205213000 +0800" stop="20261206010500 +0800">
+    <title lang="zh">明珠930:奧本海默[英][PG]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261206010500 +0800" stop="20261206013000 +0800">
+    <title lang="zh">晚間新聞[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261206013000 +0800" stop="20261206021500 +0800">
+    <title lang="zh">中國24小時[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261206021500 +0800" stop="20261206023000 +0800">
+    <title lang="zh">金融概要[英]</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261206023000 +0800" stop="20261206050000 +0800">
+    <title lang="zh">貓咪小夜曲</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+  <programme channel="Pearl.hk@tvb" start="20261206050000 +0800" stop="20261206060000 +0800">
+    <title lang="zh">是日播映完畢</title>
+    <icon src="https://assets.mytvsuper.com/channel/1779422173238314_P.webp" />
+  </programme>
+</tv>
