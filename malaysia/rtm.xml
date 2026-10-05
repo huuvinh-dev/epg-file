@@ -1,0 +1,1915 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="rtm">
+  <channel id="DewanNegara.my@rtm">
+    <display-name lang="ms">Dewan Negara</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/PDN_Trans.png" />
+  </channel>
+  <channel id="DewanRakyat.my@rtm">
+    <display-name lang="ms">Dewan Rakyat</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/7.png" />
+  </channel>
+  <channel id="BeritaRTM.my@rtm">
+    <display-name lang="ms">Berita RTM</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </channel>
+  <channel id="Okey.my@rtm">
+    <display-name lang="ms">Okey</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </channel>
+  <channel id="SukanRTM.my@rtm">
+    <display-name lang="ms">Sukan RTM</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </channel>
+  <channel id="TV1.my@rtm">
+    <display-name lang="ms">TV1</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </channel>
+  <channel id="TV2.my@rtm">
+    <display-name lang="ms">TV2</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </channel>
+  <channel id="TV6.my@rtm">
+    <display-name lang="ms">TV6</display-name>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv6_Trans.png" />
+  </channel>
+  <programme channel="BeritaRTM.my@rtm" start="20261212080000 +0800" stop="20261212110000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Hari Mengundi PRN Sarawak</title>
+    <desc lang="ms">Ikuti siaran langsung Hari Mengundi PRN Sarawak.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212110000 +0800" stop="20261212120000 +0800">
+    <title lang="ms">Townhall Belia</title>
+    <desc lang="ms">Townhall belia membawakan perbincangan topik-topik menarik di kalangan belia bersama perantara, Wan Kamaruddin.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212120000 +0800" stop="20261212123000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Mandarin.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212123000 +0800" stop="20261212130000 +0800">
+    <title lang="ms">World Today</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Inggeris.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212130000 +0800" stop="20261212133000 +0800">
+    <title lang="ms">Berita Tengah Hari</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan dan berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212133000 +0800" stop="20261212140000 +0800">
+    <title lang="ms">KOPIeKONOMI</title>
+    <desc lang="ms">Program bual bicara ekonomi santai yang menampilkan panel jemputan di ruang kopi/sambil mengopi bagi membincangkan pelbagai isu semasa ekonomi, kewangan mahupun perniagaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212140000 +0800" stop="20261212141500 +0800">
+    <title lang="ms">I-Bajau</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Bajau.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212141500 +0800" stop="20261212143000 +0800">
+    <title lang="ms">Food For Life</title>
+    <desc lang="ms">Food For Life membawakan perbincangan mengenai sains pemakanan kesihatan berkaitan dengan penyakit bersama pakar kesihatan dan pakar pemakanan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212143000 +0800" stop="20261212150000 +0800">
+    <title lang="ms">Virus Konsumer</title>
+    <desc lang="ms">Anda pernah menjadi mangsa sindiket penipuan? Virus Konsumer akan mendapatkan pandangan dan ulasan daripada pihak berwajib dan badan berkanun penyelesaian dan panduan kepada pengguna yang pernah menjadi mangsa. Episod ini mengupas barangan yang telah mencapai tarikh luput.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212150000 +0800" stop="20261212150500 +0800">
+    <title lang="ms">Berita Semasa</title>
+    <desc lang="ms">Memaparkan perkembangan berita semasa dan terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212150500 +0800" stop="20261212160000 +0800">
+    <title lang="ms">Vasantham</title>
+    <desc lang="ms">Sebuah program bicarawara yang membincangkan mengenai isu semasa berkaitan komuniti India tempatan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212160000 +0800" stop="20261212170000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Hari Mengundi PRN Sarawak</title>
+    <desc lang="ms">Ikuti siaran langsung Hari Mengundi PRN Sarawak.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="ms">berita wilayah</title>
+    <desc lang="ms">Memaparkan perkembangan berita dari negeri-negeri di seluruh negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212180000 +0800" stop="20261212183000 +0800">
+    <title lang="ms">Rumah Nemo</title>
+    <desc lang="ms">Rumah Nemo memaparkan aktiviti kesukarelawan berkaitan alam sekitar. Menampilkan wartawan lokasi, Adam Shadan bersama komuniti setempat menyempurnakan misi secara bergotong-royong. Pada episod kali ini, Adam akan ke Pulau Pangkor, Perak bersama Pangkor Beachboy Club dalam episod Rekreasi Sungai Teluk Nipah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212183000 +0800" stop="20261212190000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Mandarin.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="ms">Destinasi Hijau</title>
+    <desc lang="ms">Pengacara Izzue Islam telah membawa penonton merasai pengalaman flora dan fauna serta pelbagai aktiviti menarik di pelbagai lokasi hijau dalam negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212193000 +0800" stop="20261212194400 +0800">
+    <title lang="ms">Berita Tamil</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Tamil.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212194400 +0800" stop="20261212200000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="ms">Berita Perdana</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan serta berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212203000 +0800" stop="20261212210000 +0800">
+    <title lang="ms">Malaysia Tonight</title>
+    <desc lang="ms">Bringing the latest updates from across the globe.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212210000 +0800" stop="20261212213000 +0800">
+    <title lang="ms">On The Table (OTT)</title>
+    <desc lang="ms">'On The Table' is a talk show that explores a range of topics, emphasizing Malaysia's current issues and trends. It also seeks to position Malaysia as an appealing investment and business hub for foreign investors, featuring insights from opinion leaders and influential figures.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212213000 +0800" stop="20261212220000 +0800">
+    <title lang="ms">World Around Us</title>
+    <desc lang="ms">World Around Us is a compilation news program, which brings together content material in the form of features and human interest from ASEAN countries and around the world.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212220000 +0800" stop="20261212223000 +0800">
+    <title lang="ms">Behind The Mic</title>
+    <desc lang="ms">'Behind The Mic' is an interview program by a radio channel broadcast to a television platform that discusses a wide range of current issues both locally and internationally, including culture, health, education, and much more. In addition to featuring prominent and influential personalities, the show also explores key topics that impact global society. Each episode offers in-depth insights from special guests who are experts in their fields, providing viewers with an opportunity to gain a broader perspective on the world around them.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212223000 +0800" stop="20261212230000 +0800">
+    <title lang="ms">Global Voices</title>
+    <desc lang="ms">'Global Voices' is a mixed-slot program featuring a blend of engaging content, including both previously aired shows and fresh new programs that resonate with a global audience. Focusing on current issues, culture, technology, and international harmony, Global Voices aims to connect viewers with a broader perspective of the world. The program also offers inspiring stories and discussions from diverse cultural backgrounds, bringing audiences closer to the realities of our increasingly interconnected global community.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261212230000 +0800" stop="20261213000000 +0800">
+    <title lang="ms">Tech Today</title>
+    <desc lang="ms">In this fast paced world of technologies and evolutions, challenges and issues are part of every day lives.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="ms">Dive Mission</title>
+    <desc lang="ms">Jaslin Puasa dalam misi untuk mendokumentasikan kesan perubahan semua iklim dan menyelam di beberapa tapak selaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213003000 +0800" stop="20261213010000 +0800">
+    <title lang="ms">Kembara Alam Borneo</title>
+    <desc lang="ms">Bersama Razzuan Rosli, pengacara Kembara Alam Borneo mengupas keunikan Borneo yang terkenal dengan kepelbagaian kaum dan adat tempatan. Episod kali ini membawa Razzuan ke Limbang mengenali suku kaum Bisayah yang menetap di Kampung Bukid Gudang.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213010000 +0800" stop="20261213013000 +0800">
+    <title lang="ms">Simfoni Alam</title>
+    <desc lang="ms">Dokumentari memaparkan isu hidupan liar dan alam semula jadi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="ms">Kembara Perjuangan</title>
+    <desc lang="ms">Bersama hos, Fikhree Bakar menjelajah ke seluruh negara dan mengimbau kembali titik-titik penting dalam sejarah penubuhan Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213020000 +0800" stop="20261213023000 +0800">
+    <title lang="ms">Rentas Tamadun ASEAN</title>
+    <desc lang="ms">Sebuah program penjelajahan hos ke lokasi-lokasi di rantau ASEAN untuk mencari kesan-kesan peninggalan tamadun lama serta meninjau warisan kebudayaan kota-kota lama.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213023000 +0800" stop="20261213030000 +0800">
+    <title lang="ms">Warisan Kita</title>
+    <desc lang="ms">Rancangan menarik khas untuk tontonan umum yang mengetengahkan warisan-warisan di Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213030000 +0800" stop="20261213033000 +0800">
+    <title lang="ms">AI &amp; Manusia</title>
+    <desc lang="ms">AI &amp; Manusia membincangkan penggunaan AI dalam kehidupan seharian dan bagaimana ianya dapat memudah cara kerajaan seharian bersama hos janaan AI, Aizam Hisham.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213033000 +0800" stop="20261213040000 +0800">
+    <title lang="ms">Santri Serumpun</title>
+    <desc lang="ms">Memaparkan kisah seorang pengacara menjelajah ke beberapa buah daerah di Indonesia bertujuan membuat lawatan ke beberapa buah pesantren terpilih untuk mendapatkan maklumat dan gambaran lanjut berhubung dengan sejarah, keistimewaan, kekuatan, aktiviti para pelajarnya dari sudut pengajian dan kegiatan kokurikulum harian mereka.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213040000 +0800" stop="20261213043000 +0800">
+    <title lang="ms">Kata Sifu</title>
+    <desc lang="ms">Kata Sifu membawakan sifu-sifu bidang terpilih akan menjadi mentor yang akan menurunkan ilmu kepada menti mereka bersama Wanns Ahmad.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213043000 +0800" stop="20261213050000 +0800">
+    <title lang="ms">Mathnawi</title>
+    <desc lang="ms">Mathnawi adalah program yang membawakan karya agung bangsa Melayu dan Nusantara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213050000 +0800" stop="20261213053000 +0800">
+    <title lang="ms">Pasak Bumi</title>
+    <desc lang="ms">Mengetengahkan warisan seni budaya dan masyarakat asli yang harus didokumentasikan agar tidak pupus oleh kemajuan arus moden.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213053000 +0800" stop="20261213060000 +0800">
+    <title lang="ms">Etnisiti</title>
+    <desc lang="ms">Membawa kita melihat pelbagai budaya dan kaum yang ada di Malaysia dan mempelajari keunikan kawasan yang dilawati.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213060000 +0800" stop="20261213063000 +0800">
+    <title lang="ms">Puisi Nusantara</title>
+    <desc lang="ms">Bersama hos, Shafa' Atussara Silahudin mengenali kepelbagaian seni puisi yang terdapat dalam alam Melayu.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213063000 +0800" stop="20261213065800 +0800">
+    <title lang="ms">Kerajaan Tua Nusantara</title>
+    <desc lang="ms">Program travelog berkonsep sejarah yang membawa penonton menjelajah ke seluruh pelosok Nusantara bagi melihat sisa tinggalan, sejarah dan keistimewaan kerajaan awal yang pernah wujud pada masa lalu.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213065800 +0800" stop="20261213070000 +0800">
+    <title lang="ms">Lagu Negaraku</title>
+    <desc lang="ms">Nyanyian lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213070000 +0800" stop="20261213073000 +0800">
+    <title lang="ms">Berita Pagi</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213073000 +0800" stop="20261213074000 +0800">
+    <title lang="ms">Stadium RTM Pagi</title>
+    <desc lang="ms">Memaparkan perkembangan berita sukan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213074000 +0800" stop="20261213074400 +0800">
+    <title lang="ms">Promo / PSA / Kapsul</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213074400 +0800" stop="20261213080000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213080000 +0800" stop="20261213100000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Selamat Pagi Malaysia</title>
+    <desc lang="ms">Memaparkan perkembangan isu-isu semasa, sains, teknologi, perundangan, kerohanian, inisiatif kerajaan, kemasyarakatan, aktiviti seni, desa dan aktiviti jabatan, kementerian, negeri-negeri serta pertubuhan bukan kerajaan (NGO).</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213100000 +0800" stop="20261213103000 +0800">
+    <title lang="ms">Melentur Buluh</title>
+    <desc lang="ms">Bersama pengacara, Nadzmi Adhwa menemu ramah bakat-bakat muda industri bersama pakar.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213103000 +0800" stop="20261213104500 +0800">
+    <title lang="ms">i-Kadazan</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Kadazan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213104500 +0800" stop="20261213110000 +0800">
+    <title lang="ms">i-Iban</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Iban.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213110000 +0800" stop="20261213120000 +0800">
+    <title lang="ms">Fresh Brew</title>
+    <desc lang="ms">A talk show about hobbies, interests and activities that highlighting figures and icons who are successful in the fields they are interested in outside of their respective duties.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213120000 +0800" stop="20261213123000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Mandarin.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213123000 +0800" stop="20261213130000 +0800">
+    <title lang="ms">World Today</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Inggeris.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213130000 +0800" stop="20261213133000 +0800">
+    <title lang="ms">Berita Tengah Hari</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan dan berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213133000 +0800" stop="20261213140000 +0800">
+    <title lang="ms">Notes from Nature</title>
+    <desc lang="ms">Notes from Nature Siri 2 membawa penonton mengembara lagi bersama Mat Dan dalam melihat lebih banyak lagi teknologi hijau yang terdapat di Malaysia. Episod 'Buih Minyak' ini membawa Mat Dan ke Sedili bagi melihat usaha pelajar Universiti Teknologi Malaysia (UTM) yang berkongsi ilmu bersama komuniti tempatan tentang pengurusan sisa minyak masak dan penghasilan sabun dari sisa tersebut. Program ini juga boleh membantu komuniti untuk menjana ekonomi dengan menghasilkan sabun dari minyak masak yang kebiasaannya dilupuskan dengan cara yang tidak lestari.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213140000 +0800" stop="20261213141500 +0800">
+    <title lang="ms">I-Bajau</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Bajau.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213141500 +0800" stop="20261213143000 +0800">
+    <title lang="ms">Food For Life</title>
+    <desc lang="ms">Food For Life membawakan perbincangan mengenai sains pemakanan kesihatan berkaitan dengan penyakit bersama pakar kesihatan dan pakar pemakanan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213143000 +0800" stop="20261213150000 +0800">
+    <title lang="ms">Wanita Aspirasi</title>
+    <desc lang="ms">Wanita Aspirasi mengetengahkan pemain industri wanita yang berjaya dalam bidang masing-masing untuk membuktikan bahawa wanita juga mampu menggapai impian dan harapan mereka. Dalam episod Jutawan Pandan ini, kita akan dihidangkan kisah Kamariah Md Yatim yang telah menaburkan bakti dalam bidang Keusahawanan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213150000 +0800" stop="20261213150500 +0800">
+    <title lang="ms">Berita Semasa</title>
+    <desc lang="ms">Memaparkan perkembangan berita semasa dan terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213150500 +0800" stop="20261213160000 +0800">
+    <title lang="ms">What Say You</title>
+    <desc lang="ms">Program bicarawara berbahasa Mandarin membicarakan mengenai komuniti Cina di Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213160000 +0800" stop="20261213160500 +0800">
+    <title lang="ms">Berita Semasa</title>
+    <desc lang="ms">Memaparkan perkembangan berita semasa dan terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213160500 +0800" stop="20261213170000 +0800">
+    <title lang="ms">Diari Rawat</title>
+    <desc lang="ms">Saksikan perbincangan bersama pakar kesihatan dan tetamu undangan dengan isu-isu kesihatan terkini di Diari Rawat.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213170000 +0800" stop="20261213180000 +0800">
+    <title lang="ms">berita wilayah</title>
+    <desc lang="ms">Memaparkan perkembangan berita dari negeri-negeri di seluruh negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213180000 +0800" stop="20261213183000 +0800">
+    <title lang="ms">Travelog Abang Adik</title>
+    <desc lang="ms">Travelog Abang Adik membawakan pengembaraan Naqiu dan Jaa Suzuran ke tempat-tempat menarik di Semenanjung Malaysia. Mereka akan berkelana sambil melengkapkan cabaran-cabaran yang diberikan sepanjang perjalanan mereka. Dalam episod kali ini, mereka akan mengembara menjelajah Negeri Kelantan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213183000 +0800" stop="20261213190000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Mandarin.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213190000 +0800" stop="20261213193000 +0800">
+    <title lang="ms">Carved Heritage - Scupture Art of Malaysia</title>
+    <desc lang="ms">Carved Heritage – Sculpture Art of Malaysia traveled all across Malaysia to showcase three unique sculptures with the host, Dayah Bakar. In this episode, Dayah traveled to Sabah to present (I) Arca Pahlawan Tambunan, Tambunan with Stanislaws @ Stannis Kasun (Sculpture Maker &amp; Designer), (II) Arca Sompoton, Tambunan with Stanislaws @ Stannis Kasun (Sculpture Maker &amp; Designer) and Philippus Jani (Sompoton Artist), and (III) Arca Halia, Tambunan with Stanislaws @ Stannis Kasun (Sculpture Maker &amp; Designer) and Alex Anthony Apin (Assistant Engineer, Tambunan District Council).</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213193000 +0800" stop="20261213194400 +0800">
+    <title lang="ms">Berita Tamil</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara berbahasa Tamil.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213194400 +0800" stop="20261213200000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213200000 +0800" stop="20261213203000 +0800">
+    <title lang="ms">Berita Perdana</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan serta berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213203000 +0800" stop="20261213210000 +0800">
+    <title lang="ms">Malaysia Tonight</title>
+    <desc lang="ms">Bringing the latest updates from across the globe.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213210000 +0800" stop="20261213213000 +0800">
+    <title lang="ms">On The Table (OTT)</title>
+    <desc lang="ms">'On The Table' is a talk show that explores a range of topics, emphasizing Malaysia's current issues and trends. It also seeks to position Malaysia as an appealing investment and business hub for foreign investors, featuring insights from opinion leaders and influential figures.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213213000 +0800" stop="20261213220000 +0800">
+    <title lang="ms">World Around Us</title>
+    <desc lang="ms">World Around Us is a compilation news program, which brings together content material in the form of features and human interest from ASEAN countries and around the world.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213220000 +0800" stop="20261213223000 +0800">
+    <title lang="ms">Behind The Mic</title>
+    <desc lang="ms">'Behind The Mic' is an interview program by a radio channel broadcast to a television platform that discusses a wide range of current issues both locally and internationally, including culture, health, education, and much more. In addition to featuring prominent and influential personalities, the show also explores key topics that impact global society. Each episode offers in-depth insights from special guests who are experts in their fields, providing viewers with an opportunity to gain a broader perspective on the world around them.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213223000 +0800" stop="20261213230000 +0800">
+    <title lang="ms">Global Voices</title>
+    <desc lang="ms">'Global Voices' is a mixed-slot program featuring a blend of engaging content, including both previously aired shows and fresh new programs that resonate with a global audience. Focusing on current issues, culture, technology, and international harmony, Global Voices aims to connect viewers with a broader perspective of the world. The program also offers inspiring stories and discussions from diverse cultural backgrounds, bringing audiences closer to the realities of our increasingly interconnected global community.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261213230000 +0800" stop="20261214000000 +0800">
+    <title lang="ms">Tech Today</title>
+    <desc lang="ms">In this fast paced world of technologies and evolutions, challenges and issues are part of every day lives.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214000000 +0800" stop="20261214003000 +0800">
+    <title lang="ms">Dive Mission</title>
+    <desc lang="ms">Jaslin Puasa dalam misi untuk mendokumentasikan kesan perubahan semua iklim dan menyelam di beberapa tapak selaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214003000 +0800" stop="20261214010000 +0800">
+    <title lang="ms">Kembara Alam Borneo</title>
+    <desc lang="ms">Bersama Razzuan Rosli, pengacara Kembara Alam Borneo mengupas keunikan Borneo yang terkenal dengan kepelbagaian kaum dan adat tempatan. Episod kali ini membawa Razzuan ke Limbang mengenali suku kaum Bisayah yang menetap di Kampung Bukid Gudang.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214010000 +0800" stop="20261214013000 +0800">
+    <title lang="ms">Simfoni Alam</title>
+    <desc lang="ms">Dokumentari memaparkan isu hidupan liar dan alam semula jadi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214013000 +0800" stop="20261214020000 +0800">
+    <title lang="ms">Kembara Perjuangan</title>
+    <desc lang="ms">Bersama hos, Fikhree Bakar menjelajah ke seluruh negara dan mengimbau kembali titik-titik penting dalam sejarah penubuhan Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214020000 +0800" stop="20261214023000 +0800">
+    <title lang="ms">Rentas Tamadun ASEAN</title>
+    <desc lang="ms">Sebuah program penjelajahan hos ke lokasi-lokasi di rantau ASEAN untuk mencari kesan-kesan peninggalan tamadun lama serta meninjau warisan kebudayaan kota-kota lama.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214023000 +0800" stop="20261214030000 +0800">
+    <title lang="ms">Warisan Kita</title>
+    <desc lang="ms">Rancangan menarik khas untuk tontonan umum yang mengetengahkan warisan-warisan di Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214030000 +0800" stop="20261214033000 +0800">
+    <title lang="ms">AI &amp; Manusia</title>
+    <desc lang="ms">AI &amp; Manusia membincangkan penggunaan AI dalam kehidupan seharian dan bagaimana ianya dapat memudah cara kerajaan seharian bersama hos janaan AI, Aizam Hisham.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214033000 +0800" stop="20261214040000 +0800">
+    <title lang="ms">Santri Serumpun</title>
+    <desc lang="ms">Memaparkan kisah seorang pengacara menjelajah ke beberapa buah daerah di Indonesia bertujuan membuat lawatan ke beberapa buah pesantren terpilih untuk mendapatkan maklumat dan gambaran lanjut berhubung dengan sejarah, keistimewaan, kekuatan, aktiviti para pelajarnya dari sudut pengajian dan kegiatan kokurikulum harian mereka.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214040000 +0800" stop="20261214043000 +0800">
+    <title lang="ms">Kata Sifu</title>
+    <desc lang="ms">Kata Sifu membawakan sifu-sifu bidang terpilih akan menjadi mentor yang akan menurunkan ilmu kepada menti mereka bersama Wanns Ahmad.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214043000 +0800" stop="20261214050000 +0800">
+    <title lang="ms">Mathnawi</title>
+    <desc lang="ms">Mathnawi adalah program yang membawakan karya agung bangsa Melayu dan Nusantara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214050000 +0800" stop="20261214053000 +0800">
+    <title lang="ms">Pasak Bumi</title>
+    <desc lang="ms">Mengetengahkan warisan seni budaya dan masyarakat asli yang harus didokumentasikan agar tidak pupus oleh kemajuan arus moden.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214053000 +0800" stop="20261214060000 +0800">
+    <title lang="ms">Etnisiti</title>
+    <desc lang="ms">Membawa kita melihat pelbagai budaya dan kaum yang ada di Malaysia dan mempelajari keunikan kawasan yang dilawati.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214060000 +0800" stop="20261214063000 +0800">
+    <title lang="ms">Puisi Nusantara</title>
+    <desc lang="ms">Bersama hos, Shafa' Atussara Silahudin mengenali kepelbagaian seni puisi yang terdapat dalam alam Melayu.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214063000 +0800" stop="20261214065800 +0800">
+    <title lang="ms">Kerajaan Tua Nusantara</title>
+    <desc lang="ms">Program travelog berkonsep sejarah yang membawa penonton menjelajah ke seluruh pelosok Nusantara bagi melihat sisa tinggalan, sejarah dan keistimewaan kerajaan awal yang pernah wujud pada masa lalu.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214065800 +0800" stop="20261214070000 +0800">
+    <title lang="ms">Lagu Negaraku</title>
+    <desc lang="ms">Nyanyian lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214070000 +0800" stop="20261214073000 +0800">
+    <title lang="ms">Berita Pagi</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214073000 +0800" stop="20261214074000 +0800">
+    <title lang="ms">Stadium RTM Pagi</title>
+    <desc lang="ms">Memaparkan perkembangan berita sukan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214074000 +0800" stop="20261214074400 +0800">
+    <title lang="ms">Promo / PSA / Kapsul</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="BeritaRTM.my@rtm" start="20261214074400 +0800" stop="20261214080000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/berita_bckg.jpg" />
+  </programme>
+  <programme channel="DewanNegara.my@rtm" start="20261210100000 +0800" stop="20261214100000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Sidang Khas Parlimen</title>
+    <desc lang="ms">Ikuti secara langsung Sidang Khas Parlimen</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/PDN_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212080000 +0800" stop="20261212090000 +0800">
+    <title lang="ms">DM DE LI MA</title>
+    <desc lang="ms">Mengisahkan tentang tiga orang wanita yang berdepan pahit manis dan cabaran media sosial.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212090000 +0800" stop="20261212100000 +0800">
+    <title lang="ms">Bagaikan Novel Cinta</title>
+    <desc lang="ms">Sebuah drama bersiri menarik khas untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212100000 +0800" stop="20261212103000 +0800">
+    <title lang="ms">Can We Cook</title>
+    <desc lang="ms">Bersama Dato' Fazley Yaakob yang akan menjemput selebriti jemputan untuk berkongsi resepi menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212103000 +0800" stop="20261212104500 +0800">
+    <title lang="ms">i-Kadazan</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Kadazan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212104500 +0800" stop="20261212110000 +0800">
+    <title lang="ms">i-Iban</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Iban.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212110000 +0800" stop="20261212120000 +0800">
+    <title lang="ms">STEADEY! 2025 (Ulangan)</title>
+    <desc lang="ms">Bicarawara yang mengetengahkan pelbagai info semasa, aktiviti, peristiwa dan tempat menarik di Sarawak.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212120000 +0800" stop="20261212123000 +0800">
+    <title lang="ms">Misi Ke Hujung Borneo</title>
+    <desc lang="ms">Att Yusof menerokai keistimewaan lanskap, khazanah alam flora dan fauna dan menyelami keunikan budaya masyarakat setempat di kepulauan Borneo.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212123000 +0800" stop="20261212130000 +0800">
+    <title lang="ms">Kreativisi</title>
+    <desc lang="ms">Sebuah dokumentari yang memaparkan keunikan serta informasi tentang kesenian yang terdapat di Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212130000 +0800" stop="20261212133000 +0800">
+    <title lang="ms">The Singing Chef Season 2</title>
+    <desc lang="ms">Bersama Tiah Ridhwani yang akan berkongsi pelbagai resipi menarik bersama tetamu jemputan sambil menyanyi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212133000 +0800" stop="20261212140000 +0800">
+    <title lang="ms">Antara Pulau</title>
+    <desc lang="ms">Sebuah rancangan yang membawa penonton bercuti ke pulau-pulau yang cantik pada setiap episod.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212140000 +0800" stop="20261212141500 +0800">
+    <title lang="ms">i-Bajau</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Bajau.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212141500 +0800" stop="20261212143000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212143000 +0800" stop="20261212153000 +0800">
+    <title lang="ms">Sis, Sayang Kamu</title>
+    <desc lang="ms">Mengisahkan 4 wanita yang mempunyai cabaran kehidupan sosial dan percintaan di mana mereka masing-masing berusaha mengejar impian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212153000 +0800" stop="20261212160000 +0800">
+    <title lang="ms">2 Kutub</title>
+    <desc lang="ms">Tajdid Hadhari akan menjemput seorang tetamu untuk membincangkan topik yang terpilih.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212160000 +0800" stop="20261212163000 +0800">
+    <title lang="ms">Raja Joran</title>
+    <desc lang="ms">Sebanyak 5 kumpulan akan bertanding dalam program realiti memancing ini demi merebut gelaran Raja Joran.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212163000 +0800" stop="20261212170000 +0800">
+    <title lang="ms">Explore The Scent Holland</title>
+    <desc lang="ms">Perkongsian cef selebriti dan bertukar-tukar resepi bersama cef-cef hebat dan terkenal di negara Belanda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212170000 +0800" stop="20261212173000 +0800">
+    <title lang="ms">Bercuti Bersama Sherry</title>
+    <desc lang="ms">Bersama Sherry Al Hadad yang akan bercuti ke pelbagai tempat yang menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212173000 +0800" stop="20261212180000 +0800">
+    <title lang="ms">Mechamato The Animated Series</title>
+    <desc lang="ms">Kisah Amato, seorang kanak-kanak yang baik hati dan inovatif. Suatu hari dia menemui sebuah kapal angkasa yang merupakan penjara bagi robot-robot jahat. Di situ dia bertemu dengan sebuah robot bernama Mechabot yang mampu mengubah apa sahaja benda menjadi alat berteknologi tinggi. Amato berjaya menewaskan Mechabot dan menjadi tuannya. Mereka menjadi sahabat baik dan bekerjasama sebagai superhero 'Mechamato' untuk menjejak dan menangkap semula robot-robot yang telah melarikan diri.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212180000 +0800" stop="20261212183000 +0800">
+    <title lang="ms">Nomad</title>
+    <desc lang="ms">Ikuti kisah pengembaraan ke lokasi menarik Fiza Frizzy dan Ida Yunus di sepanjang perjalanan mereka merentasi Wilayah Eropah Timur.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212183000 +0800" stop="20261212184500 +0800">
+    <title lang="ms">i-Iban</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Iban.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212184500 +0800" stop="20261212190000 +0800">
+    <title lang="ms">i-Dusun</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Dusun.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="ms">Rancangan Salam Pacakkk...</title>
+    <desc lang="ms">Sebuah rancangan realiti memancing. Tetamu akan menyelesaikan misi memburu dan memancing ikan di lokasi yang telah ditetapkan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212193000 +0800" stop="20261212200000 +0800">
+    <title lang="ms">Hello Trend</title>
+    <desc lang="ms">Memaparkan perkembangan fesyen dan personaliti terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="ms">Diari Tular</title>
+    <desc lang="ms">Drama yang memaparkan pelbagai kisah kehidupan yang sering berlaku dalam masyarakat. Aina dan Fazrul yang sudah bertunang merancang untuk berkahwin tidak lama lagi namun Fazrul yang panas baran memeningkan Aina.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212203000 +0800" stop="20261212210000 +0800">
+    <title lang="ms">Diari Ratu</title>
+    <desc lang="ms">Ikuti pelbagai kisah kehidupan wanita yang pelbagai rencah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212210000 +0800" stop="20261212213000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212213000 +0800" stop="20261212233000 +0800">
+    <title lang="ms">Telemovie: Oh Abang Romantik</title>
+    <desc lang="ms">Abang Leman seorang yang penyayang kepada isterinya yang sakit sehingga Mus ingin belajar menjadi seperti Abang Leman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261212233000 +0800" stop="20261213000000 +0800">
+    <title lang="ms">My Hero Academia</title>
+    <desc lang="ms">Sebuah rancangan animasi yang mengisahkan tentang seorang budak tanpa kuasa yang bercita-cita menjadi hero.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213003000 +0800" stop="20261213010000 +0800">
+    <title lang="ms">Can We Cook</title>
+    <desc lang="ms">Bersama Dato' Fazley Yaakob yang akan menjemput selebriti jemputan untuk berkongsi resepi menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213010000 +0800" stop="20261213013000 +0800">
+    <title lang="ms">The Singing Chef Season 2</title>
+    <desc lang="ms">Bersama Tiah Ridhwani yang akan berkongsi pelbagai resipi menarik bersama tetamu jemputan sambil menyanyi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="ms">Antara Pulau</title>
+    <desc lang="ms">Sebuah rancangan yang membawa penonton bercuti ke pulau-pulau yang cantik pada setiap episod.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213020000 +0800" stop="20261213023000 +0800">
+    <title lang="ms">Nomad</title>
+    <desc lang="ms">Ikuti kisah pengembaraan ke lokasi menarik Fiza Frizzy dan Ida Yunus di sepanjang perjalanan mereka merentasi Wilayah Eropah Timur.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213023000 +0800" stop="20261213030000 +0800">
+    <title lang="ms">Explore The Scent Holland</title>
+    <desc lang="ms">Perkongsian cef selebriti dan bertukar-tukar resepi bersama cef-cef hebat dan terkenal di negara Belanda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213030000 +0800" stop="20261213040000 +0800">
+    <title lang="ms">DM DE LI MA</title>
+    <desc lang="ms">Mengisahkan tentang tiga orang wanita yang berdepan pahit manis dan cabaran media sosial.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213040000 +0800" stop="20261213043000 +0800">
+    <title lang="ms">Bercuti Bersama Sherry</title>
+    <desc lang="ms">Bersama Sherry Al Hadad yang akan bercuti ke pelbagai tempat yang menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213043000 +0800" stop="20261213050000 +0800">
+    <title lang="ms">Hello Trend</title>
+    <desc lang="ms">Memaparkan perkembangan fesyen dan personaliti terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213050000 +0800" stop="20261213060000 +0800">
+    <title lang="ms">Sis, Sayang Kamu</title>
+    <desc lang="ms">Mengisahkan 4 wanita yang mempunyai cabaran kehidupan sosial dan percintaan di mana mereka masing-masing berusaha mengejar impian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213060000 +0800" stop="20261213060500 +0800">
+    <title lang="ms">Lagu Negaraku</title>
+    <desc lang="ms">Nyanyian lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213060500 +0800" stop="20261213063000 +0800">
+    <title lang="ms">The Startups</title>
+    <desc lang="ms">Bersama usahawan muda yang memberi inspirasi mengenai kisah perkembangan kerjaya mereka.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213063000 +0800" stop="20261213073000 +0800">
+    <title lang="ms">STEADEY! 2025</title>
+    <desc lang="ms">Bicarawara yang mengetengahkan pelbagai info semasa, aktiviti, peristiwa dan tempat menarik di Sarawak.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213073000 +0800" stop="20261213080000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213080000 +0800" stop="20261213090000 +0800">
+    <title lang="ms">DM DE LI MA</title>
+    <desc lang="ms">Mengisahkan tentang tiga orang wanita yang berdepan pahit manis dan cabaran media sosial.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213090000 +0800" stop="20261213100000 +0800">
+    <title lang="ms">Bagaikan Novel Cinta</title>
+    <desc lang="ms">Sebuah drama bersiri menarik khas untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213100000 +0800" stop="20261213103000 +0800">
+    <title lang="ms">Santan Cita Rasa Asia</title>
+    <desc lang="ms">Memaparkan pelbagai jenis resipi menarik berasaskan santan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213103000 +0800" stop="20261213104500 +0800">
+    <title lang="ms">i-Kadazan</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Kadazan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213104500 +0800" stop="20261213110000 +0800">
+    <title lang="ms">i-Iban</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Iban.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213110000 +0800" stop="20261213120000 +0800">
+    <title lang="ms">Fresh Brew 2026</title>
+    <desc lang="ms">Program bual bicara berbahasa Inggeris yang memaparkan pelbagai segmen menarik seperti Animal Diary, Sweet Tooth, Hobby Mania dengan topik perbincangan seperti kesihatan, keluarga dan gaya 3 hidup.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213120000 +0800" stop="20261213123000 +0800">
+    <title lang="ms">Uniknya</title>
+    <desc lang="ms">Sebuah rancangan yang menarik untuk tontonan anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213123000 +0800" stop="20261213130000 +0800">
+    <title lang="ms">Eksplorasi Budaya</title>
+    <desc lang="ms">Mengenali seni kebudayaan tradisional masyarakat Malaysia yang telah diwarisi sejak zaman berzaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213130000 +0800" stop="20261213133000 +0800">
+    <title lang="ms">Selera Pulau</title>
+    <desc lang="ms">Sebuah rancangan masakan yang menarik untuk tontonan anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213133000 +0800" stop="20261213140000 +0800">
+    <title lang="ms">Kembara Gastro</title>
+    <desc lang="ms">Sebuah travelog yang membawa penonton dalam misi pengembaraan gastronomi mencari makanan tempatan popular di luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213140000 +0800" stop="20261213141500 +0800">
+    <title lang="ms">i-Bajau</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam bahasa etnik Bajau.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213141500 +0800" stop="20261213143000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213143000 +0800" stop="20261213153000 +0800">
+    <title lang="ms">Sis, Sayang Kamu</title>
+    <desc lang="ms">Mengisahkan 4 wanita yang mempunyai cabaran kehidupan sosial dan percintaan di mana mereka masing-masing berusaha mengejar impian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213153000 +0800" stop="20261213160000 +0800">
+    <title lang="ms">Flying High</title>
+    <desc lang="ms">Rancangan ini mengisahkan impian seseorang yang ingin bekerja dalam kerjaya yang diminati dapat direalisasikan. Tetapi hanya seorang peserta yang akan dipilih bagi setiap episod dan mereka akan menjalani beberapa 3 ujian sebelum dipilih terima bekerja.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213160000 +0800" stop="20261213163000 +0800">
+    <title lang="ms">Pret A Porter</title>
+    <desc lang="ms">Sebuah rancangan yang memaparkan topik berkaitan trend fesyen dan gaya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213163000 +0800" stop="20261213170000 +0800">
+    <title lang="ms">Fascinating Sabah</title>
+    <desc lang="ms">Hos meneroka keunikan yang terdapat di negeri Sabah yang kaya dengan keindahan alam semulajadi, sosiobudaya, gunung ganang, pantai dan mencuba makanan menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213170000 +0800" stop="20261213173000 +0800">
+    <title lang="ms">Renjer Moden</title>
+    <desc lang="ms">Merasai pengalaman renjer hutan dan bagaimana cara ikhtiar hidup di dalam hutan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213173000 +0800" stop="20261213180000 +0800">
+    <title lang="ms">Mechamato The Animated Series</title>
+    <desc lang="ms">Kisah Amato, seorang kanak-kanak yang baik hati dan inovatif. Suatu hari dia menemui sebuah kapal angkasa yang merupakan penjara bagi robot-robot jahat. Di situ dia bertemu dengan sebuah robot bernama Mechabot yang mampu mengubah apa sahaja benda menjadi alat berteknologi tinggi. Amato berjaya menewaskan Mechabot dan menjadi tuannya. Mereka menjadi sahabat baik dan bekerjasama sebagai superhero 'Mechamato' untuk menjejak dan menangkap semula robot-robot yang telah melarikan diri.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213180000 +0800" stop="20261213183000 +0800">
+    <title lang="ms">Santai Urban</title>
+    <desc lang="ms">Hana Ismail ini mengetengahkan kepada penonton persembahan makanan yang berbeza, dan lokasi bandar yang menarik pada waktu yang sama.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213183000 +0800" stop="20261213184500 +0800">
+    <title lang="ms">i-Iban</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Iban.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213184500 +0800" stop="20261213190000 +0800">
+    <title lang="ms">i-Dusun</title>
+    <desc lang="ms">Memaparkan perkembangan berita di Sarawak dalam bahasa etnik Dusun.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213190000 +0800" stop="20261213193000 +0800">
+    <title lang="ms">Kami Dan Afrika</title>
+    <desc lang="ms">Pengembaraan Afrika Barat Sissy Iman dan Amira Othman yang akan mencuba pelbagai menu dan hidangan serta berkongsi tempat menarik kepada penonton.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213193000 +0800" stop="20261213200000 +0800">
+    <title lang="ms">Lensa Deko</title>
+    <desc lang="ms">Bersama Zoey dah Shahreen akan mengunjungi sebuah rumah untuk mengubahsuai dekorasi dan hiasan dalaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213200000 +0800" stop="20261213203000 +0800">
+    <title lang="ms">A Walk In The Park</title>
+    <desc lang="ms">Ghaneshwaran dalam eksplorasinya untuk melihat keindahan, keunikan dan biokepelbagaian di pelbagai lokasi yang menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213203000 +0800" stop="20261213210000 +0800">
+    <title lang="ms">Diva The Boss</title>
+    <desc lang="ms">Bersama Haneesya Hani yang akan menjemput tetamu jemputan berkongsi pelbagai tips kerjaya dan motivasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213210000 +0800" stop="20261213213000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213213000 +0800" stop="20261213233000 +0800">
+    <title lang="ms">Ala Kassim</title>
+    <desc lang="ms">Mengisahkan tentang Kassim, seorang bapa tunggal bersama anaknya, Kamal yang gigih berusaha meneruskan kehidupan sebagai ejen jualan langsung.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261213233000 +0800" stop="20261214000000 +0800">
+    <title lang="ms">My Hero Academia</title>
+    <desc lang="ms">Sebuah rancangan animasi yang mengisahkan tentang seorang budak tanpa kuasa yang bercita-cita menjadi hero.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214000000 +0800" stop="20261214003000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214003000 +0800" stop="20261214010000 +0800">
+    <title lang="ms">Santan Cita Rasa Asia</title>
+    <desc lang="ms">Memaparkan pelbagai jenis resipi menarik berasaskan santan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214010000 +0800" stop="20261214013000 +0800">
+    <title lang="ms">Selera Pulau</title>
+    <desc lang="ms">Sebuah rancangan masakan yang menarik untuk tontonan anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214013000 +0800" stop="20261214020000 +0800">
+    <title lang="ms">Kembara Gastro</title>
+    <desc lang="ms">Sebuah travelog yang membawa penonton dalam misi pengembaraan gastronomi mencari makanan tempatan popular di luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214020000 +0800" stop="20261214023000 +0800">
+    <title lang="ms">Santai Urban</title>
+    <desc lang="ms">Hana Ismail ini mengetengahkan kepada penonton persembahan makanan yang berbeza, dan lokasi bandar yang menarik pada waktu yang sama.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214023000 +0800" stop="20261214030000 +0800">
+    <title lang="ms">Fascinating Sabah</title>
+    <desc lang="ms">Hos meneroka keunikan yang terdapat di negeri Sabah yang kaya dengan keindahan alam semulajadi, sosiobudaya, gunung ganang, pantai dan mencuba makanan menarik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214030000 +0800" stop="20261214040000 +0800">
+    <title lang="ms">DM DE LI MA</title>
+    <desc lang="ms">Mengisahkan tentang tiga orang wanita yang berdepan pahit manis dan cabaran media sosial.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214040000 +0800" stop="20261214043000 +0800">
+    <title lang="ms">Renjer Moden</title>
+    <desc lang="ms">Merasai pengalaman renjer hutan dan bagaimana cara ikhtiar hidup di dalam hutan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214043000 +0800" stop="20261214050000 +0800">
+    <title lang="ms">Lensa Deko</title>
+    <desc lang="ms">Bersama Zoey dah Shahreen akan mengunjungi sebuah rumah untuk mengubahsuai dekorasi dan hiasan dalaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214050000 +0800" stop="20261214060000 +0800">
+    <title lang="ms">Sis, Sayang Kamu</title>
+    <desc lang="ms">Mengisahkan 4 wanita yang mempunyai cabaran kehidupan sosial dan percintaan di mana mereka masing-masing berusaha mengejar impian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214060000 +0800" stop="20261214060500 +0800">
+    <title lang="ms">Lagu Negaraku</title>
+    <desc lang="ms">Nyanyian lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214060500 +0800" stop="20261214063000 +0800">
+    <title lang="ms">Demi Mu</title>
+    <desc lang="ms">Memaparkan pergorbanan dan juga peranan mereka yang bertugas dalam pelbagai bidang.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214063000 +0800" stop="20261214073000 +0800">
+    <title lang="ms">Fresh Brew 2026</title>
+    <desc lang="ms">Program bual bicara berbahasa Inggeris yang memaparkan pelbagai segmen menarik seperti Animal Diary, Sweet Tooth, Hobby Mania dengan topik perbincangan seperti kesihatan, keluarga dan gaya 3 hidup.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="Okey.my@rtm" start="20261214073000 +0800" stop="20261214080000 +0800">
+    <title lang="ms">Klip Video</title>
+    <desc lang="ms">Seleksi klip - klip video terbaik untuk anda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/okey_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212080000 +0800" stop="20261212083000 +0800">
+    <title lang="ms">Kapsul Sukan / PSA</title>
+    <desc lang="ms">Memaparkan Info Terkini, Motivasi Inspirasi, Gym, Aksi Rekreasi, Pinggan Diet, i-Sukan dan Inovasi Prestasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212083000 +0800" stop="20261212090000 +0800">
+    <title lang="ms">FIFA WORLD CUP UNSEEN</title>
+    <desc lang="ms">Ulangan rangkuman sukan sepanjang berlangsungnya kemeriahan Piala Dunia FIFA 2026 serta mengimbau kembali pelbagai klip dan sejarah FIFA sepanjang zaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212090000 +0800" stop="20261212100000 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, DAY 3 - 1 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212100000 +0800" stop="20261212114500 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, DAY 3 - 2 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212114500 +0800" stop="20261212120000 +0800">
+    <title lang="ms">Kapsul Sukan / PSA</title>
+    <desc lang="ms">Memaparkan Info Terkini, Motivasi Inspirasi, Gym, Aksi Rekreasi, Pinggan Diet, i-Sukan dan Inovasi Prestasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212120000 +0800" stop="20261212133000 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, DAY 3 - 3 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212133000 +0800" stop="20261212150000 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, DAY 3 - 4 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212150000 +0800" stop="20261212161500 +0800">
+    <title lang="ms">Sukan Komanwel Glasgow 2026</title>
+    <desc lang="ms">Saksikan sukan Komanwel Glasgow 2026 BOWLS &amp; PARA BOWLS (M) PAIRS</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212161500 +0800" stop="20261212163000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212163000 +0800" stop="20261212170000 +0800">
+    <title lang="ms">Sungai X-trem</title>
+    <desc lang="ms">Rancangan majalah sukan yg mengetengahkan lokasi sungai-sungai yang mencabar khusus bagi penggemar sukan lasak Water Raffting. Turut menyelitkan panduan keselamatan dan alat keselamatan yang diperlukan ketika berhadapan jeram-jeram merbahaya serta laluan arus deras.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="ms">Realiti : Rashid Mencari Juara (RMJ)</title>
+    <desc lang="ms">Sebuah rancangan realiti sukan  yang menampilkan legenda badminton negara, Datuk Rashid Sidek, menjelajah ke seluruh Malaysia demi mencari dan menggilap bakat-bakat muda  dalam sukan badminton.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212180000 +0800" stop="20261212200000 +0800">
+    <title lang="ms">Kejohanan Hoki Antarabangsa Piala Sultan Johor 2025</title>
+    <desc lang="ms">Saksikan kembali KEJOHANAN HOKI ANTARABANGSA PIALA SULTAN JOHOR 2025 (SOJC 2025) -  AUSTRALIA VS INDIA 1st &amp; 2nd PLACING</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212200000 +0800" stop="20261212221500 +0800">
+    <title lang="ms">S/U : FIFA World Cup 2026</title>
+    <desc lang="ms">Saksikan kembali perlawanan FIFA World Cup 2026 - GERMANY VS IVORY COAST</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212221500 +0800" stop="20261212223000 +0800">
+    <title lang="ms">Sport Shoot</title>
+    <desc lang="ms">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212223000 +0800" stop="20261212230000 +0800">
+    <title lang="ms">FIFA WORLD CUP UNSEEN</title>
+    <desc lang="ms">Ulangan rangkuman sukan sepanjang berlangsungnya kemeriahan Piala Dunia FIFA 2026 serta mengimbau kembali pelbagai klip dan sejarah FIFA sepanjang zaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212230000 +0800" stop="20261212233000 +0800">
+    <title lang="ms">FIFA World Cup 2026 Preview Series</title>
+    <desc lang="ms">FIFA World Cup 26 Preview Series menampilkan sorotan eksklusif menjelang kejohanan terbesar dunia. Kenali pasukan pilihan, bintang tumpuan, format baharu 48 pasukan dan ramalan aksi menarik menuju kejuaraan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261212233000 +0800" stop="20261213000000 +0800">
+    <title lang="ms">Jejak Atlet - Juara Kita Inspirasi Kita</title>
+    <desc lang="ms">Menyingkap kisah di sebalik tabir perjuangan atlet negara demi menyuntik inspirasi , terutamanya kepada generasi muda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213000000 +0800" stop="20261213001500 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213001500 +0800" stop="20261213003000 +0800">
+    <title lang="ms">Food For Life</title>
+    <desc lang="ms">Food For Life membawakan perbincangan mengenai sains pemakanan kesihatan berkaitan dengan penyakit bersama pakar kesihatan dan pakar pemakanan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213003000 +0800" stop="20261213010000 +0800">
+    <title lang="ms">FIFA Stories From The Cities</title>
+    <desc lang="ms">Mengenali Piala Dunia melalui cerita, budaya, dan jiwa setiap bandar serta menghubungkan manusia tanpa mengira sempadan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213010000 +0800" stop="20261213030000 +0800">
+    <title lang="ms">Kejohanan Hoki Antarabangsa Piala Sultan Johor 2025</title>
+    <desc lang="ms">Saksikan kembali KEJOHANAN HOKI ANTARABANGSA PIALA SULTAN JOHOR 2025 (SOJC 2025) -  AUSTRALIA VS INDIA 1st &amp; 2nd PLACING</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213030000 +0800" stop="20261213051500 +0800">
+    <title lang="ms">S/U : FIFA World Cup 2026</title>
+    <desc lang="ms">Saksikan kembali perlawanan FIFA World Cup 2026 - GERMANY VS IVORY COAST</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213051500 +0800" stop="20261213053000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213053000 +0800" stop="20261213060000 +0800">
+    <title lang="ms">Get Fit Get Focus</title>
+    <desc lang="ms">Bersama pengacara Soo Wincci dalam rancangan majalah kesihatan dan kecergasan berbahasa Inggeris yang akan berkongsi pelbagai tips daripada pakar-pakar kesihatan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213060000 +0800" stop="20261213060500 +0800">
+    <title lang="ms">Lagu Negaraku/Klip : Setia</title>
+    <desc lang="ms">Lagu Negaraku/Klip : Setia</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213060500 +0800" stop="20261213061500 +0800">
+    <title lang="ms">Kapsul Sukan / PSA</title>
+    <desc lang="ms">Memaparkan Info Terkini, Motivasi Inspirasi, Gym, Aksi Rekreasi, Pinggan Diet, i-Sukan dan Inovasi Prestasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213061500 +0800" stop="20261213063000 +0800">
+    <title lang="ms">Inovasi Prestasi</title>
+    <desc lang="ms">Sebuah program berkonsepkan majalah membawa penonton mengenai impak pembelajaran sains sukan terhadap individu di peringkat pengajian tinggi dan bidang pekerjaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213063000 +0800" stop="20261213070000 +0800">
+    <title lang="ms">A-Z Aktif</title>
+    <desc lang="ms">Sebuah program yang mengajak penonton untuk bersenam bersama selebriti Faizal Zain dan Nana Al Haleq.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213070000 +0800" stop="20261213073000 +0800">
+    <title lang="ms">Get Fit Get Focus</title>
+    <desc lang="ms">Bersama pengacara Soo Wincci dalam rancangan majalah kesihatan dan kecergasan berbahasa Inggeris yang akan berkongsi pelbagai tips daripada pakar-pakar kesihatan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213073000 +0800" stop="20261213074000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Berita Sukan - Stadium RTM</title>
+    <desc lang="ms">Memaparkan perkembangan terkini berita sukan dari dalam dan luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213074000 +0800" stop="20261213080000 +0800">
+    <title lang="ms">Lima-Lima Bersama Aziz Kota</title>
+    <desc lang="ms">Program sembang santai bersama pengamal sukan, jurulatih sukan, atlet dan bekas atlet negara untuk mencungkil kisah dan pengalaman yang belum pihak media war-warkan serta penglibatan awal serta harapan masa hadapan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213080000 +0800" stop="20261213083000 +0800">
+    <title lang="ms">Kapsul Sukan / PSA</title>
+    <desc lang="ms">Memaparkan Info Terkini, Motivasi Inspirasi, Gym, Aksi Rekreasi, Pinggan Diet, i-Sukan dan Inovasi Prestasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213083000 +0800" stop="20261213090000 +0800">
+    <title lang="ms">FIFA WORLD CUP UNSEEN</title>
+    <desc lang="ms">Ulangan rangkuman sukan sepanjang berlangsungnya kemeriahan Piala Dunia FIFA 2026 serta mengimbau kembali pelbagai klip dan sejarah FIFA sepanjang zaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213090000 +0800" stop="20261213100000 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, QF-1 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213100000 +0800" stop="20261213114500 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, QF-2 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213114500 +0800" stop="20261213120000 +0800">
+    <title lang="ms">Kapsul Sukan / PSA</title>
+    <desc lang="ms">Memaparkan Info Terkini, Motivasi Inspirasi, Gym, Aksi Rekreasi, Pinggan Diet, i-Sukan dan Inovasi Prestasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213120000 +0800" stop="20261213123000 +0800">
+    <title lang="ms">Neo Arena : Sukan Alaf Baharu</title>
+    <desc lang="ms">Rancangan ini memperkenalkan pelbagai cabang sukan moden, ekstrem, dan gaya hidup aktif yang semakin popular dalam kalangan generasi muda.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213123000 +0800" stop="20261213133000 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, QF-3 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213133000 +0800" stop="20261213150000 +0800">
+    <title lang="ms">STL GP Premier League 2026</title>
+    <desc lang="ms">Saksikan STL GP Premier League - NEGERI SEMBILAN, QF-4 : TEAM TBC</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213150000 +0800" stop="20261213161500 +0800">
+    <title lang="ms">Sukan Komanwel Glasgow 2026</title>
+    <desc lang="ms">Saksikan sukan Komanwel Glasgow 2026 BOWLS (W) SINGLE</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213161500 +0800" stop="20261213163000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213163000 +0800" stop="20261213170000 +0800">
+    <title lang="ms">Jom Dive</title>
+    <desc lang="ms">Memaparkan keindahan pulau, landskap marin di dasar laut, kesalinghubungan dalam kitaran alam semulajadi serta tips selaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213170000 +0800" stop="20261213173000 +0800">
+    <title lang="ms">Adrenalin Malaysia</title>
+    <desc lang="ms">Menerokai pelbagai sukan mencabar di Malaysia  yang menguji ketahanan mental dan fizikal.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213173000 +0800" stop="20261213180000 +0800">
+    <title lang="ms">Majalah : Diari Harimau Muda</title>
+    <desc lang="ms">Rancangan yang menyorot tentang perjalanan, persiapan, serta kehidupan harian skuad bola sepak muda kebangsaan (Harimau Muda).</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213180000 +0800" stop="20261213194500 +0800">
+    <title lang="ms">Kejohanan Hoki Antarabangsa Piala Sultan Johor 2025</title>
+    <desc lang="ms">Saksikan kembali KEJOHANAN HOKI ANTARABANGSA PIALA SULTAN JOHOR 2025 (SOJC 2025) -  GREAT BRITAIN VS PAKISTAN 3rd &amp; 4th PLACING</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213194500 +0800" stop="20261213200000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213200000 +0800" stop="20261213224500 +0800">
+    <title lang="ms">S/U : FIFA World Cup 2026</title>
+    <desc lang="ms">Saksikan kembali perlawanan FIFA World Cup 2026 - ARGENTINA VS CAPE VERDE</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213224500 +0800" stop="20261213230000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213230000 +0800" stop="20261213233000 +0800">
+    <title lang="ms">FIFA WORLD CUP UNSEEN</title>
+    <desc lang="ms">Ulangan rangkuman sukan sepanjang berlangsungnya kemeriahan Piala Dunia FIFA 2026 serta mengimbau kembali pelbagai klip dan sejarah FIFA sepanjang zaman.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261213233000 +0800" stop="20261214000000 +0800">
+    <title lang="ms">The Evolution Of Sports</title>
+    <desc lang="ms">Saksikan musim terbaharu dengan pelbagai acara sukan lasak yang penuh aksi yang mencabar.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214000000 +0800" stop="20261214001500 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214001500 +0800" stop="20261214003000 +0800">
+    <title lang="ms">Food For Life</title>
+    <desc lang="ms">Food For Life membawakan perbincangan mengenai sains pemakanan kesihatan berkaitan dengan penyakit bersama pakar kesihatan dan pakar pemakanan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214003000 +0800" stop="20261214021500 +0800">
+    <title lang="ms">Kejohanan Hoki Antarabangsa Piala Sultan Johor 2025</title>
+    <desc lang="ms">Saksikan kembali KEJOHANAN HOKI ANTARABANGSA PIALA SULTAN JOHOR 2025 (SOJC 2025) -  GREAT BRITAIN VS PAKISTAN 3rd &amp; 4th PLACING</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214021500 +0800" stop="20261214023000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214023000 +0800" stop="20261214052000 +0800">
+    <title lang="ms">S/U : FIFA World Cup 2026</title>
+    <desc lang="ms">Saksikan kembali perlawanan FIFA World Cup 2026 - ARGENTINA VS CAPE VERDE</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214052000 +0800" stop="20261214053000 +0800">
+    <title lang="ms">Kapsul RTM Sports</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214053000 +0800" stop="20261214060000 +0800">
+    <title lang="ms">Get Fit Get Focus</title>
+    <desc lang="ms">Bersama pengacara Soo Wincci dalam rancangan majalah kesihatan dan kecergasan berbahasa Inggeris yang akan berkongsi pelbagai tips daripada pakar-pakar kesihatan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214060000 +0800" stop="20261214060500 +0800">
+    <title lang="ms">Lagu Negaraku/Klip : Setia</title>
+    <desc lang="ms">Lagu Negaraku/Klip : Setia</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214060500 +0800" stop="20261214061500 +0800">
+    <title lang="ms">Kapsul Sukan / PSA</title>
+    <desc lang="ms">Memaparkan Info Terkini, Motivasi Inspirasi, Gym, Aksi Rekreasi, Pinggan Diet, i-Sukan dan Inovasi Prestasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214061500 +0800" stop="20261214063000 +0800">
+    <title lang="ms">Inovasi Prestasi</title>
+    <desc lang="ms">Sebuah program berkonsepkan majalah membawa penonton mengenai impak pembelajaran sains sukan terhadap individu di peringkat pengajian tinggi dan bidang pekerjaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214063000 +0800" stop="20261214070000 +0800">
+    <title lang="ms">A-Z Aktif</title>
+    <desc lang="ms">Sebuah program yang mengajak penonton untuk bersenam bersama selebriti Faizal Zain dan Nana Al Haleq.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214070000 +0800" stop="20261214073000 +0800">
+    <title lang="ms">Get Fit Get Focus</title>
+    <desc lang="ms">Bersama pengacara Soo Wincci dalam rancangan majalah kesihatan dan kecergasan berbahasa Inggeris yang akan berkongsi pelbagai tips daripada pakar-pakar kesihatan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214073000 +0800" stop="20261214074000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Berita Sukan - Stadium RTM</title>
+    <desc lang="ms">Memaparkan perkembangan terkini berita sukan dari dalam dan luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="SukanRTM.my@rtm" start="20261214074000 +0800" stop="20261214080000 +0800">
+    <title lang="ms">Lima-Lima Bersama Aziz Kota</title>
+    <desc lang="ms">Program sembang santai bersama pengamal sukan, jurulatih sukan, atlet dan bekas atlet negara untuk mencungkil kisah dan pengalaman yang belum pihak media war-warkan serta penglibatan awal serta harapan masa hadapan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/sukan_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212080000 +0800" stop="20261212110000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Grandstand Hari Mengundi</title>
+    <desc lang="ms">Saksikan secara langsung Grandstand Hari Mengundi</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212110000 +0800" stop="20261212113000 +0800">
+    <title lang="ms">Deko Impian</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212113000 +0800" stop="20261212120000 +0800">
+    <title lang="ms">Rona Sabah</title>
+    <desc lang="ms">Rancangan yang membawa penonton melihat kehidupan di sekitar Sabah yang menyimpan pelbagai rahsia alam, serta cara hidup penduduk dan ekonomi setempat.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212120000 +0800" stop="20261212123000 +0800">
+    <title lang="ms">Ikonita</title>
+    <desc lang="ms">Paparan kejayaan wanita hebat dalam bidang yang diceburi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212123000 +0800" stop="20261212130000 +0800">
+    <title lang="ms">Panorama</title>
+    <desc lang="ms">Rancangan berbentuk kemasyarakatan</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212130000 +0800" stop="20261212133000 +0800">
+    <title lang="ms">Berita Tengah Hari</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan dan berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212133000 +0800" stop="20261212150000 +0800">
+    <title lang="ms">Memori: Tribute P.Ramlee - Kau Laksana Bulan</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212150000 +0800" stop="20261212150500 +0800">
+    <title lang="ms">Berita Semasa</title>
+    <desc lang="ms">Memaparkan perkembangan berita semasa dan terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212150500 +0800" stop="20261212153000 +0800">
+    <title lang="ms">Rahsia Usia</title>
+    <desc lang="ms">Program majalah kesihatan yang menyajikan informasi terkini mengenai penjagaan kesihatan melalui kisah benar masyarakat. Setiap episod turut menampilkan pandangan doktor pakar serta lawatan kepada pesakit bagi memberi pendidikan dan kesedaran kepada penonton.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212153000 +0800" stop="20261212160000 +0800">
+    <title lang="ms">Innovation Nation</title>
+    <desc lang="ms">Rancangan majalah yang memaparkan pelbagai inovasi dan teknologi terkini dari serata dunia dalam penghasilan produk akhir bagi kegunaan profesional dan komersil.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212160000 +0800" stop="20261212170000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Grandstand Hari Mengundi</title>
+    <desc lang="ms">Saksikan secara langsung Grandstand Hari Mengundi</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="ms">Berita Wilayah</title>
+    <desc lang="ms">Memaparkan perkembangan berita dari negeri-negeri di seluruh negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212180000 +0800" stop="20261212194000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Grandstand Hari Mengundi</title>
+    <desc lang="ms">Saksikan secara langsung Grandstand Hari Mengundi</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212194000 +0800" stop="20261212194400 +0800">
+    <title lang="ms">Promo / PSA / Kapsul</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212194400 +0800" stop="20261212200000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="ms">Berita Perdana</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan serta berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261212203000 +0800" stop="20261213000000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Grandstand Malam Keputusan</title>
+    <desc lang="ms">Saksikan secara langsung Grandstand Malam Keputusan</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="ms">Berita Tengah Malam</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213003000 +0800" stop="20261213013000 +0800">
+    <title lang="ms">Peduli Tukun</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="ms">Jelajah Vintaj</title>
+    <desc lang="ms">Bersama hos, Dato' Ahmad Tamimi Siregar meneroka bahan vintaj bersama pengumpul barangan antik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213020000 +0800" stop="20261213023000 +0800">
+    <title lang="ms">Ikonita</title>
+    <desc lang="ms">Paparan kejayaan wanita hebat dalam bidang yang diceburi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213023000 +0800" stop="20261213030000 +0800">
+    <title lang="ms">Deko Impian</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213030000 +0800" stop="20261213033000 +0800">
+    <title lang="ms">Rahsia Usia</title>
+    <desc lang="ms">Program majalah kesihatan yang menyajikan informasi terkini mengenai penjagaan kesihatan melalui kisah benar masyarakat. Setiap episod turut menampilkan pandangan doktor pakar serta lawatan kepada pesakit bagi memberi pendidikan dan kesedaran kepada penonton.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213033000 +0800" stop="20261213052500 +0800">
+    <title lang="ms">Tribute P.Ramlee - Kau Laksana Bulan</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213052500 +0800" stop="20261213053000 +0800">
+    <title lang="ms">Promo / PSA / Kapsul</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213053000 +0800" stop="20261213060000 +0800">
+    <title lang="ms">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah</title>
+    <desc lang="ms">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah. (Azan Subuh : 05:57)</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213060000 +0800" stop="20261213060200 +0800">
+    <title lang="ms">Lagu Negaraku</title>
+    <desc lang="ms">Nyanyian lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213060200 +0800" stop="20261213070000 +0800">
+    <title lang="ms">Kalam Wahyu (MTHQA) 2025</title>
+    <desc lang="ms">Saksikan kompilasi bacaan peserta-peserta hafazan dalam pertandingan Majlis Tilawah dan Hafazan Al-Quran Peringkat Antarabangsa. Hayati bacaan al-Quran.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213070000 +0800" stop="20261213074400 +0800">
+    <title lang="ms">Berita Pagi</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213074400 +0800" stop="20261213080000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213080000 +0800" stop="20261213100000 +0800">
+    <title lang="ms">SIARAN LANGSUNG: Selamat Pagi Malaysia</title>
+    <desc lang="ms">Memaparkan perkembangan isu-isu semasa, sains, teknologi, perundangan, kerohanian, inisiatif kerajaan, kemasyarakatan, aktiviti seni, desa dan aktiviti jabatan, kementerian, negeri-negeri serta pertubuhan bukan kerajaan (NGO).</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213100000 +0800" stop="20261213103000 +0800">
+    <title lang="ms">TV1 KIDS: The Makery</title>
+    <desc lang="ms">Program majalah berkonsepkan seni kanak-kanak berbahasa Inggeris ini menampilkan Nim Odedra yang tinggal di The Makery, sebuah rumah permainan, di mana Nim akan menghasilkan seni kraf yang unik dan menakjubkan, serta makanan yang luar biasa dengan idea yang menginspirasi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213103000 +0800" stop="20261213110000 +0800">
+    <title lang="ms">TV1 KIDS: Pocoyo</title>
+    <desc lang="ms">Mengisahkan Pocoyo, seorang kanak-kanak yang gemar berpakaian serba biru dan sentiasa mempunyai perasaan ingin tahu yang tinggi, bersama kawan-kawannya iaitu Pato (Itik), Elly (Gajah), Loula dan Sleepy (Anjing), mempelajari banyak perkara baharu sambil berseronok.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213110000 +0800" stop="20261213120000 +0800">
+    <title lang="ms">Cuit Sikit Jangan Sentap</title>
+    <desc lang="ms">Cuit Sikit Jangan Sentap sebuah rancangan bual bicara secara langsung yang memberi tumpuan kepada isu-isu generasi muda serta menyentuh nilai-nilai murni dan kerohanian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213120000 +0800" stop="20261213123000 +0800">
+    <title lang="ms">Tumit Tinggi 2025</title>
+    <desc lang="ms">Tumit Tinggi memaparkan kejayaan dan kehebatan wanita-wanita di Malaysia dalam pelbagai bidang dan kerjaya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213123000 +0800" stop="20261213130000 +0800">
+    <title lang="ms">Dapur Berasap Artis Sempoi</title>
+    <desc lang="ms">Sebuah rancangan masakan bersama Syed Ilyas dan selebriti jemputan serta peminat yang terpilih dalam menyediakan juadah istimewa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213130000 +0800" stop="20261213133000 +0800">
+    <title lang="ms">Berita Tengah Hari</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan dan berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213133000 +0800" stop="20261213150000 +0800">
+    <title lang="ms">Hiburan Minggu Ini: A Go Go</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213150000 +0800" stop="20261213150500 +0800">
+    <title lang="ms">Berita Semasa</title>
+    <desc lang="ms">Memaparkan perkembangan berita semasa dan terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213150500 +0800" stop="20261213153000 +0800">
+    <title lang="ms">Simfoni Alam</title>
+    <desc lang="ms">Dokumentari memaparkan isu hidupan liar dan alam semula jadi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213153000 +0800" stop="20261213160000 +0800">
+    <title lang="ms">Innovation Nation</title>
+    <desc lang="ms">Rancangan majalah yang memaparkan pelbagai inovasi dan teknologi terkini dari serata dunia dalam penghasilan produk akhir bagi kegunaan profesional dan komersil.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213160000 +0800" stop="20261213160500 +0800">
+    <title lang="ms">Berita Semasa</title>
+    <desc lang="ms">Memaparkan perkembangan berita semasa dan terkini.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213160500 +0800" stop="20261213163000 +0800">
+    <title lang="ms">Sinei Kita Tok 2026</title>
+    <desc lang="ms">Sebuah rancangan menyaksikan kepelbagaian tempat menarik di dalam Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213163000 +0800" stop="20261213170000 +0800">
+    <title lang="ms">Pantang Di Cabar</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213170000 +0800" stop="20261213180000 +0800">
+    <title lang="ms">Berita Wilayah</title>
+    <desc lang="ms">Memaparkan perkembangan berita dari negeri-negeri di seluruh negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213180000 +0800" stop="20261213183000 +0800">
+    <title lang="ms">Agrotek</title>
+    <desc lang="ms">Saksikan dokumentari yang memaparkan pelbagai teknologi terkini yang digunakan dalam sektor peladangan mahupun penternakan bagi menyumbang kepada hasil yang lebih baik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213183000 +0800" stop="20261213184500 +0800">
+    <title lang="ms">Promo / PSA / Kapsul</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213184500 +0800" stop="20261213194400 +0800">
+    <title lang="ms">WIDURI: Zuriat Dari Penjara</title>
+    <desc lang="ms">Zaman dan Erina diamanahkan menjaga zuriat dari penjara. Zuriat itu adalah dari isteri pertamanya Shara yang dipenjarakan kerana kesalahan mengedar dadah. Dalam episod ini Abang Din telah memberi semua barang Shara pada Zaman. Zaman tidak menyimpan gambar Shara kerana telah memadam semua gambar itu kerana salah anggap pada Shara. Zaman dan Erina berbaik semula dan ingin memulakan hidup baru bersama Rizky. Zaman membawa Erina berjumpa Dato' Wong. Dato' Wong gembira kerana Zaman telah pulang ke pangkuan keluarga. Lakonan Wafariena Roslan, Josiah Hogan, Rasya Dean, Linda Rafar, Syed Aiman, Addam Roslan, Nurul Harisyah,Mubarak Majid, Aliza Rafar dan JC Lim.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213194400 +0800" stop="20261213200000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213200000 +0800" stop="20261213203000 +0800">
+    <title lang="ms">Berita Perdana</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara, berita sukan serta berita hiburan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213203000 +0800" stop="20261213210000 +0800">
+    <title lang="ms">Malaysia Tonight</title>
+    <desc lang="ms">Bringing the latest updates from across the globe.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213210000 +0800" stop="20261213213000 +0800">
+    <title lang="ms">Dokumentari Impian 25, Harapan 2033</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213213000 +0800" stop="20261213220000 +0800">
+    <title lang="ms">Rona Sabah</title>
+    <desc lang="ms">Rancangan yang membawa penonton melihat kehidupan di sekitar Sabah yang menyimpan pelbagai rahsia alam, serta cara hidup penduduk dan ekonomi setempat.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261213220000 +0800" stop="20261214000000 +0800">
+    <title lang="ms">Layar Pesona: Misi Adeera</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214000000 +0800" stop="20261214003000 +0800">
+    <title lang="ms">Berita Tengah Malam</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam dan luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214003000 +0800" stop="20261214013000 +0800">
+    <title lang="ms">Zuriat Dari Penjara</title>
+    <desc lang="ms">Zaman dan Erina diamanahkan menjaga zuriat dari penjara. Zuriat itu adalah dari isteri pertamanya Shara yang dipenjarakan kerana kesalahan mengedar dadah. Dalam episod ini Abang Din telah memberi semua barang Shara pada Zaman. Zaman tidak menyimpan gambar Shara kerana telah memadam semua gambar itu kerana salah anggap pada Shara. Zaman dan Erina berbaik semula dan ingin memulakan hidup baru bersama Rizky. Zaman membawa Erina berjumpa Dato' Wong. Dato' Wong gembira kerana Zaman telah pulang ke pangkuan keluarga. Lakonan Wafariena Roslan, Josiah Hogan, Rasya Dean, Linda Rafar, Syed Aiman, Addam Roslan, Nurul Harisyah,Mubarak Majid, Aliza Rafar, JC Lim.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214013000 +0800" stop="20261214020000 +0800">
+    <title lang="ms">Dapur Berasap Artis Sempoi</title>
+    <desc lang="ms">Sebuah rancangan masakan bersama Syed Ilyas dan selebriti jemputan serta peminat yang terpilih dalam menyediakan juadah istimewa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214020000 +0800" stop="20261214023000 +0800">
+    <title lang="ms">Sinei Kita Tok 2026</title>
+    <desc lang="ms">Sebuah rancangan menyaksikan kepelbagaian tempat menarik di dalam Malaysia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214023000 +0800" stop="20261214030000 +0800">
+    <title lang="ms">Pantang Di Cabar</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214030000 +0800" stop="20261214033000 +0800">
+    <title lang="ms">Tumit Tinggi 2025</title>
+    <desc lang="ms">Tumit Tinggi memaparkan kejayaan dan kehebatan wanita-wanita di Malaysia dalam pelbagai bidang dan kerjaya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214033000 +0800" stop="20261214052500 +0800">
+    <title lang="ms">Misi Adeera</title>
+    <desc lang="ms">Rancangan menarik untuk tontonan anda sekeluarga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214052500 +0800" stop="20261214053000 +0800">
+    <title lang="ms">Promo / PSA / Kapsul</title>
+    <desc lang="ms">Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214053000 +0800" stop="20261214060000 +0800">
+    <title lang="ms">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah</title>
+    <desc lang="ms">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah. (Azan Subuh : 05:57)</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214060000 +0800" stop="20261214060200 +0800">
+    <title lang="ms">Lagu Negaraku</title>
+    <desc lang="ms">Nyanyian lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214060200 +0800" stop="20261214063000 +0800">
+    <title lang="ms">Ekplorasi Halal</title>
+    <desc lang="ms">Program Eksplorasi Halal menyingkap isu, proses dan kepentingan pensijilan halal di Malaysia serta memberi pendedahan kepada masyarakat tentang pematuhan standard halal dalam pelbagai industri.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214063000 +0800" stop="20261214070000 +0800">
+    <title lang="ms">Iqra'</title>
+    <desc lang="ms">Sebuah rancangan yang memfokuskan kepada pembelajaran Al-Quran (talaqqi) dan bimbingan membaca Al-Quran dengan tajwid yang betul untuk pelbagai peringkat usia.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214070000 +0800" stop="20261214074400 +0800">
+    <title lang="ms">Berita Pagi</title>
+    <desc lang="ms">Memaparkan perkembangan berita dalam negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV1.my@rtm" start="20261214074400 +0800" stop="20261214080000 +0800">
+    <title lang="ms">Kanta 744</title>
+    <desc lang="ms">Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv1_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212080000 +0800" stop="20261212083000 +0800">
+    <title lang="ms">Kisah Pak Pandir Moden</title>
+    <desc lang="ms">Pak Pandir, seorang lelaki lurus yang mengalami pelbagai masalah akibat sifat lurus bendulnya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212083000 +0800" stop="20261212090000 +0800">
+    <title lang="ms">Satria 7 Pahlawan</title>
+    <desc lang="ms">Kisah pengembaraan 7 pahlawan iaitu Tuah, Lekiu, Teja, Jebat, Lekir, Putri dan Kasturi dalam misi mempertahankan Kota Melaka daripada ancaman musuh.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212090000 +0800" stop="20261212093000 +0800">
+    <title lang="ms">Super Dinosaur</title>
+    <desc lang="ms">Pasukan Dynamo berjaya menangkap Max Maximus, tetapi dia telah bersiap sedia dengan rancangan rahsia untuk Dino Men bertindak.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212093000 +0800" stop="20261212100000 +0800">
+    <title lang="ms">Sonic Prime</title>
+    <desc lang="ms">Sonic cuba meyakinkan para pemberontak bahwa dia mampu membantu melawan Chaos Council. Setelah menunjukkan kekuatannya, dia bekerja sama dengan mereka untuk menyusun rencana kabur dari kota.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212100000 +0800" stop="20261212103000 +0800">
+    <title lang="ms">Inspector Gadget</title>
+    <desc lang="ms">Kisah pengembaraan mendebarkan Inspector Gadget bersama Penny dan Brain dalam usaha menumpaskan rancangan jahat Dr. Claw.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212103000 +0800" stop="20261212110000 +0800">
+    <title lang="ms">Maximus</title>
+    <desc lang="ms">Animasi menarik untuk tontonan adik-adik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212110000 +0800" stop="20261212115500 +0800">
+    <title lang="ms">Gig</title>
+    <desc lang="ms">Berhibur bersama artis-artis popular tanah air dalam konsert terbitan Unit Hiburan TV, RTM.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212115500 +0800" stop="20261212120000 +0800">
+    <title lang="ms">Shendu Fox Detective</title>
+    <desc lang="ms">Di Luoyang, rentetan pembunuhan yang menyasarkan wanita muda menyebabkan bandar menjadi huru-hara. Pegawai Kuil Dali, Hu Zheng Yi ditugaskan untuk membongkar kebenaran, manakala seniman bela diri muda Li Jian Xing, yang ingin menyelesaikan pembunuhan beramai-ramai keluarganya, mendekati Hu Zheng Yi dengan motif tersembunyi. Lakonan : Yin Xiao Tian, Leo Yang, He Tian Tian, Wen Xi, Fan Meng, Sun Li Han.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212120000 +0800" stop="20261212123000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212123000 +0800" stop="20261212130000 +0800">
+    <title lang="ms">World Today</title>
+    <desc lang="ms">World Today, brings you the latest news of national interest and trending international issues.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212130000 +0800" stop="20261212151000 +0800">
+    <title lang="ms">Gila-Gila Remaja</title>
+    <desc lang="ms">Azroy, seorang remaja nakal yang gemar berlumba motosikal dan berseronok bersama rakan-rakannya. Hidupnya berubah selepas dia jatuh cinta dengan Suzie, seorang gadis manis yang belajar bersamanya di universiti. Namun, hubungan mereka tidak direstui. Disebabkan itu, Azroy cuba membuktikan dirinya mampu berubah menjadi lebih baik. Lakonan : Faizal  Hussien, Rosyam Nor, Rehana Yassin, Hussien Abu Hassan dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212151000 +0800" stop="20261212160000 +0800">
+    <title lang="ms">Vasantham</title>
+    <desc lang="ms">Program bual bicara berbahasa Tamil yang membincangkan isu-isu semasa tanah air.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212160000 +0800" stop="20261212170000 +0800">
+    <title lang="ms">Youn's Kitchen</title>
+    <desc lang="ms">Ikuti pengembaraan Youn Yuh-jung, bersama barisan pelakon terkenal lain seperti Lee Seo-jin, Jung Yu-mi, dan Park Seo-joon dalam membuka serta mengendalikan sebuah restoran pop-up kecil di luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212170000 +0800" stop="20261212173000 +0800">
+    <title lang="ms">#FYP</title>
+    <desc lang="ms">Fakhri, Yuni dan Pit bergelut untuk menyesuaikan diri sebagai Mahasiswa Masscomm UiTM Shah Alam. Kehadiran mereka ke kampus disambut dengan misteri seorang lagi pelajar menjadi mangsa jenayah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212173000 +0800" stop="20261212180000 +0800">
+    <title lang="ms">Sembang Jarak Jauh</title>
+    <desc lang="ms">Gelagat Tipah dan Kak Ziah, dua jiran di kawasan rumah flat yang gemar bersembang kuat dari pintu rumah masing-masing.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212180000 +0800" stop="20261212183000 +0800">
+    <title lang="ms">The Adventure Of Sonic Hedgehog</title>
+    <desc lang="ms">Subterranean Sonic – Sonic dan Tails terperangkap di bawah tanah bersama makhluk pelik ketika melarikan diri dari Robotnik.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212183000 +0800" stop="20261212190000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="ms">Teh Antara Benua</title>
+    <desc lang="ms">Bersama Inas Sofea, menjelajah ke beberapa buah lokasi dalam dan luar negara untuk mengkaji dan mengenali sejarah, fakta serta keunikan rasa minuman teh.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212193000 +0800" stop="20261212200000 +0800">
+    <title lang="ms">Berita Tamil</title>
+    <desc lang="ms">Berita berbahasa Tamil yang memaparkan perkembangan politik, sosial, ekonomi, sukan, hiburan dan isu-isu semasa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212200000 +0800" stop="20261212210000 +0800">
+    <title lang="ms">Cobra Kai S1-S4</title>
+    <desc lang="ms">Tiga puluh tiga tahun selepas tewas dalam Kejohanan All-Valley 1984 kepada Daniel LaRusso, Johnny Lawrence kini seorang tukang serba boleh yang bergelut dengan kehidupan dan masih dibayangi masa lalu. Selepas menggunakan karate untuk mempertahankan jiran remajanya, Miguel Diaz, daripada pembuli, Johnny bersetuju untuk melatihnya dan membuka semula dojo Cobra Kai. Lakonan : Ralph Macchio, William Zabka, Xolo Mariduena, Courtney Henggeler dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212210000 +0800" stop="20261212220000 +0800">
+    <title lang="ms">Ameng &amp; Friends</title>
+    <desc lang="ms">Berhibur bersama Ameng dan artis jemputan dalam konsert terbitan Unit Hiburan TV, RTM.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261212220000 +0800" stop="20261213000000 +0800">
+    <title lang="ms">Komedia</title>
+    <desc lang="ms">Kisah seorang lelaki yang ingin memenangi pertandingan lawak namun cita-citanya diiringi bersama kematian isterinya sewaktu di pentas akhir.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="ms">#FYP</title>
+    <desc lang="ms">Fakhri, Yuni dan Pit bergelut untuk menyesuaikan diri sebagai Mahasiswa Masscomm UiTM Shah Alam. Kehadiran mereka ke kampus disambut dengan misteri seorang lagi pelajar menjadi mangsa jenayah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213003000 +0800" stop="20261213013000 +0800">
+    <title lang="ms">Farah Syakira</title>
+    <desc lang="ms">Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="ms">Aku Cinta Aku Rindu</title>
+    <desc lang="ms">Drama kemasyarakatan yang memaparkan tentang hubungan kekeluargaan, persahabatan dan percintaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213020000 +0800" stop="20261213030000 +0800">
+    <title lang="ms">Mithra</title>
+    <desc lang="ms">Mahendran mengalami konflik di pejabatnya kerana kekurangan sumber keewangan. Mahendran buntu disebabkan masalah kewangan serius yang dihadapi syarikatnya. Sumalatha pula cuba mencari jalan penyelesaian bagi masalah kewangan tersebut. Mahendran dan Sumalatha bertengkar kerana Sumalatha telah membayar penculik dengan sejumlah wang yang besar tanpa mendengar nasihatnya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213030000 +0800" stop="20261213040000 +0800">
+    <title lang="ms">19th Street</title>
+    <desc lang="ms">Kisah orang muda yang ingin mencapai cita-cita dan mengalami liku-liku dalam mencapai impian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213040000 +0800" stop="20261213043000 +0800">
+    <title lang="ms">Lara 2009</title>
+    <desc lang="ms">Amir memiliki sebuah keluarga yang sangat bahagia. Amir berkahwin dengan Arina dan dikurniakan seorang anak perempuan bernama Nini. Amir sering mengalami sesak dada dan dia telah membeli insuran nyawa bernilai RM1 juta daripada Fariq sebagai pelindungan kepada isteri dan anaknya. Lakonan : Khatijah Tan, Azhar Sulaiman ,Marissa Yasmin, Eizlan Yusof dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213043000 +0800" stop="20261213053000 +0800">
+    <title lang="ms">Teristimewa</title>
+    <desc lang="ms">Rancangan hiburan yang membawakan kisah sumbangan dan pencapaian karyawan industri muzik tanah air.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213053000 +0800" stop="20261213060000 +0800">
+    <title lang="ms">Sembang Jarak Jauh</title>
+    <desc lang="ms">Gelagat Tipah dan Kak Ziah, dua jiran di kawasan rumah flat yang gemar bersembang kuat dari pintu rumah masing-masing.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213060000 +0800" stop="20261213060200 +0800">
+    <title lang="ms">Pembukaan - Negaraku</title>
+    <desc lang="ms">Lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213060200 +0800" stop="20261213070000 +0800">
+    <title lang="ms">Farah Syakira</title>
+    <desc lang="ms">Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213070000 +0800" stop="20261213073000 +0800">
+    <title lang="ms">Planet Saga</title>
+    <desc lang="ms">Animasi yang mengisahkan kerenah pelbagai makhluk asing yang tinggal di sebuah planet bernama Planet Saga.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213073000 +0800" stop="20261213080000 +0800">
+    <title lang="ms">Sumo Mouse</title>
+    <desc lang="ms">Kisah seekor kucing bernama Yama yang mempunyai kuasa hebat yang mampu menukarkannya kepada Sumo Mouse.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213080000 +0800" stop="20261213083000 +0800">
+    <title lang="ms">Kisah Pak Pandir Moden</title>
+    <desc lang="ms">Pak Pandir, seorang lelaki lurus yang mengalami pelbagai masalah akibat sifat lurus bendulnya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213083000 +0800" stop="20261213090000 +0800">
+    <title lang="ms">Satria 7 Pahlawan</title>
+    <desc lang="ms">Pengembaraan 7 pahlawan iaitu Tuah, Lekiu, Teja, Jebat, Lekir, Putri dan Kasturi dalam misi mempertahankan Kota Melaka daripada ancaman musuh.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213090000 +0800" stop="20261213093000 +0800">
+    <title lang="ms">Mia &amp; Codie</title>
+    <desc lang="ms">Mengisahkan pengembaraan seorang kanak-kanak perempuan berusia lapan tahun bernama Mia bersama adik robot ciptaannya yang ceria, Codie.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213093000 +0800" stop="20261213100000 +0800">
+    <title lang="ms">Sonic Prime</title>
+    <desc lang="ms">Sonic terlempar ke dimensi hutan liar yang dihuni oleh versi liar dan tribal dari Tails, Knuckles, Amy dan Rouge. Ia harus menyesuaikan diri dengan aturan dunia ini dan menyedari bahawa Prism Shard juga memengaruhi alam sekitar.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213100000 +0800" stop="20261213103000 +0800">
+    <title lang="ms">Tangranimals</title>
+    <desc lang="ms">Kisah pengembaraan Geo meneroka planet Tangra, satu tempat yang menakjubkan dengan landskap geometri, bersama rakan-rakannya Tangranimals. Makhluk-makhluk yang lucu ini boleh dihubungkan bersama seperti kepingan Tangram dan boleh berubah menjadi pelbagai jenis kenderaan, makhluk dan objek. Dengan kuasa itu, ditambah pula dengan imaginasi yang baik, Geo dan rakan-rakannya bersedia menghadapi sebarang cabaran.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213103000 +0800" stop="20261213110000 +0800">
+    <title lang="ms">Kampung Life</title>
+    <desc lang="ms">Dalam episod ini, personaliti daripada pelbagai bidang perlu menangkap dan membersihkan kandang kambing.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213110000 +0800" stop="20261213115500 +0800">
+    <title lang="ms">Australian Survivor (Titans Vs Rebels)</title>
+    <desc lang="ms">24 peserta baharu dibahagikan kepada dua, Titans dan Rebels. Kedua-dua ini akan menentang satu sama lain dan akan mengundi ahli kumpulan yang akan disingkirkan jika kumpulan mereka kalah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213115500 +0800" stop="20261213120000 +0800">
+    <title lang="ms">Shendu Fox Detective</title>
+    <desc lang="ms">Di Luoyang, rentetan pembunuhan yang menyasarkan wanita muda menyebabkan bandar menjadi huru-hara. Pegawai Kuil Dali, Hu Zheng Yi ditugaskan untuk membongkar kebenaran, manakala seniman bela diri muda Li Jian Xing, yang ingin menyelesaikan pembunuhan beramai-ramai keluarganya, mendekati Hu Zheng Yi dengan motif tersembunyi. Lakonan : Yin Xiao Tian, Leo Yang, He Tian Tian, Wen Xi, Fan Meng, Sun Li Han.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213120000 +0800" stop="20261213123000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213123000 +0800" stop="20261213130000 +0800">
+    <title lang="ms">World Today</title>
+    <desc lang="ms">World Today, brings you the latest news of national interest and trending international issues.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213130000 +0800" stop="20261213150000 +0800">
+    <title lang="ms">Keluarga 99</title>
+    <desc lang="ms">Kisah seorang peguam penceraian yang selalu mengendalikan kes-kes penceraian dimana telah wujudnya satu fobia dalam dirinya yang takut untuk berkahwin. Lakonan : Salih Yaacob, Puteri Salbiah, Mr. Os, Maria Arshad, Amran Tompel, Yusni Jaafar, A. R. Badul dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213150000 +0800" stop="20261213160000 +0800">
+    <title lang="ms">What Say You</title>
+    <desc lang="ms">Ikuti perbincangan pelbagai topik berkaitan isu-isu semasa bersama tetamu jemputan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213160000 +0800" stop="20261213170000 +0800">
+    <title lang="ms">Youn's Kitchen</title>
+    <desc lang="ms">Ikuti pengembaraan Youn Yuh-jung, bersama barisan pelakon terkenal lain seperti Lee Seo-jin, Jung Yu-mi, dan Park Seo-joon dalam membuka serta mengendalikan sebuah restoran pop-up kecil di luar negara.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213170000 +0800" stop="20261213173000 +0800">
+    <title lang="ms">#FYP</title>
+    <desc lang="ms">Fakhri, Yuni dan Pit bergelut untuk menyesuaikan diri sebagai Mahasiswa Masscomm UiTM Shah Alam. Kehadiran mereka ke kampus disambut dengan misteri seorang lagi pelajar menjadi mangsa jenayah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213173000 +0800" stop="20261213180000 +0800">
+    <title lang="ms">Sembang Jarak Jauh</title>
+    <desc lang="ms">Gelagat Tipah dan Kak Ziah, dua jiran di kawasan rumah flat yang gemar bersembang kuat dari pintu rumah masing-masing.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213180000 +0800" stop="20261213183000 +0800">
+    <title lang="ms">The Adventure Of Sonic Hedgehog</title>
+    <desc lang="ms">Lovesick Sonic – Sonic jatuh cinta pada robot jelmaan manusia yang dicipta Robotnik untuk memerangkapnya.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213183000 +0800" stop="20261213190000 +0800">
+    <title lang="ms">Berita Mandarin</title>
+    <desc lang="ms">Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213190000 +0800" stop="20261213193000 +0800">
+    <title lang="ms">From Spain To Morocco</title>
+    <desc lang="ms">Sebuah travelog pengembaraan Kamal Adli ke dua negara bersebelahan namun berbeza budaya dan juga benua.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213193000 +0800" stop="20261213200000 +0800">
+    <title lang="ms">Berita Tamil</title>
+    <desc lang="ms">Berita berbahasa Tamil yang memaparkan perkembangan politik, sosial, ekonomi, sukan, hiburan dan isu-isu semasa.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213200000 +0800" stop="20261213210000 +0800">
+    <title lang="ms">Cobra Kai S1-S4</title>
+    <desc lang="ms">Tiga puluh tiga tahun selepas tewas dalam Kejohanan All-Valley 1984 kepada Daniel LaRusso, Johnny Lawrence kini seorang tukang serba boleh yang bergelut dengan kehidupan dan masih dibayangi masa lalu. Selepas menggunakan karate untuk mempertahankan jiran remajanya, Miguel Diaz, daripada pembuli, Johnny bersetuju untuk melatihnya dan membuka semula dojo Cobra Kai. Lakonan : Ralph Macchio, William Zabka, Xolo Mariduena, Courtney Henggeler dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261213210000 +0800" stop="20261214000000 +0800">
+    <title lang="ms">Minsara Kanavu</title>
+    <desc lang="ms">Priya, seorang gadis muda yang bercita-cita menjadi biarawati, tetapi hidupnya berubah apabila dia bertemu dengan Thomas, seorang lelaki ceria dan jatuh cinta padanya. Thomas mendapatkan bantuan Deva, rakannya untuk memenangi hati Priya. Namun, keadaan menjadi rumit apabila Deva turut mula menyimpan perasaan terhadap Priya. Lakonan : Arvind Swamy, Prabhu Deva, Kajol dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214000000 +0800" stop="20261214003000 +0800">
+    <title lang="ms">#FYP</title>
+    <desc lang="ms">Fakhri, Yuni dan Pit bergelut untuk menyesuaikan diri sebagai Mahasiswa Masscomm UiTM Shah Alam. Kehadiran mereka ke kampus disambut dengan misteri seorang lagi pelajar menjadi mangsa jenayah.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214003000 +0800" stop="20261214013000 +0800">
+    <title lang="ms">Farah Syakira</title>
+    <desc lang="ms">Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214013000 +0800" stop="20261214020000 +0800">
+    <title lang="ms">Aku Cinta Aku Rindu</title>
+    <desc lang="ms">Drama kemasyarakatan yang memaparkan tentang hubungan kekeluargaan, persahabatan dan percintaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214020000 +0800" stop="20261214030000 +0800">
+    <title lang="ms">Mithra</title>
+    <desc lang="ms">Setelah penceraian berlaku, Mahendran memberitahu Sumalatha bahawa dia berhasrat untuk ke Singapura untuk meneruskan kehidupannya. Dia juga tidak ingin masuk campur dalam sebarang urusan dengan Sumalatha. Sumalatha pula mula menjalani kehidupan yang biasa dengan Mithra.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214030000 +0800" stop="20261214040000 +0800">
+    <title lang="ms">Mithra</title>
+    <desc lang="ms">Kisah orang muda yang ingin mencapai cita-cita dan mengalami liku-liku dalam mencapai impian.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214040000 +0800" stop="20261214043000 +0800">
+    <title lang="ms">Lara 2009</title>
+    <desc lang="ms">Amir memiliki sebuah keluarga yang sangat bahagia. Amir berkahwin dengan Arina dan dikurniakan seorang anak perempuan bernama Nini. Amir sering mengalami sesak dada dan dia telah membeli insuran nyawa bernilai RM1 juta daripada Fariq sebagai pelindungan kepada isteri dan anaknya. Lakonan : Khatijah Tan, Azhar Sulaiman ,Marissa Yasmin, Eizlan Yusof dan ramai lagi.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214043000 +0800" stop="20261214053000 +0800">
+    <title lang="ms">Teristimewa</title>
+    <desc lang="ms">Rancangan hiburan yang membawakan kisah sumbangan dan pencapaian karyawan industri muzik tanah air.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214053000 +0800" stop="20261214060000 +0800">
+    <title lang="ms">Sembang Jarak Jauh</title>
+    <desc lang="ms">Gelagat Tipah dan Kak Ziah, dua jiran di kawasan rumah flat yang gemar bersembang kuat dari pintu rumah masing-masing.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214060000 +0800" stop="20261214060200 +0800">
+    <title lang="ms">Pembukaan - Negaraku</title>
+    <desc lang="ms">Lagu Negaraku</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214060200 +0800" stop="20261214070000 +0800">
+    <title lang="ms">Farah Syakira</title>
+    <desc lang="ms">Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214070000 +0800" stop="20261214073000 +0800">
+    <title lang="ms">Ejen 123</title>
+    <desc lang="ms">Kisah 3 ejen yang membantu membanteras penyakit yang menyerang manusia. Mereka memberi pendedahan tentang penyakit-penyakit berkenaan dari segi pengertian, punca, cara rawatan dan cara mengelakkan serangan setiap penyakit.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+  <programme channel="TV2.my@rtm" start="20261214073000 +0800" stop="20261214080000 +0800">
+    <title lang="ms">Sumo Mouse</title>
+    <desc lang="ms">Kisah seekor kucing bernama Yama yang mempunyai kuasa hebat yang mampu menukarkannya kepada Sumo Mouse.</desc>
+    <icon src="https://rtm-images.glueapi.io/480x0/live_channel/tv2_Trans.png" />
+  </programme>
+</tv>

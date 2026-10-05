@@ -1,0 +1,1640 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="ebs_co_kr">
+  <channel id="EBS1.kr@ebs_co_kr">
+    <display-name lang="ko">EBS 1</display-name>
+  </channel>
+  <channel id="EBS2.kr@ebs_co_kr">
+    <display-name lang="ko">EBS 2</display-name>
+  </channel>
+  <channel id="EBSPLUS1.kr@ebs_co_kr">
+    <display-name lang="ko">PLUS1</display-name>
+  </channel>
+  <channel id="EBSPLUS2.kr@ebs_co_kr">
+    <display-name lang="ko">PLUS2</display-name>
+  </channel>
+  <channel id="EBSe.kr@ebs_co_kr">
+    <display-name lang="ko">EBSe</display-name>
+  </channel>
+  <channel id="EBSKIDS.kr@ebs_co_kr">
+    <display-name lang="ko">EBS KIDS</display-name>
+  </channel>
+  <channel id="EBSFM.kr@ebs_co_kr">
+    <display-name lang="ko">EBS FM</display-name>
+  </channel>
+  <channel id="EBSiRadio.kr@ebs_co_kr">
+    <display-name lang="ko">반디 외국어 전문</display-name>
+  </channel>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212050000 +0900" stop="20261212053000 +0900">
+    <title lang="ko">EBS 비즈니스 리뷰(종합)</title>
+    <desc lang="ko">이지훈의 K-배터리 성장사 - 1,2부</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212053000 +0900" stop="20261212063000 +0900">
+    <title lang="ko">고향민국(종합)</title>
+    <desc lang="ko">도시에서 만나는 시골 장터 성남 모란장</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212063000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">세상을 비집고 시즌3</title>
+    <desc lang="ko">야구장엔 장애가 없다?!</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212073000 +0900">
+    <title lang="ko">블루이(재)</title>
+    <desc lang="ko">드래곤/용감한 소녀 놀이/TV 가게/집사</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212073000 +0900" stop="20261212074000 +0900">
+    <title lang="ko">위기탈출 버그니아</title>
+    <desc lang="ko">못말리는 새끼 거미들 (상)</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212074000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">딩동댕 유치원</title>
+    <desc lang="ko">장화 신은 고양이를 찾아라!</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212081500 +0900">
+    <title lang="ko">최고다! 호기심 딱지(전주재방)(삼)</title>
+    <desc lang="ko">철분 전쟁</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212081500 +0900" stop="20261212083000 +0900">
+    <title lang="ko">최고다! 호기심 딱지(삼)</title>
+    <desc lang="ko">벌거벗은 임금님의 소름</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212083000 +0900" stop="20261212084500 +0900">
+    <title lang="ko">지구 영웅 번개맨(전주재방)(삼)</title>
+    <desc lang="ko">1화 암흑 보석의 주인</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212084500 +0900" stop="20261212090000 +0900">
+    <title lang="ko">지구 영웅 번개맨(삼)</title>
+    <desc lang="ko">2화 암흑 보석이 반짝이면 생기는 일</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212091500 +0900">
+    <title lang="ko">냠냠 히어로 슈퍼잭(재)</title>
+    <desc lang="ko">수상한 친구 루나</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212091500 +0900" stop="20261212093000 +0900">
+    <title lang="ko">미니특공대 킹 가디언 : 평화의 수호자(삼)</title>
+    <desc lang="ko">새콤달콤! 젤리의 유혹</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212093000 +0900" stop="20261212100000 +0900">
+    <title lang="ko">다이노스터 공룡수호대(종합)</title>
+    <desc lang="ko">델비와의 일전 / 델비가 최강을 꿈꾸는 이유</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212101500 +0900">
+    <title lang="ko">소맥거핀 - 찰칵! 세계여행(전주재방)(재)</title>
+    <desc lang="ko">혼자서 세계여행?! 외</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212101500 +0900" stop="20261212103000 +0900">
+    <title lang="ko">소맥거핀 - 찰칵! 세계여행</title>
+    <desc lang="ko">사랑이 뭔지 알고 싶어요! 외</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212103000 +0900" stop="20261212112500 +0900">
+    <title lang="ko">왔다! 내 손주(재)</title>
+    <desc lang="ko">은밀하게 요란하게! K-할매 마중 대작전</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212112500 +0900" stop="20261212115500 +0900">
+    <title lang="ko">나눔 0700</title>
+    <desc lang="ko">847화 어둠 속에 갇힌 다섯 살 하린이</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212115500 +0900" stop="20261212141000 +0900">
+    <title lang="ko">최고의 요리비결(종합)</title>
+    <desc lang="ko">고준영 종합</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212141000 +0900" stop="20261212150000 +0900">
+    <title lang="ko">클래스 UP 시즌 4 - 교실을 깨워라</title>
+    <desc lang="ko">AI를 넘어 공동체를 묻다</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212150000 +0900" stop="20261212155000 +0900">
+    <title lang="ko">인간과 바다</title>
+    <desc lang="ko">신을 부르는 소라잡이 투투쿠디 어부들</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212155000 +0900" stop="20261212170000 +0900">
+    <title lang="ko">보통의 기록 회고(종합)</title>
+    <desc lang="ko">치유의 동물원 닥터 정하진·강주원</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212175500 +0900">
+    <title lang="ko">취미는 과학(재)</title>
+    <desc lang="ko">113화_진통제, 많이 먹어도 되나?</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212175500 +0900" stop="20261212183500 +0900">
+    <title lang="ko">덩이랑 쾡이랑 인물 한국사(종합)</title>
+    <desc lang="ko">정조</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212183500 +0900" stop="20261212201000 +0900">
+    <title lang="ko">한국기행(종합)</title>
+    <desc lang="ko">어른들의 빨간 맛</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212201000 +0900" stop="20261212210500 +0900">
+    <title lang="ko">서장훈의 이웃집 백만장자(재)</title>
+    <desc lang="ko">나물 팔아 갑부가 된 엄마와 아들</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212210500 +0900" stop="20261212220000 +0900">
+    <title lang="ko">극한직업</title>
+    <desc lang="ko">찬 바람 불면 생각난다! 찐빵과 만두</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212220000 +0900" stop="20261212225500 +0900">
+    <title lang="ko">세상에 나쁜 개는 없다</title>
+    <desc lang="ko">두 집 살림 엄마의 개집살이</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212225500 +0900" stop="20261212230500 +0900">
+    <title lang="ko">AI 드라마 - 부활수업(전주재방)(재)</title>
+    <desc lang="ko">정복자들 4부 나폴레옹 보나파르트</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261212230500 +0900" stop="20261213013500 +0900">
+    <title lang="ko">세계의 명화</title>
+    <desc lang="ko">쇼생크 탈출</desc>
+  </programme>
+  <programme channel="EBS1.kr@ebs_co_kr" start="20261213013500 +0900" stop="20261213020500 +0900">
+    <title lang="ko">위대한 수업, 그레이트 마인즈(종합)</title>
+    <desc lang="ko">린다 콜리&lt;헌법의 역사&gt; (1~5강)</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212060000 +0900" stop="20261212063000 +0900">
+    <title lang="ko">EBSe 생활영어(재)(월)</title>
+    <desc lang="ko">Unit 788. I have some regrets, but it was a good year.</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212063000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">EBSe 생활영어(재)(화)</title>
+    <desc lang="ko">Unit 789. I had a very balanced year.</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212073000 +0900">
+    <title lang="ko">왕초보 영어(재)(월)</title>
+    <desc lang="ko">제2863회 가정 – 기말고사 공부 중 집중이 안 된다면?</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212073000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">왕초보 영어(재)(화)</title>
+    <desc lang="ko">제2864회 일상 – 무용지물 스노보드 글러브Ⅰ</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212082000 +0900">
+    <title lang="ko">딩동댕 딩동댕(삼)(월)</title>
+    <desc lang="ko">솔직한 게 어때서?!</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212082000 +0900" stop="20261212084000 +0900">
+    <title lang="ko">딩동댕 딩동댕(삼)(화)</title>
+    <desc lang="ko">청설모, 발이 꽁꽁 얼었어요!</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212084000 +0900" stop="20261212085000 +0900">
+    <title lang="ko">페파 피그(삼)(월)</title>
+    <desc lang="ko">세상에서 제일 큰 그림/꽥꽥 오리 경주</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212085000 +0900" stop="20261212090000 +0900">
+    <title lang="ko">페파 피그(삼)(화)</title>
+    <desc lang="ko">무술을 배워요!/햄스터 선생님의 개미 농장</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212091500 +0900">
+    <title lang="ko">세계의 비밀 수호대 번개맨(전주재방)(재)</title>
+    <desc lang="ko">세계의 불가사의</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212091500 +0900" stop="20261212093000 +0900">
+    <title lang="ko">세계의 비밀 수호대 번개맨(재)</title>
+    <desc lang="ko">알라딘의 램프를 찾아서</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212093000 +0900" stop="20261212094500 +0900">
+    <title lang="ko">지구 영웅 번개맨(전주재방)(삼)</title>
+    <desc lang="ko">1화 암흑 보석의 주인</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212094500 +0900" stop="20261212100000 +0900">
+    <title lang="ko">지구 영웅 번개맨(삼)</title>
+    <desc lang="ko">2화 암흑 보석이 반짝이면 생기는 일</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212101500 +0900">
+    <title lang="ko">최고다! 호기심 딱지(전주재방)(삼)</title>
+    <desc lang="ko">철분 전쟁</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212101500 +0900" stop="20261212103000 +0900">
+    <title lang="ko">최고다! 호기심 딱지(삼)</title>
+    <desc lang="ko">벌거벗은 임금님의 소름</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212103000 +0900" stop="20261212104000 +0900">
+    <title lang="ko">처음 배우는 AI(1)</title>
+    <desc lang="ko">2강 AI와 함께하는 영어 말하기 공부</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212104000 +0900" stop="20261212105000 +0900">
+    <title lang="ko">처음 배우는 AI(2)</title>
+    <desc lang="ko">3강 나만의 AI 영어 동화 만들기</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212105000 +0900" stop="20261212112000 +0900">
+    <title lang="ko">다이노스터 공룡수호대(종합)(재)</title>
+    <desc lang="ko">델비와의 일전 / 델비가 최강을 꿈꾸는 이유</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212112000 +0900" stop="20261212113500 +0900">
+    <title lang="ko">어린 철학자(전주재방)(삼)</title>
+    <desc lang="ko">우리 반은 너스페이스를 입는다</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212113500 +0900" stop="20261212115000 +0900">
+    <title lang="ko">어린 철학자(삼)</title>
+    <desc lang="ko">당신이 잠든 사이</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212115000 +0900" stop="20261212120500 +0900">
+    <title lang="ko">소맥거핀 - 찰칵! 세계여행</title>
+    <desc lang="ko">사랑이 뭔지 알고 싶어요! 외</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212120500 +0900" stop="20261212121500 +0900">
+    <title lang="ko">AI 드라마 - 부활수업(삼)</title>
+    <desc lang="ko">정복자들 4부 나폴레옹 보나파르트</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212121500 +0900" stop="20261212124500 +0900">
+    <title lang="ko">덩이랑 쾡이랑 인물 한국사(종합)(1)</title>
+    <desc lang="ko">정조</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212124500 +0900" stop="20261212130500 +0900">
+    <title lang="ko">덩이랑 쾡이랑 인물 한국사(종합)(2)</title>
+    <desc lang="ko">정조</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212130500 +0900" stop="20261212132500 +0900">
+    <title lang="ko">기획강연 청년에게(1)</title>
+    <desc lang="ko">슈카 1부 - 지금의 나를 만든 모든 순간</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212132500 +0900" stop="20261212134500 +0900">
+    <title lang="ko">기획강연 청년에게(2)</title>
+    <desc lang="ko">슈카 2부 - 왜 우리는 경제를 알아야 할까?</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212134500 +0900" stop="20261212140000 +0900">
+    <title lang="ko">EBS AI 문학관(전주재방)(재)</title>
+    <desc lang="ko">괜찮은 척 우리는 2부: 조위한 최척전 원작</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212140000 +0900" stop="20261212141500 +0900">
+    <title lang="ko">EBS AI 문학관(재)</title>
+    <desc lang="ko">나는 가족을 버렸다: 최서해 탈출기 원작</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212141500 +0900" stop="20261212145000 +0900">
+    <title lang="ko">한국기행(종합)(1)</title>
+    <desc lang="ko">겨울, 3초 전</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212145000 +0900" stop="20261212154000 +0900">
+    <title lang="ko">한국기행(종합)(2)</title>
+    <desc lang="ko">겨울, 3초 전</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212154000 +0900" stop="20261212155000 +0900">
+    <title lang="ko">AI 드라마 - 부활수업(사)</title>
+    <desc lang="ko">정복자들 4부 나폴레옹 보나파르트</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212155000 +0900" stop="20261212160500 +0900">
+    <title lang="ko">2026 헬로루키</title>
+    <desc lang="ko">만약 내게 7분밖에 없다면</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212160500 +0900" stop="20261212170000 +0900">
+    <title lang="ko">EBS 스페이스 공감(재)</title>
+    <desc lang="ko">1729화 실리카겔 - 여전히 새롭고 용감한 음악</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212191000 +0900">
+    <title lang="ko">토요극장</title>
+    <desc lang="ko">자전거 도둑</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212191000 +0900" stop="20261212200500 +0900">
+    <title lang="ko">세상에 나쁜 개는 없다</title>
+    <desc lang="ko">무당집 백호가 밥을 거부하는 이유</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212200500 +0900" stop="20261212210000 +0900">
+    <title lang="ko">명의</title>
+    <desc lang="ko">내시경을 속이는 위암이 있다?</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212215500 +0900">
+    <title lang="ko">취미는 과학</title>
+    <desc lang="ko">112화_반도체, 어떻게 AI 시대를 열었나?</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212215500 +0900" stop="20261212225000 +0900">
+    <title lang="ko">안녕, 휴먼</title>
+    <desc lang="ko">3부. 우리 공존할 수 있을까요?</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261212225000 +0900" stop="20261213000500 +0900">
+    <title lang="ko">AI 고전 역사를 바꾼 100책(종합)</title>
+    <desc lang="ko">종의 기원 6강 종은 어떻게 이토록 다양해졌는가? 외</desc>
+  </programme>
+  <programme channel="EBS2.kr@ebs_co_kr" start="20261213000500 +0900" stop="20261213003500 +0900">
+    <title lang="ko">건축탐구 - 집(전주재방)(재)</title>
+    <desc lang="ko">사랑도 촌집도 국경은 없다</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212050000 +0900" stop="20261212052000 +0900">
+    <title lang="ko">타노시이 중급 일본어</title>
+    <desc lang="ko">「日本型チップ」ってどんなもの？ 일본식 팁'이란 어떤 것일까?</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212052000 +0900" stop="20261212054000 +0900">
+    <title lang="ko">중급 중국어</title>
+    <desc lang="ko">6과 기쁜 소식</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212054000 +0900" stop="20261212060000 +0900">
+    <title lang="ko">김대균 토익킹</title>
+    <desc lang="ko">[토익킹 RC] Part 7</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212060000 +0900" stop="20261212062000 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212062000 +0900" stop="20261212064000 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212064000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212072000 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">주말엔 한 번 더 복습!</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212072000 +0900" stop="20261212074000 +0900">
+    <title lang="ko">Easy English(영어회화 레벨2)</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212074000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">Power English(영어회화 레벨3)</title>
+    <desc lang="ko">Nannies for the Ultra-Rich</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212090000 +0900">
+    <title lang="ko">최수진의 모닝 스페셜(1부)</title>
+    <desc lang="ko">Weekend Special</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212100000 +0900">
+    <title lang="ko">최수진의 모닝 스페셜(2부)</title>
+    <desc lang="ko">Weekend Special</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212110000 +0900">
+    <title lang="ko">정경의 클래식 클래식(1부)</title>
+    <desc lang="ko">12월 12일 정경의 클래식 클래식 1부-클래식 라이브러리</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212110000 +0900" stop="20261212120000 +0900">
+    <title lang="ko">정경의 클래식 클래식(2부)</title>
+    <desc lang="ko">12월 12일 정경의 클래식 클래식 2부-클래식 라이브러리</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212120000 +0900" stop="20261212130000 +0900">
+    <title lang="ko">윤고은의 EBS 북 카페(1부)(월)(선별재방)</title>
+    <desc lang="ko">소설 북클럽 1부</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212130000 +0900" stop="20261212140000 +0900">
+    <title lang="ko">윤고은의 EBS 북 카페(2부)(월)(선별재방)</title>
+    <desc lang="ko">소설 북클럽 2부</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212140000 +0900" stop="20261212150000 +0900">
+    <title lang="ko">이승열의 세계 음악 기행(1부)</title>
+    <desc lang="ko">세음행 플레이리스트</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212150000 +0900" stop="20261212160000 +0900">
+    <title lang="ko">이승열의 세계 음악 기행(2부)</title>
+    <desc lang="ko">세계음악의 키워드 스페셜</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212160000 +0900" stop="20261212170000 +0900">
+    <title lang="ko">아이돌 한국어(화)(선별재방)</title>
+    <desc lang="ko">12/08 K-드라마 극장</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212180000 +0900">
+    <title lang="ko">이브닝 스페셜(1부)(수)(선별재방)</title>
+    <desc lang="ko">(수) 1부 Evening Headlines</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212180000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">이브닝 스페셜(2부)(수)(선별재방)</title>
+    <desc lang="ko">(수) 2부 Deep Dive Daily</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212190000 +0900" stop="20261212192000 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)(재)</title>
+    <desc lang="ko">주말엔 한 번 더 복습!</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212192000 +0900" stop="20261212194000 +0900">
+    <title lang="ko">Easy English(영어회화 레벨2)(재)</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212194000 +0900" stop="20261212200000 +0900">
+    <title lang="ko">Power English(영어회화 레벨3)(재)</title>
+    <desc lang="ko">Nannies for the Ultra-Rich</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212200000 +0900" stop="20261212210000 +0900">
+    <title lang="ko">윤고은의 EBS 북 카페(1부)(수)(선별재방)</title>
+    <desc lang="ko">읽기의 기쁨(1) 이소영/폐업이 이렇게 어렵습니다</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212220000 +0900">
+    <title lang="ko">윤고은의 EBS 북 카페(2부)(수)(선별재방)</title>
+    <desc lang="ko">북카페 초대석</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212220000 +0900" stop="20261212222000 +0900">
+    <title lang="ko">야사시이 초급 일본어(월)(재)(전주재방)</title>
+    <desc lang="ko">죄송하지만 써 주겠어요? すみませんが、書いて もらえませんか</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212222000 +0900" stop="20261212224000 +0900">
+    <title lang="ko">야사시이 초급 일본어(화)(재)(전주재방)</title>
+    <desc lang="ko">사랑을 하면 어떻게 되나요? 恋(を すると、どう なりますか</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212224000 +0900" stop="20261212230000 +0900">
+    <title lang="ko">야사시이 초급 일본어(수)(재)(전주재방)</title>
+    <desc lang="ko">AI를 쓰면 간단해 AIを 使えば 簡単だよ</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212230000 +0900" stop="20261212232000 +0900">
+    <title lang="ko">초급 중국어(월)(재)(전주재방)</title>
+    <desc lang="ko">13과 너 얼른 봐, 밖에 눈이 와</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212232000 +0900" stop="20261212234000 +0900">
+    <title lang="ko">초급 중국어(화)(재)(전주재방)</title>
+    <desc lang="ko">1과 그렇게 추워?</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261212234000 +0900" stop="20261213000000 +0900">
+    <title lang="ko">초급 중국어(수)(재)(전주재방)</title>
+    <desc lang="ko">2과 밖에 눈이 많이 와!</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261213000000 +0900" stop="20261213010000 +0900">
+    <title lang="ko">이승열의 세계 음악 기행(1부)(재)</title>
+    <desc lang="ko">세음행 플레이리스트</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261213010000 +0900" stop="20261213020100 +0900">
+    <title lang="ko">이승열의 세계 음악 기행(2부)(재)</title>
+    <desc lang="ko">세계음악의 키워드 스페셜</desc>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261213020100 +0900" stop="20261213030000 +0900">
+    <title lang="ko">정파1</title>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261213030000 +0900" stop="20261213040000 +0900">
+    <title lang="ko">정파2</title>
+  </programme>
+  <programme channel="EBSFM.kr@ebs_co_kr" start="20261213040000 +0900" stop="20261213043000 +0900">
+    <title lang="ko">정파3</title>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212050000 +0900" stop="20261212055000 +0900">
+    <title lang="ko">세상에 나쁜 개는 없다</title>
+    <desc lang="ko">매일 휴게소에 출근하는 개</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212055000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">AI 고전 역사를 바꾼 100책(종합)</title>
+    <desc lang="ko">도덕경 1강 시공을 초월한 스승, 노자 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212073000 +0900">
+    <title lang="ko">한글용사 아이야 (월)(삼)</title>
+    <desc lang="ko">114화 끄덕끄덕/살금살금</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212073000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">한글용사 아이야 (화)(삼)</title>
+    <desc lang="ko">115화 흔들흔들/데굴데굴</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212083000 +0900">
+    <title lang="ko">모여라 딩동댕</title>
+    <desc lang="ko">코코별의 악몽</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212083000 +0900" stop="20261212090000 +0900">
+    <title lang="ko">Treehouse Detectives(삼)</title>
+    <desc lang="ko">3. The case of the invisible owl 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212093000 +0900">
+    <title lang="ko">마샤와 곰(삼)</title>
+    <desc lang="ko">15. 사건 해결 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212093000 +0900" stop="20261212100000 +0900">
+    <title lang="ko">티시태시(삼)</title>
+    <desc lang="ko">6. 수잔을 구해라 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212103000 +0900">
+    <title lang="ko">블록스(삼)</title>
+    <desc lang="ko">33. 십육 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212103000 +0900" stop="20261212110000 +0900">
+    <title lang="ko">COMO AND FRIENDS(삼)</title>
+    <desc lang="ko">15. I Have a Cold 외 3편</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212110000 +0900" stop="20261212113000 +0900">
+    <title lang="ko">팡팡다이노(삼)</title>
+    <desc lang="ko">5. 데굴데굴 포도 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212113000 +0900" stop="20261212120000 +0900">
+    <title lang="ko">웃기는 처음영어(삼)</title>
+    <desc lang="ko">3. Mr. Red Catches a Mouse 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212120000 +0900" stop="20261212123000 +0900">
+    <title lang="ko">기가빌더(전주재방)(삼)</title>
+    <desc lang="ko">9. 테라시티 대정전, 전기를 돌려줘!/미끌미끌 세차 대소동</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212123000 +0900" stop="20261212130000 +0900">
+    <title lang="ko">카비온 Part2(삼)</title>
+    <desc lang="ko">3. 불쓰트롱은 칭찬이 필요해 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212130000 +0900" stop="20261212133000 +0900">
+    <title lang="ko">시크릿쥬쥬 별의 보석 시즌3(삼)</title>
+    <desc lang="ko">8화 쥬비쥬폰이 무서워 2 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212133000 +0900" stop="20261212140000 +0900">
+    <title lang="ko">허풍선이 음악쇼(삼)</title>
+    <desc lang="ko">6. 동요 대소동 1부 / 2부</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212140000 +0900" stop="20261212143000 +0900">
+    <title lang="ko">미니특공대 브이레인저스(재)</title>
+    <desc lang="ko">11. 출동, 지나 레인저! 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212143000 +0900" stop="20261212150000 +0900">
+    <title lang="ko">히어로 써클(재)</title>
+    <desc lang="ko">3. 미확인 비행물체 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212150000 +0900" stop="20261212153000 +0900">
+    <title lang="ko">두다다쿵 신기한 동물 탐험(재)</title>
+    <desc lang="ko">11. 대나무숲을 지켜라 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212153000 +0900" stop="20261212160000 +0900">
+    <title lang="ko">뒤죽박죽섬의 빅풋패밀리(전주재방)</title>
+    <desc lang="ko">13. 오빠가 수상해 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212160000 +0900" stop="20261212163000 +0900">
+    <title lang="ko">명탐정 피트4(전주재방)(재)</title>
+    <desc lang="ko">9. 마지막 잎새 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212163000 +0900" stop="20261212170000 +0900">
+    <title lang="ko">미스테리야(전주재방)(재)</title>
+    <desc lang="ko">9.친구가 되어 줘! 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212180000 +0900">
+    <title lang="ko">자이언트 펭TV</title>
+    <desc lang="ko">군고구마장수 펭수</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212180000 +0900" stop="20261212183000 +0900">
+    <title lang="ko">파워레인저 애니멀포스(재)</title>
+    <desc lang="ko">5화 정글의 제왕</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212183000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">어린 철학자(삼)</title>
+    <desc lang="ko">13화 특집 - 세상 모든 사람들이 행복해질 수 있을까?</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212190000 +0900" stop="20261212193000 +0900">
+    <title lang="ko">최고다! 호기심 딱지(시즌5)(삼)</title>
+    <desc lang="ko">17. 적혈구가 빨간 이유 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212193000 +0900" stop="20261212200000 +0900">
+    <title lang="ko">모여라 딩동댕(재)</title>
+    <desc lang="ko">코코별의 악몽</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212200000 +0900" stop="20261212203000 +0900">
+    <title lang="ko">니니키즈(1)(삼)</title>
+    <desc lang="ko">니니키즈와 의사소통: 한글편</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212203000 +0900" stop="20261212204500 +0900">
+    <title lang="ko">꼬마 곰 재키(전주재방)(삼)</title>
+    <desc lang="ko">5화. 꼬마 곰 재키의 여동생 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212204500 +0900" stop="20261212210000 +0900">
+    <title lang="ko">꼬마 곰 재키(삼)</title>
+    <desc lang="ko">6화. 꼬마 곰 재키의 크리스마스 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212213000 +0900">
+    <title lang="ko">Fairy Ella Transforms(월)(재)</title>
+    <desc lang="ko">The Fairies of Leafville 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212213000 +0900" stop="20261212220000 +0900">
+    <title lang="ko">Fairy Ella Transforms(화)(재)</title>
+    <desc lang="ko">A Strange Old Lady 외</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212220000 +0900" stop="20261212221000 +0900">
+    <title lang="ko">EBS 친구들 씽씽</title>
+    <desc lang="ko">제 39화 느려도 괜찮아</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212221000 +0900" stop="20261212230000 +0900">
+    <title lang="ko">취미는 과학</title>
+    <desc lang="ko">99화_광학, 빛을 왜 분석하나?</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261212230000 +0900" stop="20261213000000 +0900">
+    <title lang="ko">자이언트 펭TV(재)</title>
+    <desc lang="ko">군고구마장수 펭수</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213000000 +0900" stop="20261213004500 +0900">
+    <title lang="ko">EBS 평생학교 1교시(1)</title>
+    <desc lang="ko">친절한 주치의 - 피부와 두피 노화 &amp; 관리법 1강: 피부 노화는 왜 발생하는가 외 2편</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213004500 +0900" stop="20261213013000 +0900">
+    <title lang="ko">EBS 평생학교 1교시(2)</title>
+    <desc lang="ko">친절한 주치의 - 피부와 두피 노화 &amp; 관리법 2강: 자외선 차단제 살펴보기 외 2편</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213013000 +0900" stop="20261213021500 +0900">
+    <title lang="ko">EBS 평생학교 1교시(3)</title>
+    <desc lang="ko">친절한 주치의 - 피부와 두피 노화 &amp; 관리법 3강: 피부 노화를 막는 성분 외 2편</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213021500 +0900" stop="20261213030000 +0900">
+    <title lang="ko">EBS 평생학교 1교시(4)</title>
+    <desc lang="ko">친절한 주치의 - 피부와 두피 노화 &amp; 관리법 4강: 피부 노화를 막는 음식과 영양제 외 2편</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213030000 +0900" stop="20261213033000 +0900">
+    <title lang="ko">왕초보 영어(1)</title>
+    <desc lang="ko">제2428회 가정 - 우리끼리 쇼핑몰 여행은 무리야</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213033000 +0900" stop="20261213040000 +0900">
+    <title lang="ko">왕초보 영어(2)</title>
+    <desc lang="ko">제2429회 일상 - 눈치 0단 내 친구</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213040000 +0900" stop="20261213043000 +0900">
+    <title lang="ko">왕초보 영어(3)</title>
+    <desc lang="ko">제2430회 직업 - 손님을 위해 솔직해지겠습니다</desc>
+  </programme>
+  <programme channel="EBSKIDS.kr@ebs_co_kr" start="20261213043000 +0900" stop="20261213050000 +0900">
+    <title lang="ko">왕초보 영어(4)</title>
+    <desc lang="ko">제2431회 관계 - 케이크로 마무리하면 안 될까?</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212050000 +0900" stop="20261212055000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - NE능률(민병천)</title>
+    <desc lang="ko">11강 Lesson3 핵심 문법</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212055000 +0900" stop="20261212064000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - YBM(박준언)</title>
+    <desc lang="ko">11강 Lesson 3 – Reading (1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212064000 +0900" stop="20261212073000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - 천재교육(강상구)</title>
+    <desc lang="ko">11강 Lesson 3. Reading (1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212073000 +0900" stop="20261212082000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - 천재교육(조수경)</title>
+    <desc lang="ko">11강 LESSON 3. GRAMMAR 천재</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212082000 +0900" stop="20261212091000 +0900">
+    <title lang="ko">[올림포스 고난도] 대수 (2022 개정)</title>
+    <desc lang="ko">11강 지수함수와 로그함수 내신 빈출 필수 문제 (2)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212091000 +0900" stop="20261212100000 +0900">
+    <title lang="ko">[올림포스 고난도] 확률과 통계 (2022 개정)</title>
+    <desc lang="ko">11강 [확률의 개념과 활용]내신 빈출 문제(1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212110000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 수학Ⅱ</title>
+    <desc lang="ko">11강 미분(5)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212110000 +0900" stop="20261212120000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 확률과 통계</title>
+    <desc lang="ko">11강 도전 1등급 문제-경우의 수(3)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212120000 +0900" stop="20261212125000 +0900">
+    <title lang="ko">[개념완성] 통합사회1 (2022 개정)</title>
+    <desc lang="ko">11강 인간과 자연의 관계(1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212125000 +0900" stop="20261212134000 +0900">
+    <title lang="ko">[개념완성] 통합사회2 (2022 개정)</title>
+    <desc lang="ko">11강 Ⅱ-03. 다양한 불평등 현상과 정의로운 사회 실현 (2)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212134000 +0900" stop="20261212143000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 물리학Ⅰ</title>
+    <desc lang="ko">11강 역학과 에너지 - 힘과 운동(11)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212143000 +0900" stop="20261212152000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 지구과학Ⅰ</title>
+    <desc lang="ko">11강 지구의 역사(5)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212152000 +0900" stop="20261212161000 +0900">
+    <title lang="ko">[올림포스 고난도] 대수 (2022 개정)(재)</title>
+    <desc lang="ko">11강 지수함수와 로그함수 내신 빈출 필수 문제 (2)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212161000 +0900" stop="20261212170000 +0900">
+    <title lang="ko">[올림포스 고난도] 확률과 통계 (2022 개정)(재)</title>
+    <desc lang="ko">11강 [확률의 개념과 활용]내신 빈출 문제(1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212175000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 수학Ⅰ</title>
+    <desc lang="ko">11강 도전 지수, 로그 1등급 ☆_☆ (2)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212175000 +0900" stop="20261212184000 +0900">
+    <title lang="ko">[수능 빌드업] 최경훈의 확률과 통계</title>
+    <desc lang="ko">11강 Build-up! 확률의 뜻과 활용(3)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212184000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">기획강연 청년에게(1)(재)</title>
+    <desc lang="ko">슈카 1부 - 지금의 나를 만든 모든 순간</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212190000 +0900" stop="20261212200000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 영어독해</title>
+    <desc lang="ko">04강 02. 심경·분위기(2) / 03. 필자의 주장(1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212200000 +0900" stop="20261212210000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 영어 어법어?휘</title>
+    <desc lang="ko">29강 Unit 1. 밑줄 어휘 (8)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212215000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - NE능률(민병천)(재)</title>
+    <desc lang="ko">11강 Lesson3 핵심 문법</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212215000 +0900" stop="20261212224000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - YBM(박준언)(재)</title>
+    <desc lang="ko">11강 Lesson 3 – Reading (1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212224000 +0900" stop="20261212233000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - 천재교육(강상구)(재)</title>
+    <desc lang="ko">11강 Lesson 3. Reading (1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261212233000 +0900" stop="20261213002000 +0900">
+    <title lang="ko">[교과서 진도] 공통영어2 - 천재교육(조수경)(재)</title>
+    <desc lang="ko">11강 LESSON 3. GRAMMAR 천재</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261213002000 +0900" stop="20261213012000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 한국지리</title>
+    <desc lang="ko">11강 Ⅱ. 지형 환경과 인간 생활(78~90번)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261213012000 +0900" stop="20261213022000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 생활과 윤리</title>
+    <desc lang="ko">11강 사랑과 성 윤리3, 직업과 청렴의 윤리1</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261213022000 +0900" stop="20261213032000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 영어독해(재)</title>
+    <desc lang="ko">04강 02. 심경·분위기(2) / 03. 필자의 주장(1)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261213032000 +0900" stop="20261213042000 +0900">
+    <title lang="ko">[2027 수능 기출의 미래] 영어 어법어?휘(재)</title>
+    <desc lang="ko">29강 Unit 1. 밑줄 어휘 (8)</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261213042000 +0900" stop="20261213043000 +0900">
+    <title lang="ko">문화유산 코리아</title>
+    <desc lang="ko">민주주의의 이름으로 4.19혁명</desc>
+  </programme>
+  <programme channel="EBSPLUS1.kr@ebs_co_kr" start="20261213043000 +0900" stop="20261213050000 +0900">
+    <title lang="ko">공부의 왕도</title>
+    <desc lang="ko">생명과학, 나만의 풀이 전략으로 심화문제를 공략하라</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212073000 +0900">
+    <title lang="ko">내:일을 여는 인문학 (1)</title>
+    <desc lang="ko">퇴계가 동쪽으로 가려는 까닭은</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212073000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">내:일을 여는 인문학 (2)</title>
+    <desc lang="ko">퇴계는 왜 성리학에 매료되었을까</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212083000 +0900">
+    <title lang="ko">내:일을 여는 인문학 (3)</title>
+    <desc lang="ko">퇴계의 마음공부</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212083000 +0900" stop="20261212090000 +0900">
+    <title lang="ko">내:일을 여는 인문학 (4)</title>
+    <desc lang="ko">퇴계와 현대사회</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212091500 +0900">
+    <title lang="ko">최고다! 호기심 딱지(재)</title>
+    <desc lang="ko">몸에 들어오면 위험한 프탈레이트!</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212091500 +0900" stop="20261212093000 +0900">
+    <title lang="ko">그린조끼 구조대(재)</title>
+    <desc lang="ko">산호를 구해줘</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212093000 +0900" stop="20261212094500 +0900">
+    <title lang="ko">한글용사 아이야(재)</title>
+    <desc lang="ko">15화. 노래는 즐거워</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212094500 +0900" stop="20261212100000 +0900">
+    <title lang="ko">최고다! 호기심 딱지(재)</title>
+    <desc lang="ko">벌거벗은 임금님의 소름</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212101500 +0900">
+    <title lang="ko">안전초코 핫초코(1)</title>
+    <desc lang="ko">곰철수의 여름 휴가</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212101500 +0900" stop="20261212102000 +0900">
+    <title lang="ko">수상한 수학자 이야기</title>
+    <desc lang="ko">불, 물, 흙, 공기… 그 뒤에 숨겨진 5가지 모양</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212102000 +0900" stop="20261212104000 +0900">
+    <title lang="ko">수상한 어휘의 세계</title>
+    <desc lang="ko">상온 보관하라고요?</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212104000 +0900" stop="20261212110000 +0900">
+    <title lang="ko">EBS 진로·진학 마스터스</title>
+    <desc lang="ko">37강 한정엽 교수 - AI가 바꾸는 콘텐츠 산업과 미래 직업</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212110000 +0900" stop="20261212111000 +0900">
+    <title lang="ko">포텐 사회1</title>
+    <desc lang="ko">20강 민주 선거의 기본 원칙</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212111000 +0900" stop="20261212114000 +0900">
+    <title lang="ko">뉴런 백점기출 과학 2-1</title>
+    <desc lang="ko">01강 물질의 특성(1)</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212114000 +0900" stop="20261212121000 +0900">
+    <title lang="ko">기초학력 진단평가 초등 6학년</title>
+    <desc lang="ko">01강 제1회 모의고사-국어</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212121000 +0900" stop="20261212124000 +0900">
+    <title lang="ko">만점왕 연산 10단계</title>
+    <desc lang="ko">13강 (소수) × (자연수)</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212124000 +0900" stop="20261212131000 +0900">
+    <title lang="ko">만점왕 연산 11단계</title>
+    <desc lang="ko">13강 (소수)÷(자연수) ② (2)</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212131000 +0900" stop="20261212133000 +0900">
+    <title lang="ko">도시로 보는 세계사</title>
+    <desc lang="ko">메카 : 세계를 뒤흔들 종교가 탄생하다.</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212133000 +0900" stop="20261212135000 +0900">
+    <title lang="ko">도시로 보는 세계사+</title>
+    <desc lang="ko">교토 : 전통과 정신이 살아 숨 쉬는 천년고도</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212135000 +0900" stop="20261212142000 +0900">
+    <title lang="ko">만점왕 연산 12단계</title>
+    <desc lang="ko">15강 7차시 (자연수)÷(소수) - 4~5일차</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212142000 +0900" stop="20261212142500 +0900">
+    <title lang="ko">수상한 고전시가 극장</title>
+    <desc lang="ko">억울함에도 변치 않는 마음</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212142500 +0900" stop="20261212143500 +0900">
+    <title lang="ko">과학, 상상을 만나다</title>
+    <desc lang="ko">사막에서 별 보며 캠핑하기!</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212143500 +0900" stop="20261212144000 +0900">
+    <title lang="ko">수상한 고전시가 극장(재)</title>
+    <desc lang="ko">억울함에도 변치 않는 마음</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212144000 +0900" stop="20261212151000 +0900">
+    <title lang="ko">어휘가 문해력이다 초등 5학년 1학기</title>
+    <desc lang="ko">03강 1주차 3회 수학 교과서 어휘</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212151000 +0900" stop="20261212154000 +0900">
+    <title lang="ko">어휘가 문해력이다 초등 6학년 1학기</title>
+    <desc lang="ko">03강 1주차 3회 수학 교과서 어휘</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212154000 +0900" stop="20261212161000 +0900">
+    <title lang="ko">어휘가 독해다! 초등 국어 어휘 6단계</title>
+    <desc lang="ko">21강 토론 탄탄하게 준비하기</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212161000 +0900" stop="20261212163000 +0900">
+    <title lang="ko">위대한 부자 수업</title>
+    <desc lang="ko">은행은 왜 내 돈을 맡아줄까?</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212163000 +0900" stop="20261212164000 +0900">
+    <title lang="ko">인공지능 속 수학이야기</title>
+    <desc lang="ko">사진 한 장이 ‘감성’으로 변하는 순간</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212164000 +0900" stop="20261212165000 +0900">
+    <title lang="ko">[중3] 포텐 영문법</title>
+    <desc lang="ko">03강 현재완료의 용법 (1)</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212165000 +0900" stop="20261212171000 +0900">
+    <title lang="ko">EBS 진로·진학 마스터스(재)</title>
+    <desc lang="ko">37강 한정엽 교수 - AI가 바꾸는 콘텐츠 산업과 미래 직업</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212171000 +0900" stop="20261212174000 +0900">
+    <title lang="ko">어휘가 문해력이다 초등 5학년 2학기</title>
+    <desc lang="ko">19강 4주차 04회 과학 교과서 어휘</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212174000 +0900" stop="20261212181000 +0900">
+    <title lang="ko">어휘가 문해력이다 초등 6학년 2학기</title>
+    <desc lang="ko">19강 4주차 4회 과학 교과서 어휘</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212181000 +0900" stop="20261212184000 +0900">
+    <title lang="ko">어휘가 독해다! 초등 국어 어휘 5단계</title>
+    <desc lang="ko">19강 흥미로운 과학</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212184000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">도시로 보는 한국사</title>
+    <desc lang="ko">철원-왕의 꿈과 장군의 충절</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212190000 +0900" stop="20261212193000 +0900">
+    <title lang="ko">만점왕 수학 5-2</title>
+    <desc lang="ko">37강 직육면체 (1)</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212193000 +0900" stop="20261212200000 +0900">
+    <title lang="ko">만점왕 사회 5-2</title>
+    <desc lang="ko">37강 3.식민 통치와 저항, 전쟁이 바꾼 사회와 생활(2)</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212200000 +0900" stop="20261212203000 +0900">
+    <title lang="ko">만점왕 과학 5-2</title>
+    <desc lang="ko">37강 4. 자원과 에너지(1) BOOK1</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212203000 +0900" stop="20261212210000 +0900">
+    <title lang="ko">만점왕 수학 6-2</title>
+    <desc lang="ko">37강 4. 비례식과 비례배분(8)_ BOOK2</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212213000 +0900">
+    <title lang="ko">만점왕 사회 6-2</title>
+    <desc lang="ko">37강 세계의 인구 분포 (4)_Book1</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212213000 +0900" stop="20261212220000 +0900">
+    <title lang="ko">만점왕 과학 6-2</title>
+    <desc lang="ko">37강. 전기의 이용(10) BOOK1</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212220000 +0900" stop="20261212223000 +0900">
+    <title lang="ko">4주 완성 독해력 2단계</title>
+    <desc lang="ko">05강 1주 5일 사회</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212223000 +0900" stop="20261212232000 +0900">
+    <title lang="ko">극한직업</title>
+    <desc lang="ko">1박 3식 찜질방과 추억의 코미디언</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261212232000 +0900" stop="20261213001500 +0900">
+    <title lang="ko">이것이 야생이다2</title>
+    <desc lang="ko">8부 담비</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261213001500 +0900" stop="20261213004500 +0900">
+    <title lang="ko">EBS 비즈니스 리뷰(종합)(1)</title>
+    <desc lang="ko">이지훈의 K-배터리 성장사 - 1,2부</desc>
+  </programme>
+  <programme channel="EBSPLUS2.kr@ebs_co_kr" start="20261213004500 +0900" stop="20261213011500 +0900">
+    <title lang="ko">할 수 있다고2</title>
+    <desc lang="ko">올라운드 플레이어 이상원</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212060000 +0900" stop="20261212061000 +0900">
+    <title lang="ko">매일 10분 영어 - 지나킴의 고고 리스닝(월화)(선별재방)</title>
+    <desc lang="ko">Listening 861. Every second heading to~is jolly &amp; after running for 7 hours on the road</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212061000 +0900" stop="20261212062000 +0900">
+    <title lang="ko">매일 10분 영어 - 크리스틴 조의 슬기로운 출근영어(월화)(선별재방)</title>
+    <desc lang="ko">Day 51. 저는 발표를 해야 할 때 종종 고군분투합니다.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212062000 +0900" stop="20261212063000 +0900">
+    <title lang="ko">매일 10분 영어 - 세리나의 누구나 톡톡(월화)(선별재방)</title>
+    <desc lang="ko">톡톡 546. believe vs. trust</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212063000 +0900" stop="20261212064000 +0900">
+    <title lang="ko">매일 10분 영어 - 이현석의 정면돌파 스피킹(월화)(선별재방)</title>
+    <desc lang="ko">발음 강세 Unit 576. 아침 루틴</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212064000 +0900" stop="20261212065000 +0900">
+    <title lang="ko">매일 10분 영어 - 메이슨의 패턴 잉글리시(월화)(선별재방)</title>
+    <desc lang="ko">Unit 81. 우리 어디에 주차했는지 기억나요?</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212065000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">매일 10분 영어 - 이근철의 하루 딱! 한문장 try again(월화)(선별재방)</title>
+    <desc lang="ko">Episode 201. ~하기를 바라는 거야.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212071000 +0900">
+    <title lang="ko">매일 10분 영어 - 김승규의 Grammar Inside(월화)(선별재방)</title>
+    <desc lang="ko">Unit.81 그는 오직 빨간 잠옷만 입고 자요 (문장의 형식 #1 - 1형식 &amp; 완전자동사)</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212071000 +0900" stop="20261212072000 +0900">
+    <title lang="ko">매일 10분 영어 - 박예니의 핏 투비 핏(월화)(선별재방)</title>
+    <desc lang="ko">Unit 76. no joke</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212072000 +0900" stop="20261212075000 +0900">
+    <title lang="ko">EBSe 생활영어(선별재방)</title>
+    <desc lang="ko">Unit 788. I have some regrets, but it was a good year.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212075000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">쿠킹 클래스(선별재방)</title>
+    <desc lang="ko">두부 유부 초밥</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212083000 +0900">
+    <title lang="ko">왕초보 영어(월)(사)</title>
+    <desc lang="ko">제2863회 가정 – 기말고사 공부 중 집중이 안 된다면?</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212083000 +0900" stop="20261212090000 +0900">
+    <title lang="ko">왕초보 영어(화)(사)</title>
+    <desc lang="ko">제2864회 일상 – 무용지물 스노보드 글러브Ⅰ</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212093000 +0900">
+    <title lang="ko">왕초보 영어(수)(사)</title>
+    <desc lang="ko">제2865회 직업 – 롤러코스터 탈 때 주의할 점</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212093000 +0900" stop="20261212100000 +0900">
+    <title lang="ko">왕초보 영어(목)(사)</title>
+    <desc lang="ko">제2866회 관계 – 채팅방 내에서의 친구들의 갈등Ⅱ</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212103000 +0900">
+    <title lang="ko">왕초보 영어(금)(사)</title>
+    <desc lang="ko">제2867회 여행 – 여행 중 분노 운전 절대 금지Ⅱ</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212103000 +0900" stop="20261212104000 +0900">
+    <title lang="ko">카툰 잉글리시 2.0(월)(삼)</title>
+    <desc lang="ko">Day 81. 한 번에 딱 끊었네!</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212104000 +0900" stop="20261212105000 +0900">
+    <title lang="ko">카툰 잉글리시 2.0(화)(삼)</title>
+    <desc lang="ko">Day 82. 내가 분위기 망치는 사람이었을까봐...</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212105000 +0900" stop="20261212110000 +0900">
+    <title lang="ko">카툰 잉글리시 2.0(수)(삼)</title>
+    <desc lang="ko">Day 83. 너 엄청 많이 먹는다.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212110000 +0900" stop="20261212111000 +0900">
+    <title lang="ko">카툰 잉글리시 2.0(목)(삼)</title>
+    <desc lang="ko">Day 84. 나 큰일났어.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212111000 +0900" stop="20261212112000 +0900">
+    <title lang="ko">카툰 잉글리시 2.0(금)(삼)</title>
+    <desc lang="ko">Day 85. 가게가 망했나?</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212112000 +0900" stop="20261212113000 +0900">
+    <title lang="ko">영어 스토리 타임(월)(재)</title>
+    <desc lang="ko">Day 26. Feelings (2) / Big Cat BAND 2</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212113000 +0900" stop="20261212114000 +0900">
+    <title lang="ko">영어 스토리 타임(화)(재)</title>
+    <desc lang="ko">Day 27. Feelings (3) / Big Cat BAND 2</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212114000 +0900" stop="20261212115000 +0900">
+    <title lang="ko">[중1] 포텐 영단어(월)(재)</title>
+    <desc lang="ko">41강 여가 생활 영단어 DAY1</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212115000 +0900" stop="20261212120000 +0900">
+    <title lang="ko">[중1] 포텐 영단어(화)(재)</title>
+    <desc lang="ko">42강 여가 생활 영단어 DAY2</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212120000 +0900" stop="20261212122000 +0900">
+    <title lang="ko">따라만 오세요 펀리딩(시즌1)(1)</title>
+    <desc lang="ko">Story 141.SUPPLY AND DEMAND(3)</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212122000 +0900" stop="20261212124000 +0900">
+    <title lang="ko">따라만 오세요 펀리딩(시즌1)(2)</title>
+    <desc lang="ko">Story 142.Super-Smart Shopping(1)</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212124000 +0900" stop="20261212125000 +0900">
+    <title lang="ko">리스닝 애니톡</title>
+    <desc lang="ko">EP.25 Foods on Special Holidays</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212125000 +0900" stop="20261212131000 +0900">
+    <title lang="ko">365 English Diary</title>
+    <desc lang="ko">Unit 45. Daily Life - Worst Day Ever</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212131000 +0900" stop="20261212132500 +0900">
+    <title lang="ko">EBSe 초등 3학년 영어(월)(삼)</title>
+    <desc lang="ko">Day 211. Let's ride the bus.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212132500 +0900" stop="20261212134000 +0900">
+    <title lang="ko">EBSe 초등 3학년 영어(화)(삼)</title>
+    <desc lang="ko">Day 212. I'll take the subway.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212134000 +0900" stop="20261212135500 +0900">
+    <title lang="ko">EBSe 초등 3학년 영어(수)(삼)</title>
+    <desc lang="ko">Day 213. I'm going to ride the plane!</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212135500 +0900" stop="20261212141000 +0900">
+    <title lang="ko">EBSe 초등 3학년 영어(목)(삼)</title>
+    <desc lang="ko">Day 214. I'm going on a ferry.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212141000 +0900" stop="20261212142500 +0900">
+    <title lang="ko">EBSe 초등 3학년 영어(금)(삼)</title>
+    <desc lang="ko">Day 215. Different Types of Transportation</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212142500 +0900" stop="20261212144000 +0900">
+    <title lang="ko">EBSe 초등 4학년 영어(월)(삼)</title>
+    <desc lang="ko">Day 211. Instant Noodles</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212144000 +0900" stop="20261212145500 +0900">
+    <title lang="ko">EBSe 초등 4학년 영어(화)(삼)</title>
+    <desc lang="ko">Day 212. Fried Egg</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212145500 +0900" stop="20261212151000 +0900">
+    <title lang="ko">EBSe 초등 4학년 영어(수)(삼)</title>
+    <desc lang="ko">Day 213. Toast</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212151000 +0900" stop="20261212152500 +0900">
+    <title lang="ko">EBSe 초등 4학년 영어(목)(삼)</title>
+    <desc lang="ko">Day 214. Sandwich</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212152500 +0900" stop="20261212154000 +0900">
+    <title lang="ko">EBSe 초등 4학년 영어(금)(삼)</title>
+    <desc lang="ko">Day 215. I’m the Chef Today!</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212154000 +0900" stop="20261212161000 +0900">
+    <title lang="ko">EBS 중학 뉴런 영어1 - Main Book</title>
+    <desc lang="ko">19강 UNIT 05 현재진행시제 (3)</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212161000 +0900" stop="20261212164000 +0900">
+    <title lang="ko">[20일 완성] 송현우의 EBS 중학 뉴런 영어1 단기특강</title>
+    <desc lang="ko">09강 생생 Reading – Unit 04~06</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212164000 +0900" stop="20261212165000 +0900">
+    <title lang="ko">아트 클래스(수)(재)</title>
+    <desc lang="ko">Day 33. Umbrella 우산</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212165000 +0900" stop="20261212170000 +0900">
+    <title lang="ko">아트 클래스(목)(재)</title>
+    <desc lang="ko">Day 34. Frog 개구리</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212173000 +0900">
+    <title lang="ko">기초 영독해</title>
+    <desc lang="ko">33강 Dancing is Good for You</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212173000 +0900" stop="20261212180000 +0900">
+    <title lang="ko">왕초보 영어(월)(오)</title>
+    <desc lang="ko">제2863회 가정 – 기말고사 공부 중 집중이 안 된다면?</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212180000 +0900" stop="20261212183000 +0900">
+    <title lang="ko">왕초보 영어(화)(오)</title>
+    <desc lang="ko">제2864회 일상 – 무용지물 스노보드 글러브Ⅰ</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212183000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">왕초보 영어(수)(오)</title>
+    <desc lang="ko">제2865회 직업 – 롤러코스터 탈 때 주의할 점</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212190000 +0900" stop="20261212193000 +0900">
+    <title lang="ko">왕초보 영어(목)(오)</title>
+    <desc lang="ko">제2866회 관계 – 채팅방 내에서의 친구들의 갈등Ⅱ</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212193000 +0900" stop="20261212200000 +0900">
+    <title lang="ko">왕초보 영어(금)(오)</title>
+    <desc lang="ko">제2867회 여행 – 여행 중 분노 운전 절대 금지Ⅱ</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212200000 +0900" stop="20261212210000 +0900">
+    <title lang="ko">[2027 수능특강] 김수연의 영어독해연습 - 전 문항</title>
+    <desc lang="ko">32강 12 어휘, 삽입, 요약문, 장문-1</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212212000 +0900">
+    <title lang="ko">위대한 수업 그레이트 마인즈(1)</title>
+    <desc lang="ko">다니엘 바렌보임 - 거장의 클래식 3강 모순과 화합</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212212000 +0900" stop="20261212214000 +0900">
+    <title lang="ko">위대한 수업 그레이트 마인즈(2)</title>
+    <desc lang="ko">악셀 호네트 - 인정투쟁 1강 왜 인정에 주목했나</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212214000 +0900" stop="20261212220000 +0900">
+    <title lang="ko">위대한 수업 그레이트 마인즈(3)</title>
+    <desc lang="ko">악셀 호네트 - 인정투쟁 2강 인정투쟁의 시작</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212220000 +0900" stop="20261212223000 +0900">
+    <title lang="ko">Fantastic Korean Dishes</title>
+    <desc lang="ko">Gamja-jeon / Sogogi Beoseot Jeongol</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212223000 +0900" stop="20261212224000 +0900">
+    <title lang="ko">문화유산 코리아(영어)</title>
+    <desc lang="ko">King Danjong’s Exile in Yeongwol</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212224000 +0900" stop="20261212225000 +0900">
+    <title lang="ko">매일 10분 영어 - 김승규의 Grammar Inside(월화)(선별재방)(재)</title>
+    <desc lang="ko">Unit.81 그는 오직 빨간 잠옷만 입고 자요 (문장의 형식 #1 - 1형식 &amp; 완전자동사)</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212225000 +0900" stop="20261212230000 +0900">
+    <title lang="ko">매일 10분 영어 - 박예니의 핏 투비 핏(월화)(선별재방)(재)</title>
+    <desc lang="ko">Unit 76. no joke</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212230000 +0900" stop="20261212231000 +0900">
+    <title lang="ko">매일 10분 영어 - 지나킴의 고고 리스닝(월화)(선별재방)(재)</title>
+    <desc lang="ko">Listening 861. Every second heading to~is jolly &amp; after running for 7 hours on the road</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212231000 +0900" stop="20261212232000 +0900">
+    <title lang="ko">매일 10분 영어 - 크리스틴 조의 슬기로운 출근영어(월화)(선별재방)(재)</title>
+    <desc lang="ko">Day 51. 저는 발표를 해야 할 때 종종 고군분투합니다.</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212232000 +0900" stop="20261212233000 +0900">
+    <title lang="ko">매일 10분 영어 - 세리나의 누구나 톡톡(월화)(선별재방)(재)</title>
+    <desc lang="ko">톡톡 546. believe vs. trust</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212233000 +0900" stop="20261212234000 +0900">
+    <title lang="ko">매일 10분 영어 - 이현석의 정면돌파 스피킹(월화)(선별재방)(재)</title>
+    <desc lang="ko">발음 강세 Unit 576. 아침 루틴</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212234000 +0900" stop="20261212235000 +0900">
+    <title lang="ko">매일 10분 영어 - 메이슨의 패턴 잉글리시(월화)(선별재방)(재)</title>
+    <desc lang="ko">Unit 81. 우리 어디에 주차했는지 기억나요?</desc>
+  </programme>
+  <programme channel="EBSe.kr@ebs_co_kr" start="20261212235000 +0900" stop="20261213002000 +0900">
+    <title lang="ko">매일 10분 영어 - 이근철의 하루 딱! 한문장 try again(월화)(선별재방)(재)</title>
+    <desc lang="ko">Episode 201. ~하기를 바라는 거야.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212050000 +0900" stop="20261212051800 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">이거 선물로 딱 좋겠어요.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212051800 +0900" stop="20261212052000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (19)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212052000 +0900" stop="20261212053800 +0900">
+    <title lang="ko">EASY ENGLISH(영어회화 레벨2)</title>
+    <desc lang="ko">Those jobs may be harder for AI to replace. 그런 직업들은 AI가 대체하기 더 어려울지도 몰라.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212053800 +0900" stop="20261212054000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(5)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212054000 +0900" stop="20261212055800 +0900">
+    <title lang="ko">POWER ENGLISH(영어회화 레벨3)</title>
+    <desc lang="ko">Year-End Gift Sets: Choosing the Gifts</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212055800 +0900" stop="20261212060000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (20)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212060000 +0900" stop="20261212061800 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">이거 선물로 딱 좋겠어요.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212061800 +0900" stop="20261212062000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (30)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212062000 +0900" stop="20261212063800 +0900">
+    <title lang="ko">EASY ENGLISH(영어회화 레벨2)</title>
+    <desc lang="ko">Those jobs may be harder for AI to replace. 그런 직업들은 AI가 대체하기 더 어려울지도 몰라.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212063800 +0900" stop="20261212064000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (21)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212064000 +0900" stop="20261212065800 +0900">
+    <title lang="ko">POWER ENGLISH(영어회화 레벨3)</title>
+    <desc lang="ko">Year-End Gift Sets: Choosing the Gifts</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212065800 +0900" stop="20261212070000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212070000 +0900" stop="20261212071800 +0900">
+    <title lang="ko">김대균 토익킹</title>
+    <desc lang="ko">[토익킹 RC] Part 5 / Part 6</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212071800 +0900" stop="20261212072000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212072000 +0900" stop="20261212073800 +0900">
+    <title lang="ko">라디오 중급 중국어</title>
+    <desc lang="ko">5과 혼자 살까, 같이 살까</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212073800 +0900" stop="20261212074000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(2)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212074000 +0900" stop="20261212075800 +0900">
+    <title lang="ko">‘타노시이‘ 중급 일본어</title>
+    <desc lang="ko">ステルス値上げってやつか 이게 바로 스텔스 가격 인상이구나</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212075800 +0900" stop="20261212080000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212080000 +0900" stop="20261212081800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">결국 남편만 쓰는 마사지기 / Apparently, I Bought My Husband a Massager.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212081800 +0900" stop="20261212082000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(3)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212082000 +0900" stop="20261212083800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Bentley Rolls Out Its First Electric Car to Rival Ferrari / 벤틀리, 페라리에 맞설 첫 전기차 공개</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212083800 +0900" stop="20261212084000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (18)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212084000 +0900" stop="20261212085800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">A One-of-a-Kind Lettering Cake / 세상에 하나뿐인 레터링 케이크</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212085800 +0900" stop="20261212090000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(4)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212090000 +0900" stop="20261212091800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212091800 +0900" stop="20261212092000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (19)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212092000 +0900" stop="20261212093800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212093800 +0900" stop="20261212094000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(5)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212094000 +0900" stop="20261212095800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212095800 +0900" stop="20261212100000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (20)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212100000 +0900" stop="20261212101800 +0900">
+    <title lang="ko">김대균 토익킹</title>
+    <desc lang="ko">[토익킹 RC] Part 7</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212101800 +0900" stop="20261212102000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (30)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212102000 +0900" stop="20261212103800 +0900">
+    <title lang="ko">‘타노시이‘ 중급 일본어</title>
+    <desc lang="ko">「日本型チップ」ってどんなもの？ 일본식 팁'이란 어떤 것일까?</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212103800 +0900" stop="20261212104000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (21)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212104000 +0900" stop="20261212105800 +0900">
+    <title lang="ko">라디오 중급 중국어</title>
+    <desc lang="ko">6과 기쁜 소식</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212105800 +0900" stop="20261212110000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212110000 +0900" stop="20261212111800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Running Toward a Healthier Life / 러닝을 통한 건강한 삶</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212111800 +0900" stop="20261212112000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212112000 +0900" stop="20261212113800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Eating Down the Fridge / 냉장고 파먹기</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212113800 +0900" stop="20261212114000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(2)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212114000 +0900" stop="20261212115800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Three Cold Days, Four Warm Days / 삼한사온 입시 준비</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212115800 +0900" stop="20261212120000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212120000 +0900" stop="20261212121800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">결국 남편만 쓰는 마사지기 / Apparently, I Bought My Husband a Massager.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212121800 +0900" stop="20261212122000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(3)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212122000 +0900" stop="20261212123800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Bentley Rolls Out Its First Electric Car to Rival Ferrari / 벤틀리, 페라리에 맞설 첫 전기차 공개</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212123800 +0900" stop="20261212124000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (18)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212124000 +0900" stop="20261212125800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">A One-of-a-Kind Lettering Cake / 세상에 하나뿐인 레터링 케이크</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212125800 +0900" stop="20261212130000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(4)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212130000 +0900" stop="20261212131800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212131800 +0900" stop="20261212132000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (19)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212132000 +0900" stop="20261212133800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212133800 +0900" stop="20261212134000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(5)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212134000 +0900" stop="20261212135800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212135800 +0900" stop="20261212140000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (20)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212140000 +0900" stop="20261212141800 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">이거 선물로 딱 좋겠어요.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212141800 +0900" stop="20261212142000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (30)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212142000 +0900" stop="20261212143800 +0900">
+    <title lang="ko">EASY ENGLISH(영어회화 레벨2)</title>
+    <desc lang="ko">Those jobs may be harder for AI to replace. 그런 직업들은 AI가 대체하기 더 어려울지도 몰라.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212143800 +0900" stop="20261212144000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (21)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212144000 +0900" stop="20261212145800 +0900">
+    <title lang="ko">POWER ENGLISH(영어회화 레벨3)</title>
+    <desc lang="ko">Year-End Gift Sets: Choosing the Gifts</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212145800 +0900" stop="20261212150000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212150000 +0900" stop="20261212151800 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">주말엔 한 번 더 복습!</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212151800 +0900" stop="20261212152000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212152000 +0900" stop="20261212153800 +0900">
+    <title lang="ko">EASY ENGLISH(영어회화 레벨2)</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212153800 +0900" stop="20261212154000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(2)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212154000 +0900" stop="20261212155800 +0900">
+    <title lang="ko">POWER ENGLISH(영어회화 레벨3)</title>
+    <desc lang="ko">Nannies for the Ultra-Rich</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212155800 +0900" stop="20261212160000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212160000 +0900" stop="20261212161800 +0900">
+    <title lang="ko">김대균 토익킹</title>
+    <desc lang="ko">[토익킹 RC] Part 5 / Part 6</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212161800 +0900" stop="20261212162000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(3)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212162000 +0900" stop="20261212163800 +0900">
+    <title lang="ko">‘타노시이‘ 중급 일본어</title>
+    <desc lang="ko">ステルス値上げってやつか 이게 바로 스텔스 가격 인상이구나</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212163800 +0900" stop="20261212164000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (18)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212164000 +0900" stop="20261212165800 +0900">
+    <title lang="ko">라디오 중급 중국어</title>
+    <desc lang="ko">5과 혼자 살까, 같이 살까</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212165800 +0900" stop="20261212170000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(4)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212170000 +0900" stop="20261212171800 +0900">
+    <title lang="ko">‘타노시이‘ 중급 일본어</title>
+    <desc lang="ko">「日本型チップ」ってどんなもの？ 일본식 팁'이란 어떤 것일까?</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212171800 +0900" stop="20261212172000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (19)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212172000 +0900" stop="20261212173800 +0900">
+    <title lang="ko">라디오 중급 중국어</title>
+    <desc lang="ko">6과 기쁜 소식</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212173800 +0900" stop="20261212174000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(5)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212174000 +0900" stop="20261212175800 +0900">
+    <title lang="ko">김대균 토익킹</title>
+    <desc lang="ko">[토익킹 RC] Part 7</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212175800 +0900" stop="20261212180000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (20)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212180000 +0900" stop="20261212181800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">What I Learned at Namdaemun Market / 남대문 시장에서 느낀 점</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212181800 +0900" stop="20261212182000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (30)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212182000 +0900" stop="20261212183800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">The Concert Worth the Wait / 천 시간의 기다림 끝에 간 BTS 콘서트</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212183800 +0900" stop="20261212184000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (21)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212184000 +0900" stop="20261212185800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212185800 +0900" stop="20261212190000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212190000 +0900" stop="20261212191800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212191800 +0900" stop="20261212192000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212192000 +0900" stop="20261212193800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212193800 +0900" stop="20261212194000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(2)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212194000 +0900" stop="20261212195800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212195800 +0900" stop="20261212200000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (17)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212200000 +0900" stop="20261212201800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">결국 남편만 쓰는 마사지기 / Apparently, I Bought My Husband a Massager.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212201800 +0900" stop="20261212202000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212202000 +0900" stop="20261212203800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Bentley Rolls Out Its First Electric Car to Rival Ferrari / 벤틀리, 페라리에 맞설 첫 전기차 공개</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212203800 +0900" stop="20261212204000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (18)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212204000 +0900" stop="20261212205800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">A One-of-a-Kind Lettering Cake / 세상에 하나뿐인 레터링 케이크</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212205800 +0900" stop="20261212210000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(4)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212210000 +0900" stop="20261212211800 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">이거 선물로 딱 좋겠어요.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212211800 +0900" stop="20261212212000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (19)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212212000 +0900" stop="20261212213800 +0900">
+    <title lang="ko">EASY ENGLISH(영어회화 레벨2)</title>
+    <desc lang="ko">Those jobs may be harder for AI to replace. 그런 직업들은 AI가 대체하기 더 어려울지도 몰라.</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212213800 +0900" stop="20261212214000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(5)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212214000 +0900" stop="20261212215800 +0900">
+    <title lang="ko">POWER ENGLISH(영어회화 레벨3)</title>
+    <desc lang="ko">Year-End Gift Sets: Choosing the Gifts</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212215800 +0900" stop="20261212220000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (20)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212220000 +0900" stop="20261212221800 +0900">
+    <title lang="ko">Start English(영어회화 레벨1)</title>
+    <desc lang="ko">주말엔 한 번 더 복습!</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212221800 +0900" stop="20261212222000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (30)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212222000 +0900" stop="20261212223800 +0900">
+    <title lang="ko">EASY ENGLISH(영어회화 레벨2)</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212223800 +0900" stop="20261212224000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (21)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212224000 +0900" stop="20261212225800 +0900">
+    <title lang="ko">POWER ENGLISH(영어회화 레벨3)</title>
+    <desc lang="ko">Nannies for the Ultra-Rich</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212225800 +0900" stop="20261212230000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212230000 +0900" stop="20261212231800 +0900">
+    <title lang="ko">김대균 토익킹</title>
+    <desc lang="ko">[토익킹 RC] Part 7</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212231800 +0900" stop="20261212232000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (19)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212232000 +0900" stop="20261212233800 +0900">
+    <title lang="ko">라디오 중급 중국어</title>
+    <desc lang="ko">6과 기쁜 소식</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212233800 +0900" stop="20261212234000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(2)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212234000 +0900" stop="20261212235800 +0900">
+    <title lang="ko">‘타노시이‘ 중급 일본어</title>
+    <desc lang="ko">「日本型チップ」ってどんなもの？ 일본식 팁'이란 어떤 것일까?</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261212235800 +0900" stop="20261213000000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (21)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261213000000 +0900" stop="20261213001800 +0900">
+    <title lang="ko">Easy Writing</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261213001800 +0900" stop="20261213002000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디용 외국어2채널 어학SB(4)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261213002000 +0900" stop="20261213003800 +0900">
+    <title lang="ko">귀가 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261213003800 +0900" stop="20261213004000 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (18)</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261213004000 +0900" stop="20261213005800 +0900">
+    <title lang="ko">입이 트이는 영어</title>
+    <desc lang="ko">Weekly Review</desc>
+  </programme>
+  <programme channel="EBSiRadio.kr@ebs_co_kr" start="20261213005800 +0900" stop="20261213012800 +0900">
+    <title lang="ko">라디오 캠페인</title>
+    <desc lang="ko">반디 외국어 2채널 반디뮤직 (29)</desc>
+  </programme>
+</tv>

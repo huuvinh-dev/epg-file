@@ -1,0 +1,409 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="s_mxtv_jp">
+  <channel id="TokyoMX1.jp@s_mxtv_jp">
+    <display-name lang="ja">Tokyo MX1</display-name>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </channel>
+  <channel id="TokyoMX2.jp@s_mxtv_jp">
+    <display-name lang="ja">Tokyo MX2</display-name>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </channel>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212040000 +0800" stop="20261212043000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212043000 +0800" stop="20261212050000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212050000 +0800" stop="20261212053000 +0800">
+    <title lang="zh">田村亮の釣りならまかせろ！ ★ニジマス・ブランドマス（頂鱒）</title>
+    <desc lang="zh">おすすめルアーで絶品ブランドマス挑戦！エリアトラウトならまかせろ！前編</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212053000 +0800" stop="20261212060000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212060000 +0800" stop="20261212063000 +0800">
+    <title lang="zh">湯ったり温泉バラエティ 原田龍二の日本全国！湯一無二 ★手作り温泉の魅力！【再】</title>
+    <desc lang="zh">原田龍二が個性豊かなスタッフたちと日本全国の絶景秘湯を目指す冒険バラエティ！誰も知らない、湯一無二の温泉をお届けします。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212063000 +0800" stop="20261212070000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212070000 +0800" stop="20261212073000 +0800">
+    <title lang="zh">霜降り明星せいやのスーパーキングＴＶ ★憧れはエルフ荒川！ギャル目指す「秘密の夢」</title>
+    <desc lang="zh">オープニングトークはＭＣ３人が語る「この仕事をしていなかったら何してた？」▼憧れはエルフ荒川！ギャルになりたい「秘密の夢」を荒川本人＆らぶおじさんがサポート</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212073000 +0800" stop="20261212074500 +0800">
+    <title lang="zh">Ｄｏ！Ｆｉｓｈｉｎｇ ★明日は釣り日和～釣果倍増！ルアーバランスの秘密～</title>
+    <desc lang="zh">「明日釣りに行きたくなる」をテーマに、海や湖、渓流に管理釣り場、エサ釣りからルアーフィッシングまで、さまざまな旬の釣りを紹介する番組。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212074500 +0800" stop="20261212080000 +0800">
+    <title lang="zh">比叡の光</title>
+    <desc lang="zh">文様に宿る祈り②</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212080000 +0800" stop="20261212083000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212083000 +0800" stop="20261212090000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212090000 +0800" stop="20261212100000 +0800">
+    <title lang="zh">東京ホンマもん教室 ★「第２のヤルタ会談」に備えよ ゲスト山田敏弘</title>
+    <desc lang="zh">「第２のヤルタ会談」に備えよ！日本が目指すべき「第三の道」▼ゲスト山田敏弘（国際ジャーナリスト）</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212100000 +0800" stop="20261212103000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212103000 +0800" stop="20261212110000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212110000 +0800" stop="20261212110500 +0800">
+    <title lang="zh">ＴＯＫＹＯ ＭＸ ＮＥＷＳ</title>
+    <desc lang="zh">東京の様々なニュースをお伝えします。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212110500 +0800" stop="20261212120000 +0800">
+    <title lang="zh">よしもと新喜劇</title>
+    <desc lang="zh">家族が揃うと、超ハッピーやねん！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212120000 +0800" stop="20261212150000 +0800">
+    <title lang="zh">東京都議会中継ダイジェスト【デ】</title>
+    <desc lang="zh">「令和８年第４回定例会 代表質問ダイジェスト」</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212150000 +0800" stop="20261212153000 +0800">
+    <title lang="zh">吉田類の酒場放浪記</title>
+    <desc lang="zh">一橋学園「味和」／田町「山清」</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212153000 +0800" stop="20261212160000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212160000 +0800" stop="20261212165500 +0800">
+    <title lang="zh">【生】田村淳のキキタイ！ ★２０２６年ＡＩ事件簿 ＡＩ暴走・情報流出・データセンタートラブル</title>
+    <desc lang="zh">２０２６年ＡＩ事件簿 ＡＩ暴走・情報流出・データセンタートラブル▼田村淳／中村仁美▼早稲田大学教授・長内厚／ＩＴジャーナリスト・高橋暁子／トレジャーＡＩ・宮野淳子／飛香まい</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212165500 +0800" stop="20261212170000 +0800">
+    <title lang="zh">ＴＯＫＹＯ ＭＸ ＮＥＷＳ</title>
+    <desc lang="zh">東京の様々なニュースをお伝えします。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212170000 +0800" stop="20261212173000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212173000 +0800" stop="20261212180000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212180000 +0800" stop="20261212190000 +0800">
+    <title lang="zh">Ｐｏｗｅｒｅｄ ｂｙ ＴＶ～元気ジャパン～</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="zh">【Ｂｌｕ－ｒａｙ発売記念】ＨＤリマスター版『悪魔くん』（１９８９）</title>
+    <desc lang="zh">最終話「夢よ、とどけ君の心に！」</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212193000 +0800" stop="20261212200000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="zh">ドラマ「おいしい給食 ｓｅａｓｏｎ４」 ★第８話「親知らずは進化の証」【再】【字】</title>
+    <desc lang="zh">９０年代。給食マニアの教師と生徒による、どちらが給食を「おいしく食べるか」という闘いを描いた究極の「食ドラ」。沖縄を舞台に、さらにスケールアップした物語が開幕！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212203000 +0800" stop="20261212210000 +0800">
+    <title lang="zh">音ボケＰＯＰＳ ★ゲストには、中西保志と僕が見たかった青空の２組が登場！</title>
+    <desc lang="zh">今週は、ＩＭＡＬＵ、大地洋輔（ダイノジ）、橘ゆりか、古田愛理がゲストに旬なアーティストをお招きし、それぞれの音楽性や人間性を深掘りしていきます！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212210000 +0800" stop="20261212213000 +0800">
+    <title lang="zh">転生した大聖女は、聖女であることをひた隠す ＃１１「カノープス」</title>
+    <desc lang="zh">規格外の力を持った少女が巻き起こす前世ひた隠しファンタジー開幕！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212213000 +0800" stop="20261212220000 +0800">
+    <title lang="zh">野生のラスボスが現れた！ ＃２３「ルファス・マファールが顕現れた！」</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212220000 +0800" stop="20261212223000 +0800">
+    <title lang="zh">２２／７計算外 ｓｅａｓｏｎ３</title>
+    <desc lang="zh">秋元康が総合プロデュースするデジタル声優アイドル、２２／７（ナナブンノニジュウニ）の冠番組！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212223000 +0800" stop="20261212230000 +0800">
+    <title lang="zh">バーテックスフォース ＃１１「最後の戦い」【字】</title>
+    <desc lang="zh">「ストライクウィッチーズ」「ビビッドレッド・オペレーション」の高村和宏監督が満を持しておくる、完全新作オリジナルＴＶアニメ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212230000 +0800" stop="20261212233000 +0800">
+    <title lang="zh">マジカル★エクスプローラー ＃１１「思いの形」</title>
+    <desc lang="zh">憧れのゲーム世界を自由気ままに謳歌する転生魔術学園譚！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261212233000 +0800" stop="20261213000000 +0800">
+    <title lang="zh">生徒会にも穴はある！ ＃１０「こまろとラーメン」「こまろの初バイト」</title>
+    <desc lang="zh">留年を回避するため水之江梅が入った生徒会は、何やら変わった子たちが勢揃い！個性豊かな仲間と紡ぐ、ドタバタ賑やかな日々が待ち受けていた！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="zh">「きみが死ぬまで恋をしたい」セレクション放送 ＃１３「会いたい」【終】</title>
+    <desc lang="zh">どんな現実が訪れようとも、生きていく。これはそんな少女たちが見つける、あどけない願いの物語。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213003000 +0800" stop="20261213010000 +0800">
+    <title lang="zh">お買い物情報</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213010000 +0800" stop="20261213013000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213020000 +0800" stop="20261213023000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213023000 +0800" stop="20261213030000 +0800">
+    <title lang="zh">日本のチカラ【字】</title>
+    <desc lang="zh">マイ・ホーム ～やりなおしの家～</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213030000 +0800" stop="20261213033000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX1.jp@s_mxtv_jp" start="20261213033000 +0800" stop="20261213040000 +0800">
+    <title lang="zh">お買い物情報</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212040000 +0800" stop="20261212050000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">浪漫点描 散歩の風景 初夏１</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212050000 +0800" stop="20261212053000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212053000 +0800" stop="20261212060000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">水と自然と雑貨屋さん</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212060000 +0800" stop="20261212063000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212063000 +0800" stop="20261212064500 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">Ｐａｒｋ Ｌｉｆｅ～犬と、風のある午後～</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212064500 +0800" stop="20261212070000 +0800">
+    <title lang="zh">魅せます！とちブラ～とちぎブランド・ぶらり～ ★ＰＨＩＡＲＯ ＭＯＢＩＬＩＴＹ ＨＵＢってなあに【手】</title>
+    <desc lang="zh">とちぎ未来大使が栃木県の様々な魅力を紹介します。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212070000 +0800" stop="20261212073000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212073000 +0800" stop="20261212080000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212080000 +0800" stop="20261212083000 +0800">
+    <title lang="zh">宝塚カフェブレイク ★星組期待の新星！馳琉輝＆茉莉那ふみの挑戦と知られざる素顔【再】</title>
+    <desc lang="zh">東京宝塚劇場公演『ＲＲＲ×ＴＡＫＡ“Ｒ”ＡＺＵＫＡ～√Ｒａｍａ～』に出演している馳琉輝さんと茉莉那ふみさんが登場!!</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212083000 +0800" stop="20261212090000 +0800">
+    <title lang="zh">Ｇｏｏｄ Ｌｕｃｋ！ ★三浦桃香プロ 絶好調！</title>
+    <desc lang="zh">芹澤名人、三浦桃香プロが、ゲストを交えて真剣プレーと楽しいトークを展開！また、ジュニアゴルファーに夢と希望を与える取り組みも行っていきます。レッスンコーナーも！</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212090000 +0800" stop="20261212093000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212093000 +0800" stop="20261212100000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212100000 +0800" stop="20261212103000 +0800">
+    <title lang="zh">パンプキン・シザーズ ＃１９「甘い罠」【再】</title>
+    <desc lang="zh">“戦災”という名のもう一つの戦争ーー。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212103000 +0800" stop="20261212110000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">散歩の風景 池上線の通る街角</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212110000 +0800" stop="20261212110500 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">散歩の風景 北総</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212110500 +0800" stop="20261212113000 +0800">
+    <title lang="zh">ごりやくさん【再】【字】</title>
+    <desc lang="zh">橿原神宮</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212113000 +0800" stop="20261212120000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212120000 +0800" stop="20261212123000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212123000 +0800" stop="20261212130000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">東京の伝統工芸篇</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212130000 +0800" stop="20261212133000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212133000 +0800" stop="20261212140000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212140000 +0800" stop="20261212160000 +0800">
+    <title lang="zh">アンコール！都響 ★月１回“都響”の演奏をお届けするクラシック音楽番組♪</title>
+    <desc lang="zh">ベートーヴェン：交響曲第９番ニ短調ｏｐ．１２５《合唱付》▼５人の指揮者による第九聴き比べ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212160000 +0800" stop="20261212163000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212163000 +0800" stop="20261212163800 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">路面電車のある風景 その１</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212163800 +0800" stop="20261212170000 +0800">
+    <title lang="zh">ごりやくさん【再】【字】</title>
+    <desc lang="zh">宇佐神宮</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212170000 +0800" stop="20261212173800 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">東京点描 谷中・根津・千駄木</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212173800 +0800" stop="20261212180000 +0800">
+    <title lang="zh">ごりやくさん【再】【字】</title>
+    <desc lang="zh">愛宕神社</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212180000 +0800" stop="20261212183000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212183000 +0800" stop="20261212190000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212193000 +0800" stop="20261212193800 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">【改】Ａｒｔｉｓｔ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212193800 +0800" stop="20261212200000 +0800">
+    <title lang="zh">ごりやくさん【字】</title>
+    <desc lang="zh">賀茂別雷神社（上賀茂神社）</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212203000 +0800" stop="20261212210000 +0800">
+    <title lang="zh">ＭＸショッピング</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212210000 +0800" stop="20261212220000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">散歩の風景 横浜・湘南・箱根</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212220000 +0800" stop="20261212221000 +0800">
+    <title lang="zh">笑ゥせぇるすまん ＃６４「夢のマイホーム」</title>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212221000 +0800" stop="20261212223000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">東京ＢＡＹクルーズ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212223000 +0800" stop="20261212230000 +0800">
+    <title lang="zh">Ｔｏｋｙｏ Ｐｈｏｔｏ Ｌｉｂｒａｒｙ</title>
+    <desc lang="zh">緑と影のコントラスト、武蔵境</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212230000 +0800" stop="20261212233000 +0800">
+    <title lang="zh">Ｔｏｋｙｏ Ｐｈｏｔｏ Ｌｉｂｒａｒｙ</title>
+    <desc lang="zh">２両の電車が行く西新井大師</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261212233000 +0800" stop="20261213000000 +0800">
+    <title lang="zh">Ｔｏｋｙｏ Ｐｈｏｔｏ Ｌｉｂｒａｒｙ</title>
+    <desc lang="zh">有楽町と神田、明治のレンガとガード下</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261213000000 +0800" stop="20261213010000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">散歩の風景 墨田・台東・日本橋・東京ＢＡＹ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261213010000 +0800" stop="20261213013000 +0800">
+    <title lang="zh">ＣＭ ＩＮＤＥＸ</title>
+    <desc lang="zh">ヒットＣＭ情報３０分！「月例ＣＭ好感度調査」をもとに、最新のヒットＣＭや話題のＣＭを紹介。</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">玉川上水編</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261213020000 +0800" stop="20261213030000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">工場夜景クルーズ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+  <programme channel="TokyoMX2.jp@s_mxtv_jp" start="20261213030000 +0800" stop="20261213040000 +0800">
+    <title lang="zh">ヒーリングタイム＆ヘッドラインニュース</title>
+    <desc lang="zh">にゃんタレＭｏｖｉｅ</desc>
+    <icon src="https://s.mxtv.jp/img/logo.svg?2604" />
+  </programme>
+</tv>

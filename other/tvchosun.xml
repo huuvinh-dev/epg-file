@@ -1,0 +1,555 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="tvchosun">
+  <channel id="TVChosun.kr@tvchosun">
+    <display-name lang="ko">TV CHOSUN</display-name>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </channel>
+  <channel id="TVChosun2.kr@tvchosun">
+    <display-name lang="ko">TV CHOSUN2</display-name>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </channel>
+  <channel id="TVChosun3.kr@tvchosun">
+    <display-name lang="ko">TV CHOSUN3</display-name>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </channel>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212003000 +0900" stop="20261212012000 +0900">
+    <title lang="ko">더 위대한 유산 특별판(28회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/20230126100634113330490740731134.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212012000 +0900" stop="20261212022000 +0900">
+    <title lang="ko">엄마의 봄날(584회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 해설 · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112011064216584902128687608.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212022000 +0900" stop="20261212034000 +0900">
+    <title lang="ko">트롯 키친 달리는 디너쇼(8회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112818511417303974222331367.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212034000 +0900" stop="20261212044000 +0900">
+    <title lang="ko">눈에 띄는 그녀들 시즌7(23회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212044000 +0900" stop="20261212050000 +0900">
+    <title lang="ko">TV CHOSUN 재난특집(1715회)</title>
+    <desc lang="ko">본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212050000 +0900" stop="20261212060000 +0900">
+    <title lang="ko">나이야가라(67회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120416353017814230722705136.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212060000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">어떻게 살 것인가?(100회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120501201017845710091328667.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212070000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">메디컬 스토리 주어진 시간(36회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121120002118431322021187482.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212080000 +0900" stop="20261212083000 +0900">
+    <title lang="ko">마법천자문(41회)</title>
+    <desc lang="ko">재방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026110611261115376471647245353.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212083000 +0900" stop="20261212091000 +0900">
+    <title lang="ko">건강한 아침 해뜰날(88회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026102708045314500393929855655.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212091000 +0900" stop="20261212095000 +0900">
+    <title lang="ko">건강한 아침 해뜰날(96회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112422110516970365518564361.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212095000 +0900" stop="20261212105000 +0900">
+    <title lang="ko">다시 사는 이야기 기사회생(181회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026111614433916252319812768106.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212105000 +0900" stop="20261212120000 +0900">
+    <title lang="ko">소문난 건강법(151회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121116093418417474551020632.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212120000 +0900" stop="20261212130000 +0900">
+    <title lang="ko">방방곡곡 낭만로드 유랑닥터(86회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121113184018407220863095595.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212130000 +0900" stop="20261212140000 +0900">
+    <title lang="ko">[TV CHOSUN 특집다큐] 피지컬 AI : 거인의 역습(138회)</title>
+    <desc lang="ko">본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212140000 +0900" stop="20261212152000 +0900">
+    <title lang="ko">시사팩트 플러스</title>
+    <desc lang="ko">생방 · 본방 · 자막 · 수어 · 수어+ · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202606171010463103146032023733.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212152000 +0900" stop="20261212170000 +0900">
+    <title lang="ko">어른왕자(2회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120800420118102621521501763.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212170000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">미스트롯 포유(28회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121019171318342333417506941.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212190000 +0900" stop="20261212195000 +0900">
+    <title lang="ko">TV CHOSUN 뉴스7</title>
+    <desc lang="ko">생방 · 본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026103017404814794148848969207.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212195000 +0900" stop="20261212211000 +0900">
+    <title lang="ko">스피드퀸(3회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120919561618258276590218126.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212211000 +0900" stop="20261212223000 +0900">
+    <title lang="ko">강적들(668회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202501210653151088239170416863.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261212223000 +0900" stop="20261213000000 +0900">
+    <title lang="ko">미스&amp;미스터 불타는 금요일(1회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121201362218451482851173677.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213000000 +0900" stop="20261213010000 +0900">
+    <title lang="ko">열린비평 TV를 말하다(925회)</title>
+    <desc lang="ko">본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121115014118413402006973932.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213010000 +0900" stop="20261213014000 +0900">
+    <title lang="ko">한 컷의 비밀(57회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120817064218161702050597564.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213014000 +0900" stop="20261213031000 +0900">
+    <title lang="ko">스피드퀸(2회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120220251617655216047034552.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213031000 +0900" stop="20261213044000 +0900">
+    <title lang="ko">어른왕자(2회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120800420118102621521501763.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213044000 +0900" stop="20261213050000 +0900">
+    <title lang="ko">TV CHOSUN 재난특집(1716회)</title>
+    <desc lang="ko">본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213050000 +0900" stop="20261213060000 +0900">
+    <title lang="ko">질병의 법칙 특별판(23회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213060000 +0900" stop="20261213070000 +0900">
+    <title lang="ko">메디컬 스토리 주어진 시간(35회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120420461417829274151590165.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213070000 +0900" stop="20261213073000 +0900">
+    <title lang="ko">건강박사 옹달쌤(37회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026092719141711948557520442596.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213073000 +0900" stop="20261213083000 +0900">
+    <title lang="ko">[TV CHOSUN 건강다큐] 뼈가 약해지는 진짜 이유(21회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121117263718422097957506555.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213083000 +0900" stop="20261213094000 +0900">
+    <title lang="ko">어떻게 살 것인가?(101회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121119102618428326788676174.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213094000 +0900" stop="20261213105000 +0900">
+    <title lang="ko">인생의 연장전 특별판(95회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_1_active.png" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213105000 +0900" stop="20261213120000 +0900">
+    <title lang="ko">엄마의 봄날(587회)</title>
+    <desc lang="ko">본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121114294118411481319593577.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213120000 +0900" stop="20261213130000 +0900">
+    <title lang="ko">나누는 행복 희망플러스(14회)</title>
+    <desc lang="ko">재방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120414575817808378847285888.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213130000 +0900" stop="20261213140000 +0900">
+    <title lang="ko">직장인대호(3회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121114574918413170010928709.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213140000 +0900" stop="20261213152000 +0900">
+    <title lang="ko">시사팩트 플러스</title>
+    <desc lang="ko">생방 · 본방 · 자막 · 수어 · 수어+ · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202606171010463103146032023733.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213152000 +0900" stop="20261213160000 +0900">
+    <title lang="ko">천만기인쇼 특별판(3회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026101319484013333020193372880.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213160000 +0900" stop="20261213170000 +0900">
+    <title lang="ko">화끈한 사이(2회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121116460918419669420574366.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213170000 +0900" stop="20261213190000 +0900">
+    <title lang="ko">미스&amp;미스터 불타는 금요일(1회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121201362218451482851173677.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213190000 +0900" stop="20261213195000 +0900">
+    <title lang="ko">TV CHOSUN 뉴스7</title>
+    <desc lang="ko">생방 · 본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026103017404814794148848969207.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213195000 +0900" stop="20261213222000 +0900">
+    <title lang="ko">미스트롯 포유(28회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026121019171318342333417506941.jpg" />
+  </programme>
+  <programme channel="TVChosun.kr@tvchosun" start="20261213222000 +0900" stop="20261214000000 +0900">
+    <title lang="ko">어른왕자(2회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120800420118102621521501763.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212003000 +0900" stop="20261212014000 +0900">
+    <title lang="ko">천만기인쇼 베스트(10회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212014000 +0900" stop="20261212030000 +0900">
+    <title lang="ko">[TV CHOSUN 월화 미니시리즈] 다음생은 없으니까(1회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2025111109574426500908213970394.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212030000 +0900" stop="20261212040000 +0900">
+    <title lang="ko">싱싱고향별곡(292회)</title>
+    <desc lang="ko">본방 · HD · 해설 · ALL</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212040000 +0900" stop="20261212050000 +0900">
+    <title lang="ko">눈에 띄는 그녀들 시즌7(5회)</title>
+    <desc lang="ko">본방 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212050000 +0900" stop="20261212060000 +0900">
+    <title lang="ko">NEW 코리아 헌터(52회)</title>
+    <desc lang="ko">재방 · 자막 · 수어 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2017052921012955041932768259024.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212060000 +0900" stop="20261212070000 +0900">
+    <title lang="ko">NEW 코리아 헌터(53회)</title>
+    <desc lang="ko">재방 · 자막 · 수어 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2017060520574055646503742128720.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212070000 +0900" stop="20261212080000 +0900">
+    <title lang="ko">식객 허영만의 백반기행(230회)</title>
+    <desc lang="ko">재방 · 자막 · 수어 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2024011222055019882849469318451.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212080000 +0900" stop="20261212093000 +0900">
+    <title lang="ko">어른왕자(2회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120800420118102621521501763.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212093000 +0900" stop="20261212113000 +0900">
+    <title lang="ko">트롯 올스타전 수요일 밤에(16회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2025080619271218154276116399225.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212113000 +0900" stop="20261212133000 +0900">
+    <title lang="ko">미스터트롯2 리플레이(17회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212133000 +0900" stop="20261212153000 +0900">
+    <title lang="ko">미스트롯 포유(27회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120319235917737939486090170.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212153000 +0900" stop="20261212173000 +0900">
+    <title lang="ko">금타는 금요일(48회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120501050217844802616310227.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212173000 +0900" stop="20261212190000 +0900">
+    <title lang="ko">천만기인쇼(10회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120120485617570236489125929.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212190000 +0900" stop="20261212203000 +0900">
+    <title lang="ko">미스트롯 포유(27회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120319235917737939486090170.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212203000 +0900" stop="20261212223000 +0900">
+    <title lang="ko">금타는 금요일(48회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120501050217844802616310227.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261212223000 +0900" stop="20261213003000 +0900">
+    <title lang="ko">미스트롯3 리플레이(3회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213003000 +0900" stop="20261213014000 +0900">
+    <title lang="ko">트롯 뮤비 팡팡(19회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026101914105313831153582298315.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213014000 +0900" stop="20261213030000 +0900">
+    <title lang="ko">[TV CHOSUN 월화 미니시리즈] 다음생은 없으니까(2회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2025111113041326512096648499212.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213030000 +0900" stop="20261213040000 +0900">
+    <title lang="ko">싱싱고향별곡(293회)</title>
+    <desc lang="ko">본방 · HD · 해설 · ALL</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213040000 +0900" stop="20261213050000 +0900">
+    <title lang="ko">눈에 띄는 그녀들 시즌7(6회)</title>
+    <desc lang="ko">본방 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213050000 +0900" stop="20261213060000 +0900">
+    <title lang="ko">엄마의 봄날(585회)</title>
+    <desc lang="ko">재방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112714361817202278249999562.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213060000 +0900" stop="20261213070000 +0900">
+    <title lang="ko">엄마의 봄날(586회)</title>
+    <desc lang="ko">본방 · 자막 · HD · ALL</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120413311117803171218895719.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213070000 +0900" stop="20261213080000 +0900">
+    <title lang="ko">식객 허영만의 백반기행(231회)</title>
+    <desc lang="ko">재방 · 자막 · 수어 · HD · 해설 · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2024011921243820485177683823819.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213080000 +0900" stop="20261213093000 +0900">
+    <title lang="ko">천만기인쇼(10회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120120485617570236489125929.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213093000 +0900" stop="20261213113000 +0900">
+    <title lang="ko">트롯 올스타전 수요일 밤에(17회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2025081320353018763174473526293.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213113000 +0900" stop="20261213133000 +0900">
+    <title lang="ko">미스터트롯2 리플레이(18회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213133000 +0900" stop="20261213153000 +0900">
+    <title lang="ko">스피드퀸(1회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112519500917048309916052319.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213153000 +0900" stop="20261213170000 +0900">
+    <title lang="ko">금타는 금요일(47회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112722344617230986478419595.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213170000 +0900" stop="20261213190000 +0900">
+    <title lang="ko">금타는 금요일(48회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120501050217844802616310227.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213190000 +0900" stop="20261213210000 +0900">
+    <title lang="ko">스피드퀸(2회)</title>
+    <desc lang="ko">본방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120220251617655216047034552.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213210000 +0900" stop="20261213223000 +0900">
+    <title lang="ko">미스트롯 포유(27회)</title>
+    <desc lang="ko">재방 · 자막 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120319235917737939486090170.jpg" />
+  </programme>
+  <programme channel="TVChosun2.kr@tvchosun" start="20261213223000 +0900" stop="20261214003000 +0900">
+    <title lang="ko">미스트롯3 리플레이(4회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_2_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212001000 +0900" stop="20261212014000 +0900">
+    <title lang="ko">이제 혼자다(10회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2024111214491146208657537076291.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212014000 +0900" stop="20261212022000 +0900">
+    <title lang="ko">식객 허영만의 백반기행 특별판(308회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212022000 +0900" stop="20261212034000 +0900">
+    <title lang="ko">[TV CHOSUN 주말미니시리즈] 컨피던스맨KR(11회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2025081214182918654153240880643.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212034000 +0900" stop="20261212050000 +0900">
+    <title lang="ko">[TV CHOSUN 주말미니시리즈] 컨피던스맨KR(12회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2025081214182918654153240880643.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212050000 +0900" stop="20261212055000 +0900">
+    <title lang="ko">장수상회(192회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026111809211116405771476853201.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212055000 +0900" stop="20261212072000 +0900">
+    <title lang="ko">트롯 키친 달리는 디너쇼(3회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026101922032513859505366360921.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212072000 +0900" stop="20261212082000 +0900">
+    <title lang="ko">식객 허영만의 백반기행(350회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202605301839031578444000747718.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212082000 +0900" stop="20261212095000 +0900">
+    <title lang="ko">K-트롯 진선미 환상의 무대(6회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026091419243610825976385797577.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212095000 +0900" stop="20261212112000 +0900">
+    <title lang="ko">천만기인쇼(7회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026111019193615750476109728364.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212112000 +0900" stop="20261212130000 +0900">
+    <title lang="ko">금타는 금요일(46회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112101221516636235587327393.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212130000 +0900" stop="20261212150000 +0900">
+    <title lang="ko">금타는 금요일(47회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112722344617230986478419595.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212150000 +0900" stop="20261212163000 +0900">
+    <title lang="ko">미스트롯 포유(27회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120319235917737939486090170.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212163000 +0900" stop="20261212183000 +0900">
+    <title lang="ko">스피드퀸(2회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120220251617655216047034552.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212183000 +0900" stop="20261212200000 +0900">
+    <title lang="ko">트롯 키친 달리는 디너쇼(8회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112818511417303974222331367.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212200000 +0900" stop="20261212220000 +0900">
+    <title lang="ko">트롯랭킹쇼 찐이야(130회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202502051523492414873440371084.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261212220000 +0900" stop="20261213000000 +0900">
+    <title lang="ko">금타는 금요일(48회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120501050217844802616310227.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213000000 +0900" stop="20261213014000 +0900">
+    <title lang="ko">미스트롯 포유(27회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120319235917737939486090170.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213014000 +0900" stop="20261213024000 +0900">
+    <title lang="ko">알콩달콩(347회)</title>
+    <desc lang="ko">본방 · HD · 12</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112618175317129173197085479.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213024000 +0900" stop="20261213035000 +0900">
+    <title lang="ko">내 멋대로-과몰입클럽 베스트(3회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213035000 +0900" stop="20261213050000 +0900">
+    <title lang="ko">내 멋대로-과몰입클럽 베스트(4회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213050000 +0900" stop="20261213055000 +0900">
+    <title lang="ko">장수상회(193회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120210112817618388432764245.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213055000 +0900" stop="20261213065000 +0900">
+    <title lang="ko">퍼펙트 라이프 (307회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026111114325115819671933042372.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213065000 +0900" stop="20261213082000 +0900">
+    <title lang="ko">뽕숭아학당 (53회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213082000 +0900" stop="20261213102000 +0900">
+    <title lang="ko">미스터트롯3 갈라쇼(1회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202503202337256159689499825992.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213102000 +0900" stop="20261213115000 +0900">
+    <title lang="ko">금타는 금요일(47회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026112722344617230986478419595.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213115000 +0900" stop="20261213133000 +0900">
+    <title lang="ko">금타는 금요일(48회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120501050217844802616310227.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213133000 +0900" stop="20261213144000 +0900">
+    <title lang="ko">미스트롯 포유 베스트(11회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213144000 +0900" stop="20261213162000 +0900">
+    <title lang="ko">스피드퀸(3회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120919561618258276590218126.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213162000 +0900" stop="20261213180000 +0900">
+    <title lang="ko">어른왕자(1회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120100002017495320651517187.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213180000 +0900" stop="20261213200000 +0900">
+    <title lang="ko">미스트롯3 - TOP7 완전 정복(1회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2024041900201428271716151931060.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213200000 +0900" stop="20261213220000 +0900">
+    <title lang="ko">천만기인쇼 스페셜(1회)</title>
+    <desc lang="ko">본방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/res/img/content/tvchosun_logo_3_active.png" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213220000 +0900" stop="20261213234000 +0900">
+    <title lang="ko">어른왕자(2회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/2026120800420118102621521501763.jpg" />
+  </programme>
+  <programme channel="TVChosun3.kr@tvchosun" start="20261213234000 +0900" stop="20261214011000 +0900">
+    <title lang="ko">조선의 사랑꾼(128회)</title>
+    <desc lang="ko">재방 · HD · 15</desc>
+    <icon src="https://img.tvchosun.com/upload_img/broad_image/202606292309304186670669364831.jpg" />
+  </programme>
+</tv>

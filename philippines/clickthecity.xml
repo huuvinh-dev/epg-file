@@ -1,0 +1,697 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="clickthecity">
+  <channel id="GMA.ph@clickthecity">
+    <display-name lang="en">GMA</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch2.png" />
+  </channel>
+  <channel id="PTV.ph@clickthecity">
+    <display-name lang="en">PTV</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch4.png" />
+  </channel>
+  <channel id="TV5.ph@clickthecity">
+    <display-name lang="en">TV5</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch5.png" />
+  </channel>
+  <channel id="IBCTV13.ph@clickthecity">
+    <display-name lang="en">IBC TV 13</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch7.png" />
+  </channel>
+  <channel id="ANC.ph@clickthecity">
+    <display-name lang="en">ANC</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch13.png" />
+  </channel>
+  <channel id="CinemaOne.ph@clickthecity">
+    <display-name lang="en">Cinema One</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch82.png" />
+  </channel>
+  <channel id="AXN.ph@clickthecity">
+    <display-name lang="en">AXN</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch126.png" />
+  </channel>
+  <channel id="Net25.ph@clickthecity">
+    <display-name lang="en">Net 25</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch133.png" />
+  </channel>
+  <channel id="SolarFlix.ph@clickthecity">
+    <display-name lang="en">Solar Flix</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch137.png" />
+  </channel>
+  <channel id="PBO.ph@clickthecity">
+    <display-name lang="en">PBO</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch142.png" />
+  </channel>
+  <channel id="GTV.ph@clickthecity">
+    <display-name lang="en">GTV</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch143.png" />
+  </channel>
+  <channel id="VIVACinema.ph@clickthecity">
+    <display-name lang="en">VIVA Cinema</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch155.png" />
+  </channel>
+  <channel id="History.ph@clickthecity">
+    <display-name lang="en">History</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch162.png" />
+  </channel>
+  <channel id="CrimeInvestigation.ph@clickthecity">
+    <display-name lang="en">Crime Investigation</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch163.png" />
+  </channel>
+  <channel id="Animax.ph@clickthecity">
+    <display-name lang="en">Animax</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch168.png" />
+  </channel>
+  <channel id="JeepneyTV.ph@clickthecity">
+    <display-name lang="en">Jeepney TV</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch179.png" />
+  </channel>
+  <channel id="RockEntertainment.ph@clickthecity">
+    <display-name lang="en">Rock Entertainment</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch180.png" />
+  </channel>
+  <channel id="CelestialMoviesPinoy.ph@clickthecity">
+    <display-name lang="en">Celestial Movies Pinoy</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch181.png" />
+  </channel>
+  <channel id="KapamilyaChannel.ph@clickthecity">
+    <display-name lang="en">Kapamilya Channel</display-name>
+    <icon src="https://www.clickthecity.com/img/tv/ch184.png" />
+  </channel>
+  <channel id="a2zChannel11.ph@clickthecity">
+    <display-name lang="en">a2z Channel 11</display-name>
+  </channel>
+  <programme channel="GMA.ph@clickthecity" start="20261212160500 +0800" stop="20261212164500 +0800">
+    <title lang="en">Barangay Love Stories</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212164500 +0800" stop="20261212173000 +0800">
+    <title lang="en">Farm to Table</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212173000 +0800" stop="20261212181500 +0800">
+    <title lang="en">24 Oras Weekend</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212181500 +0800" stop="20261212191500 +0800">
+    <title lang="en">Pinoy Big Brother Collab Edition 3.0</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212191500 +0800" stop="20261212201500 +0800">
+    <title lang="en">Pepito Manaloto: Tuloy Ang Kuwento</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212201500 +0800" stop="20261212213000 +0800">
+    <title lang="en">Magpakailanman</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212213000 +0800" stop="20261212221500 +0800">
+    <title lang="en">Daig Kayo Ng Lola Ko</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212221500 +0800" stop="20261212230000 +0800">
+    <title lang="en">I-Witness</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212230000 +0800" stop="20261212233000 +0800">
+    <title lang="en">Reporter's Notebook</title>
+  </programme>
+  <programme channel="GMA.ph@clickthecity" start="20261212233000 +0800" stop="20261213013000 +0800">
+    <title lang="en">The Baker King</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212163000 +0800" stop="20261212170000 +0800">
+    <title lang="en">Patubig sa Bagong Pilipinas</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Pag-usapan Natin with Oscar Orbos</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212180000 +0800" stop="20261212190000 +0800">
+    <title lang="en">Ulat Bayan Weekend</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212190000 +0800" stop="20261212200000 +0800">
+    <title lang="en">Health @ Home</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212200000 +0800" stop="20261212210000 +0800">
+    <title lang="en">Iskoolmates</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212210000 +0800" stop="20261212213000 +0800">
+    <title lang="en">Code Red</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212213000 +0800" stop="20261212223000 +0800">
+    <title lang="en">Malacanang Press Briefing</title>
+  </programme>
+  <programme channel="PTV.ph@clickthecity" start="20261212223000 +0800" stop="20261213003000 +0800">
+    <title lang="en">Jesus Miracle Crusade</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212151000 +0800" stop="20261212170000 +0800">
+    <title lang="en">Cine Cinco Hit Na Hit</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Frontline Pilipinas Weekend</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212180000 +0800" stop="20261212193000 +0800">
+    <title lang="en">Vibe Plus</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212193000 +0800" stop="20261212203000 +0800">
+    <title lang="en">Kapamilya Deal Or No Deal</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212203000 +0800" stop="20261212213000 +0800">
+    <title lang="en">Maalaala Mo Kaya</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212213000 +0800" stop="20261212223000 +0800">
+    <title lang="en">Matteo G Primetime</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212223000 +0800" stop="20261212233000 +0800">
+    <title lang="en">America's Got Talent 20</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261212233000 +0800" stop="20261213000000 +0800">
+    <title lang="en">In Touch with Dr. Charles Stanley</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="en">The Men's Room</title>
+  </programme>
+  <programme channel="TV5.ph@clickthecity" start="20261213003000 +0800" stop="20261213023000 +0800">
+    <title lang="en">Oras Ng Himala</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212163000 +0800" stop="20261212170000 +0800">
+    <title lang="en">Talents Academy</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212170000 +0800" stop="20261212171500 +0800">
+    <title lang="en">PCSO Lottery Draw</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212171500 +0800" stop="20261212174500 +0800">
+    <title lang="en">Masters of the Game</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212174500 +0800" stop="20261212180000 +0800">
+    <title lang="en">Sharing ASEAN</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212180000 +0800" stop="20261212190000 +0800">
+    <title lang="en">Balitaktakan: Tinig Ng Kinabukasan</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212190000 +0800" stop="20261212200000 +0800">
+    <title lang="en">Congress TV</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="en">Voices Of Hope</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212203000 +0800" stop="20261212210000 +0800">
+    <title lang="en">PBBM - RTVM</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212210000 +0800" stop="20261212213000 +0800">
+    <title lang="en">PCSO Lottery Draw</title>
+  </programme>
+  <programme channel="IBCTV13.ph@clickthecity" start="20261212213000 +0800" stop="20261212233000 +0800">
+    <title lang="en">PBBM - RTVM</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212163000 +0800" stop="20261212171500 +0800">
+    <title lang="en">Maaram Isla Ng Panay</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212171500 +0800" stop="20261212181500 +0800">
+    <title lang="en">TV Patrol Weekend</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212181500 +0800" stop="20261212183000 +0800">
+    <title lang="en">Gourmet Takeaway</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212183000 +0800" stop="20261212190000 +0800">
+    <title lang="en">LSS: The Martin Nievera Show</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="en">At The Moment</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212193000 +0800" stop="20261212200000 +0800">
+    <title lang="en">My Italy with Margarita</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212200000 +0800" stop="20261212203000 +0800">
+    <title lang="en">Mobil 1 The Grid</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212203000 +0800" stop="20261212210000 +0800">
+    <title lang="en">Rev</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212210000 +0800" stop="20261212213000 +0800">
+    <title lang="en">The World Tonight</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212213000 +0800" stop="20261212220000 +0800">
+    <title lang="en">Executive Class</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212220000 +0800" stop="20261212230000 +0800">
+    <title lang="en">Asian Le Mans Series</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261212230000 +0800" stop="20261213000000 +0800">
+    <title lang="en">Metabeats</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="en">The World Tonight</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213003000 +0800" stop="20261213010000 +0800">
+    <title lang="en">Local Legends</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213010000 +0800" stop="20261213013000 +0800">
+    <title lang="en">Tao Po!</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="en">At The Moment</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213020000 +0800" stop="20261213030000 +0800">
+    <title lang="en">24x24</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213030000 +0800" stop="20261213033000 +0800">
+    <title lang="en">On Cue</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213033000 +0800" stop="20261213040000 +0800">
+    <title lang="en">LSS: The Martin Nievera Show</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213040000 +0800" stop="20261213043000 +0800">
+    <title lang="en">G Diaries: Stronger Together</title>
+  </programme>
+  <programme channel="ANC.ph@clickthecity" start="20261213043000 +0800" stop="20261213063000 +0800">
+    <title lang="en">My Italy with Margarita</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261212160000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Beauty and the Bestie</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261212180000 +0800" stop="20261212190000 +0800">
+    <title lang="en">The B Side</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261212190000 +0800" stop="20261212210000 +0800">
+    <title lang="en">A Second Chance</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261212210000 +0800" stop="20261212230000 +0800">
+    <title lang="en">Asero</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261212230000 +0800" stop="20261213010000 +0800">
+    <title lang="en">Can We Still Be Friends</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261213010000 +0800" stop="20261213030000 +0800">
+    <title lang="en">Nardong Putik Version II</title>
+  </programme>
+  <programme channel="CinemaOne.ph@clickthecity" start="20261213030000 +0800" stop="20261213050000 +0800">
+    <title lang="en">Ronda</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212143000 +0800" stop="20261212170000 +0800">
+    <title lang="en">Taiwan Professional Basketball League 2026-27</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Cyril: Simply Magic</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212180000 +0800" stop="20261212190000 +0800">
+    <title lang="en">Hudson &amp; Rex (Season 7)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212190000 +0800" stop="20261212200000 +0800">
+    <title lang="en">NCIS: Origins (Season 2)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212200000 +0800" stop="20261212210000 +0800">
+    <title lang="en">NCIS: Origins (Season 2)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212210000 +0800" stop="20261212215500 +0800">
+    <title lang="en">The Rainmaker (Season 2)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212215500 +0800" stop="20261212225000 +0800">
+    <title lang="en">Private Eyes 2</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212225000 +0800" stop="20261212234500 +0800">
+    <title lang="en">Private Eyes 2</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261212234500 +0800" stop="20261213004000 +0800">
+    <title lang="en">The Rainmaker (Season 2)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261213004000 +0800" stop="20261213024000 +0800">
+    <title lang="en">Seraphim Falls</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261213024000 +0800" stop="20261213033000 +0800">
+    <title lang="en">Coroner (Season 4)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261213033000 +0800" stop="20261213042000 +0800">
+    <title lang="en">FBI: International (Season 4)</title>
+  </programme>
+  <programme channel="AXN.ph@clickthecity" start="20261213042000 +0800" stop="20261213062000 +0800">
+    <title lang="en">FBI: International (Season 4)</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212160000 +0800" stop="20261212170000 +0800">
+    <title lang="en">Mata Ng Agila Weekend</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212170000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Landmarks</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212180000 +0800" stop="20261212190000 +0800">
+    <title lang="en">Responde: Mata Ng Mamamayan</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212190000 +0800" stop="20261212200000 +0800">
+    <title lang="en">May For Ever</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212200000 +0800" stop="20261212210000 +0800">
+    <title lang="en">Oh No, Its B.O.!</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212210000 +0800" stop="20261212230000 +0800">
+    <title lang="en">Sine Throwback</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261212230000 +0800" stop="20261213000000 +0800">
+    <title lang="en">Letters and Music</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213000000 +0800" stop="20261213003000 +0800">
+    <title lang="en">That's in the Bible</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213003000 +0800" stop="20261213010000 +0800">
+    <title lang="en">A Mensagem</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213010000 +0800" stop="20261213013000 +0800">
+    <title lang="en">INC international Edition</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213013000 +0800" stop="20261213020000 +0800">
+    <title lang="en">Gabay Sa Mabuting Asal</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213020000 +0800" stop="20261213023000 +0800">
+    <title lang="en">Executive News Feature</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213023000 +0800" stop="20261213033000 +0800">
+    <title lang="en">INCinema</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213033000 +0800" stop="20261213040000 +0800">
+    <title lang="en">Turning Point</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213040000 +0800" stop="20261213043000 +0800">
+    <title lang="en">Trabaho Ko To</title>
+  </programme>
+  <programme channel="Net25.ph@clickthecity" start="20261213043000 +0800" stop="20261213063000 +0800">
+    <title lang="en">INC Giving Show</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261212130000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Rebelde</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261212180000 +0800" stop="20261212200000 +0800">
+    <title lang="en">Return Of The Street Fighter</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261212200000 +0800" stop="20261212220000 +0800">
+    <title lang="en">Expressway</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261212220000 +0800" stop="20261213000000 +0800">
+    <title lang="en">Sex Ed</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261213000000 +0800" stop="20261213020000 +0800">
+    <title lang="en">The Operator</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261213020000 +0800" stop="20261213040000 +0800">
+    <title lang="en">Beep Beep Minika</title>
+  </programme>
+  <programme channel="SolarFlix.ph@clickthecity" start="20261213040000 +0800" stop="20261213060000 +0800">
+    <title lang="en">Killer In The House</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261212150000 +0800" stop="20261212170000 +0800">
+    <title lang="en">Unforgettable</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261212170000 +0800" stop="20261212190000 +0800">
+    <title lang="en">Maria</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261212190000 +0800" stop="20261212193000 +0800">
+    <title lang="en">Anong Ganap?</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261212193000 +0800" stop="20261212213000 +0800">
+    <title lang="en">Nokturno</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261212213000 +0800" stop="20261212233000 +0800">
+    <title lang="en">Hindi Tayo Pwede</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261212233000 +0800" stop="20261213013000 +0800">
+    <title lang="en">Annie B.</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261213013000 +0800" stop="20261213030000 +0800">
+    <title lang="en">Wanted G.R.O.</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261213030000 +0800" stop="20261213043000 +0800">
+    <title lang="en">Saplot</title>
+  </programme>
+  <programme channel="PBO.ph@clickthecity" start="20261213043000 +0800" stop="20261213063000 +0800">
+    <title lang="en">Siquijor, Mystic Island</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212154500 +0800" stop="20261212173000 +0800">
+    <title lang="en">Afternoon Movie Break</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212173000 +0800" stop="20261212181500 +0800">
+    <title lang="en">24 Oras Weekend</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212181500 +0800" stop="20261212201500 +0800">
+    <title lang="en">G! Flicks</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212201500 +0800" stop="20261212210000 +0800">
+    <title lang="en">Pinas Sarap</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212210000 +0800" stop="20261212214500 +0800">
+    <title lang="en">Good News</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212214500 +0800" stop="20261212223000 +0800">
+    <title lang="en">Daig Kayo Ng Lola Ko</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212223000 +0800" stop="20261212231500 +0800">
+    <title lang="en">Celeste: Unscripted</title>
+  </programme>
+  <programme channel="GTV.ph@clickthecity" start="20261212231500 +0800" stop="20261213011500 +0800">
+    <title lang="en">Midnight Museum</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261212160000 +0800" stop="20261212180000 +0800">
+    <title lang="en">Wanted: Perfect Mother</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261212180000 +0800" stop="20261212200000 +0800">
+    <title lang="en">Ang Erpat Kong Astig</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261212200000 +0800" stop="20261212220000 +0800">
+    <title lang="en">Pusong Mamon</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261212220000 +0800" stop="20261213000000 +0800">
+    <title lang="en">Anak ni Boy Negro</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261213000000 +0800" stop="20261213021500 +0800">
+    <title lang="en">Forgive And Forget</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261213021500 +0800" stop="20261213040000 +0800">
+    <title lang="en">Sa Bawat Tunog Ng Kampana</title>
+  </programme>
+  <programme channel="VIVACinema.ph@clickthecity" start="20261213040000 +0800" stop="20261213060000 +0800">
+    <title lang="en">Sabong</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212162000 +0800" stop="20261212172000 +0800">
+    <title lang="en">The Pickers S26</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212172000 +0800" stop="20261212181500 +0800">
+    <title lang="en">Ancient Aliens S16</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212181500 +0800" stop="20261212191000 +0800">
+    <title lang="en">Secrets Declassified With David Duchovny S2</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212191000 +0800" stop="20261212200500 +0800">
+    <title lang="en">The UnBelievable With Dan Aykroyd S2</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212200500 +0800" stop="20261212210000 +0800">
+    <title lang="en">The UnXplained With William Shatner S8</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212210000 +0800" stop="20261212215500 +0800">
+    <title lang="en">All Things Durian</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212215500 +0800" stop="20261212225000 +0800">
+    <title lang="en">Ancient Aliens S16</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212225000 +0800" stop="20261212234500 +0800">
+    <title lang="en">Mountain Men S14</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261212234500 +0800" stop="20261213004000 +0800">
+    <title lang="en">Lost U-Boats Of WWII</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261213004000 +0800" stop="20261213013500 +0800">
+    <title lang="en">The UnXplained With William Shatner S8</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261213013500 +0800" stop="20261213023000 +0800">
+    <title lang="en">Ancient Aliens S16</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261213023000 +0800" stop="20261213032500 +0800">
+    <title lang="en">Mountain Men S14</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261213032500 +0800" stop="20261213042000 +0800">
+    <title lang="en">Secrets Declassified With David Duchovny S2</title>
+  </programme>
+  <programme channel="History.ph@clickthecity" start="20261213042000 +0800" stop="20261213062000 +0800">
+    <title lang="en">The UnBelievable With Dan Aykroyd S2</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212160000 +0800" stop="20261212165000 +0800">
+    <title lang="en">Sleeping With A Killer S2</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212165000 +0800" stop="20261212174000 +0800">
+    <title lang="en">Interrogation Raw S2</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212174000 +0800" stop="20261212183000 +0800">
+    <title lang="en">Cold Case Files: DNA Speaks</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212183000 +0800" stop="20261212192500 +0800">
+    <title lang="en">Al Maunah: The Malaysian Arms Heist</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212192500 +0800" stop="20261212195000 +0800">
+    <title lang="en">K9 PD With Jim Belushi</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212195000 +0800" stop="20261212201500 +0800">
+    <title lang="en">Interrogation Cam</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212201500 +0800" stop="20261212210500 +0800">
+    <title lang="en">After The First 48 S15</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212210500 +0800" stop="20261212215500 +0800">
+    <title lang="en">Cold Case Files: Dead West</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212215500 +0800" stop="20261212224500 +0800">
+    <title lang="en">Cold Case Files: Murder In The Bayou</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212224500 +0800" stop="20261212233500 +0800">
+    <title lang="en">City Confidential S9</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261212233500 +0800" stop="20261213003500 +0800">
+    <title lang="en">My Ghost Story Asia S3</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261213003500 +0800" stop="20261213012500 +0800">
+    <title lang="en">Cold Case Files: Dead West</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261213012500 +0800" stop="20261213021500 +0800">
+    <title lang="en">Cold Case Files: Murder In The Bayou</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261213021500 +0800" stop="20261213031000 +0800">
+    <title lang="en">City Confidential S9</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261213031000 +0800" stop="20261213040500 +0800">
+    <title lang="en">Interrogation Raw S2</title>
+  </programme>
+  <programme channel="CrimeInvestigation.ph@clickthecity" start="20261213040500 +0800" stop="20261213060500 +0800">
+    <title lang="en">Cold Case Files: DNA Speaks</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261212160000 +0800" stop="20261212183000 +0800">
+    <title lang="en">The Foolish Angel Dances With The Devil</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261212183000 +0800" stop="20261212200000 +0800">
+    <title lang="en">Teasing Master Takagi-San Season 3</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261212200000 +0800" stop="20261212223000 +0800">
+    <title lang="en">Godzilla Minus One</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261212223000 +0800" stop="20261212233000 +0800">
+    <title lang="en">Why Raeliana Ended Up At The Duke's Mansion</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261212233000 +0800" stop="20261213000000 +0800">
+    <title lang="en">Fruits Basket Season 2</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261213000000 +0800" stop="20261213023000 +0800">
+    <title lang="en">Fruits Basket Season 2</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261213023000 +0800" stop="20261213040000 +0800">
+    <title lang="en">Grand Blue</title>
+  </programme>
+  <programme channel="Animax.ph@clickthecity" start="20261213040000 +0800" stop="20261213060000 +0800">
+    <title lang="en">OSHI NO KO Season 2</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261212163000 +0800" stop="20261212171500 +0800">
+    <title lang="en">Wansapanataym</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261212171500 +0800" stop="20261212181500 +0800">
+    <title lang="en">Oki Doki Doc</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261212181500 +0800" stop="20261212203000 +0800">
+    <title lang="en">Familia Zaragoza</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261212203000 +0800" stop="20261213000000 +0800">
+    <title lang="en">Sa Piling Mo</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261213000000 +0800" stop="20261213013000 +0800">
+    <title lang="en">ASAP Remix</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261213013000 +0800" stop="20261213040000 +0800">
+    <title lang="en">Darating Ang Umaga</title>
+  </programme>
+  <programme channel="JeepneyTV.ph@clickthecity" start="20261213040000 +0800" stop="20261213060000 +0800">
+    <title lang="en">The Better Half</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261212143000 +0800" stop="20261212165000 +0800">
+    <title lang="en">The Hunger Games</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261212165000 +0800" stop="20261212191000 +0800">
+    <title lang="en">The Hunger Games: Catching Fire</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261212191000 +0800" stop="20261212211500 +0800">
+    <title lang="en">Godzilla Minus One</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261212211500 +0800" stop="20261212230500 +0800">
+    <title lang="en">Daylight</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261212230500 +0800" stop="20261213012500 +0800">
+    <title lang="en">The Hunger Games</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261213012500 +0800" stop="20261213034500 +0800">
+    <title lang="en">The Hunger Games: Catching Fire</title>
+  </programme>
+  <programme channel="RockEntertainment.ph@clickthecity" start="20261213034500 +0800" stop="20261213054500 +0800">
+    <title lang="en">Dreamscape</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261212155000 +0800" stop="20261212173000 +0800">
+    <title lang="en">A Sealed Book</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261212173000 +0800" stop="20261212190000 +0800">
+    <title lang="en">Night Watch</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261212190000 +0800" stop="20261212203000 +0800">
+    <title lang="en">Burning Blood</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261212203000 +0800" stop="20261212221500 +0800">
+    <title lang="en">Panda Plan: The Magical Tribe</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261212221500 +0800" stop="20261213000000 +0800">
+    <title lang="en">The Lizard</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261213000000 +0800" stop="20261213022000 +0800">
+    <title lang="en">1921</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261213022000 +0800" stop="20261213040500 +0800">
+    <title lang="en">The Condemned</title>
+  </programme>
+  <programme channel="CelestialMoviesPinoy.ph@clickthecity" start="20261213040500 +0800" stop="20261213060500 +0800">
+    <title lang="en">Under Current</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212161500 +0800" stop="20261212170000 +0800">
+    <title lang="en">Tao Po!</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212170000 +0800" stop="20261212174500 +0800">
+    <title lang="en">SOCO</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212174500 +0800" stop="20261212184500 +0800">
+    <title lang="en">TV Patrol Sabado</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212184500 +0800" stop="20261212193000 +0800">
+    <title lang="en">Ibang Level 'To</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212193000 +0800" stop="20261212203000 +0800">
+    <title lang="en">Kapamilya Deal Or No Deal S6</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212203000 +0800" stop="20261212213000 +0800">
+    <title lang="en">Maalaala Mo Kaya</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212213000 +0800" stop="20261212223000 +0800">
+    <title lang="en">Matteo G Primetime</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261212223000 +0800" stop="20261213003000 +0800">
+    <title lang="en">Y-Speak 2.0</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261213003000 +0800" stop="20261213020000 +0800">
+    <title lang="en">Movie Central Presents</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261213020000 +0800" stop="20261213040000 +0800">
+    <title lang="en">Movie Central Presents</title>
+  </programme>
+  <programme channel="KapamilyaChannel.ph@clickthecity" start="20261213040000 +0800" stop="20261213060000 +0800">
+    <title lang="en">Movie Central Presents</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212161500 +0800" stop="20261212170000 +0800">
+    <title lang="en">Tao Po!</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212170000 +0800" stop="20261212174500 +0800">
+    <title lang="en">SOCO</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212174500 +0800" stop="20261212184500 +0800">
+    <title lang="en">TV Patrol Weekend</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212184500 +0800" stop="20261212193000 +0800">
+    <title lang="en">Ibang Level 'To</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212193000 +0800" stop="20261212203000 +0800">
+    <title lang="en">Kapamilya Deal Or No Deal S6</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212203000 +0800" stop="20261212213000 +0800">
+    <title lang="en">Maalaala Mo Kaya</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212213000 +0800" stop="20261212223000 +0800">
+    <title lang="en">Matteo G Primetime</title>
+  </programme>
+  <programme channel="a2zChannel11.ph@clickthecity" start="20261212223000 +0800" stop="20261213003000 +0800">
+    <title lang="en">Jesus The Healer</title>
+  </programme>
+</tv>

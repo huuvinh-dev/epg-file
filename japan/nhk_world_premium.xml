@@ -1,0 +1,1526 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="nhk_world_premium">
+  <channel id="NHKWorldPremium.jp@nhk_world_premium">
+    <display-name lang="ja">NHK World Premium</display-name>
+  </channel>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212002900 +0900" stop="20261212003000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212003000 +0900" stop="20261212011300 +0900">
+    <title lang="ja">【特選！時代劇】あきない世傳 金と銀3</title>
+    <sub-title lang="ja">（2）「仲間はずれ」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212011300 +0900" stop="20261212011500 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212011500 +0900" stop="20261212014000 +0900">
+    <title lang="ja">趣味の園芸</title>
+    <sub-title lang="ja">冬こそ！あでやかハボタン</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212014000 +0900" stop="20261212021000 +0900">
+    <title lang="ja">囲碁フォーカス</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212021000 +0900" stop="20261212023000 +0900">
+    <title lang="ja">中国語！ナビ</title>
+    <sub-title lang="ja">（34）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212023000 +0900" stop="20261212024000 +0900">
+    <title lang="ja">ミミクリーズ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212024000 +0900" stop="20261212024500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212024500 +0900" stop="20261212030000 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212030000 +0900" stop="20261212032500 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212032500 +0900" stop="20261212033000 +0900">
+    <title lang="ja">にっぽんカメラアイ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212033000 +0900" stop="20261212034500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（55）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212034500 +0900" stop="20261212042700 +0900">
+    <title lang="ja">クライマックス直前！「豊臣兄弟！」</title>
+    <sub-title lang="ja">吉岡里帆×池田鉄洋 スペシャルトークin大阪</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212042700 +0900" stop="20261212043200 +0900">
+    <title lang="ja">ウルトラ重機大図鑑</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212043200 +0900" stop="20261212043500 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212043500 +0900" stop="20261212045800 +0900">
+    <title lang="ja">うまいッ！</title>
+    <sub-title lang="ja">えびのうまみをギュッと凝縮 えびせんべい ～愛知・西尾市～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212045800 +0900" stop="20261212050000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212050000 +0900" stop="20261212051000 +0900">
+    <title lang="ja">テレビ体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212051000 +0900" stop="20261212052500 +0900">
+    <title lang="ja">さわやか自然百景</title>
+    <sub-title lang="ja">選 栗駒山 夏から秋</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212052500 +0900" stop="20261212055000 +0900">
+    <title lang="ja">【NHK地域局発】世界を味わう</title>
+    <sub-title lang="ja">令和に息づく南方熊楠</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212055000 +0900" stop="20261212055500 +0900">
+    <title lang="ja">ニッポン創世 神々の道をたどる 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212055500 +0900" stop="20261212060000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212060000 +0900" stop="20261212070000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212070000 +0900" stop="20261212075900 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212075900 +0900" stop="20261212080000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212080000 +0900" stop="20261212081500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">第11週</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212081500 +0900" stop="20261212090000 +0900">
+    <title lang="ja">チコちゃんに叱られる！</title>
+    <sub-title lang="ja">▽歌舞伎町？▽サンタクロース？▽すき焼き？</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212090000 +0900" stop="20261212092800 +0900">
+    <title lang="ja">ダーウィンが来た！</title>
+    <sub-title lang="ja">「よみがえれ！空の王者イヌワシ」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212092800 +0900" stop="20261212093000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212093000 +0900" stop="20261212100000 +0900">
+    <title lang="ja">ドキュメント72時間</title>
+    <sub-title lang="ja">家事代行 都会をゆく</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212100000 +0900" stop="20261212100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212100500 +0900" stop="20261212103300 +0900">
+    <title lang="ja">1分小説</title>
+    <sub-title lang="ja">川島明MC新番組！芸能人が600字のショート小説で競い合う</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212103300 +0900" stop="20261212110600 +0900">
+    <title lang="ja">有吉のお金発見 突撃！カネオくん</title>
+    <sub-title lang="ja">選 時代に合わせて進化！マネキンのヒミツ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212110600 +0900" stop="20261212113000 +0900">
+    <title lang="ja">うまいッ！</title>
+    <sub-title lang="ja">新たな挑戦応援企画！世界が認めた那須のチーズ 栃木・大田原市</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212113000 +0900" stop="20261212115000 +0900">
+    <title lang="ja">ドキュメント20min.</title>
+    <sub-title lang="ja">選 はじまりの空</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212115000 +0900" stop="20261212115600 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212115600 +0900" stop="20261212120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212120000 +0900" stop="20261212121500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212121500 +0900" stop="20261212124000 +0900">
+    <title lang="ja">探検ファクトリー</title>
+    <sub-title lang="ja">丈夫さと精度を徹底的に追及！東京・手帳工場</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212124000 +0900" stop="20261212124500 +0900">
+    <title lang="ja">ラーメンJAPAN 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212124500 +0900" stop="20261212130000 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">第11週</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212130000 +0900" stop="20261212130500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212130500 +0900" stop="20261212135000 +0900">
+    <title lang="ja">大河ドラマ「豊臣兄弟！」</title>
+    <sub-title lang="ja">（47）小田原攻め</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212135000 +0900" stop="20261212152000 +0900">
+    <title lang="ja">悪魔の手毬唄</title>
+    <sub-title lang="ja">前編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212152000 +0900" stop="20261212163300 +0900">
+    <title lang="ja">新プロジェクトＸ～挑戦者たち～</title>
+    <sub-title lang="ja">マンモス大輸送4,000キロ～極寒のシベリアから日本へ～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212163300 +0900" stop="20261212163500 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212163500 +0900" stop="20261212172500 +0900">
+    <title lang="ja">未解決事件</title>
+    <sub-title lang="ja">File.20 米軍関係事件～日米地位協定の深層～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212172500 +0900" stop="20261212173000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212173000 +0900" stop="20261212173500 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212173500 +0900" stop="20261212175900 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212175900 +0900" stop="20261212180000 +0900">
+    <title lang="ja">SDGsのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212180000 +0900" stop="20261212180500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212180500 +0900" stop="20261212183500 +0900">
+    <title lang="ja">所さん！事件ですよ</title>
+    <sub-title lang="ja">伊能忠敬界わいがトレンド！？令和の「歩く」新常識</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212183500 +0900" stop="20261212184500 +0900">
+    <title lang="ja">にほんごであそぼ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212184500 +0900" stop="20261212185500 +0900">
+    <title lang="ja">えいごであそぼ Meets the World</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212185500 +0900" stop="20261212190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212190000 +0900" stop="20261212193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212193000 +0900" stop="20261212200700 +0900">
+    <title lang="ja">ブラタモリ</title>
+    <sub-title lang="ja">大阪ベイエリア▼大阪の賑わいの秘密はベイエリアにあり！？</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212200700 +0900" stop="20261212205300 +0900">
+    <title lang="ja">新プロジェクトX ～挑戦者たち～</title>
+    <sub-title lang="ja">誕生 魔法のボールペン～化学者たち 50年の開発劇～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212205300 +0900" stop="20261212205500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212205500 +0900" stop="20261212210000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212210000 +0900" stop="20261212220000 +0900">
+    <title lang="ja">サタデーウオッチ9</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212220000 +0900" stop="20261212224400 +0900">
+    <title lang="ja">【土曜ドラマ】「眠狂四郎」</title>
+    <sub-title lang="ja">前編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212224400 +0900" stop="20261212224900 +0900">
+    <title lang="ja">グレートネイチャー5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212224900 +0900" stop="20261212225500 +0900">
+    <title lang="ja">さわやか自然百景5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212225500 +0900" stop="20261212230000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212230000 +0900" stop="20261212233000 +0900">
+    <title lang="ja">Venue101</title>
+    <sub-title lang="ja">紅白SPECIAL</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261212233000 +0900" stop="20261213010000 +0900">
+    <title lang="ja">悪魔の手毬唄</title>
+    <sub-title lang="ja">後編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213010000 +0900" stop="20261213013000 +0900">
+    <title lang="ja">NHKアカデミア</title>
+    <sub-title lang="ja">奥田知志（後編）“自分病”から“分けたら増える”に</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213013000 +0900" stop="20261213020000 +0900">
+    <title lang="ja">桂文枝の演芸図鑑</title>
+    <sub-title lang="ja">選 柳家権太楼 のだゆき 桂文枝</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213020000 +0900" stop="20261213020500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213020500 +0900" stop="20261213023000 +0900">
+    <title lang="ja">ゴー！ゴー！キッチン戦隊クックルン</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213023000 +0900" stop="20261213030000 +0900">
+    <title lang="ja">ニャンちゅう！宇宙！放送チュー！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213030000 +0900" stop="20261213032500 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213032500 +0900" stop="20261213033000 +0900">
+    <title lang="ja">no art, no life</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213033000 +0900" stop="20261213034500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">第11週</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213034500 +0900" stop="20261213043500 +0900">
+    <title lang="ja">NHKスペシャル</title>
+    <sub-title lang="ja">シリーズ超AI社会 第2集 創造性</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213043500 +0900" stop="20261213045500 +0900">
+    <title lang="ja">ドキュメント20min.</title>
+    <sub-title lang="ja">選 はじまりの空</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213045500 +0900" stop="20261213050000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213050000 +0900" stop="20261213051000 +0900">
+    <title lang="ja">あおきいろ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213051000 +0900" stop="20261213055600 +0900">
+    <title lang="ja">新プロジェクトX ～挑戦者たち～</title>
+    <sub-title lang="ja">誕生 魔法のボールペン～化学者たち 50年の開発劇～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213055600 +0900" stop="20261213060000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213060000 +0900" stop="20261213061000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213061000 +0900" stop="20261213065300 +0900">
+    <title lang="ja">【特選！時代劇】あきない世傳 金と銀3</title>
+    <sub-title lang="ja">（3）「藍染めの花火」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213065300 +0900" stop="20261213065500 +0900">
+    <title lang="ja">気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213065500 +0900" stop="20261213070000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213070000 +0900" stop="20261213074500 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213074500 +0900" stop="20261213075900 +0900">
+    <title lang="ja">さわやか自然百景</title>
+    <sub-title lang="ja">島根 隠岐諸島 島後</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213075900 +0900" stop="20261213080000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213080000 +0900" stop="20261213082500 +0900">
+    <title lang="ja">小さな旅</title>
+    <sub-title lang="ja">「私の鉄路 どこまでも ～広島県 庄原市～」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213082500 +0900" stop="20261213085000 +0900">
+    <title lang="ja">Dearにっぽん</title>
+    <sub-title lang="ja">描く、お母さんと私～熊本・人吉～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213085000 +0900" stop="20261213090000 +0900">
+    <title lang="ja">デザイン あ neo</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213090000 +0900" stop="20261213100000 +0900">
+    <title lang="ja">日曜討論</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213100000 +0900" stop="20261213100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213100500 +0900" stop="20261213102800 +0900">
+    <title lang="ja">明日をまもるナビ</title>
+    <sub-title lang="ja">（210）親子の命を守る“呼びかけ”とは？</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213102800 +0900" stop="20261213103000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213103000 +0900" stop="20261213110000 +0900">
+    <title lang="ja">サイエンスZERO</title>
+    <sub-title lang="ja">ノーベル賞2026 硤(そ)合憲三さんSP “ホモキラリティー”に魅せられて</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213110000 +0900" stop="20261213115000 +0900">
+    <title lang="ja">【プレミアムドラマ】今ここにある危機とぼくの好感度について</title>
+    <sub-title lang="ja">（アンコール）（3）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213115000 +0900" stop="20261213115600 +0900">
+    <title lang="ja">浮世絵EDO-LIFE</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213115600 +0900" stop="20261213120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213120000 +0900" stop="20261213121500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213121500 +0900" stop="20261213130000 +0900">
+    <title lang="ja">NHKのど自慢</title>
+    <sub-title lang="ja">山口から生放送！▽松崎しげる・島谷ひとみ ～シンフォニア岩国（山口県民文化ホールいわくに）から中継～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213130000 +0900" stop="20261213130500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213130500 +0900" stop="20261213143300 +0900">
+    <title lang="ja">新・BS日本のうた</title>
+    <sub-title lang="ja">▽演歌の魅力を楽しく伝えます！瀬川・島津・竹島・青山</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213143300 +0900" stop="20261213143500 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213143500 +0900" stop="20261213150000 +0900">
+    <title lang="ja">【NHK地域局発】世界を味わう</title>
+    <sub-title lang="ja">令和に息づく南方熊楠</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213150000 +0900" stop="20261213170000 +0900">
+    <title lang="ja">第54回全日本空手道選手権</title>
+    <sub-title lang="ja">（延伸の場合あり）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213170000 +0900" stop="20261213173000 +0900">
+    <title lang="ja">驚き！地球！グレートネイチャー</title>
+    <sub-title lang="ja">「大西洋誕生のスペクタクル」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213173000 +0900" stop="20261213180000 +0900">
+    <title lang="ja">おとうさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213180000 +0900" stop="20261213180500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213180500 +0900" stop="20261213184300 +0900">
+    <title lang="ja">有吉のお金発見 突撃！カネオくん</title>
+    <sub-title lang="ja">一年中、旬が味わえる！「イカ」お金のヒミツ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213184300 +0900" stop="20261213185800 +0900">
+    <title lang="ja">ノージーのひらめき工房</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213185800 +0900" stop="20261213190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213190000 +0900" stop="20261213193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213193000 +0900" stop="20261213195800 +0900">
+    <title lang="ja">ダーウィンが来た！</title>
+    <sub-title lang="ja">「クジラ300頭の大饗宴」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213195800 +0900" stop="20261213200000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213200000 +0900" stop="20261213210000 +0900">
+    <title lang="ja">大河ドラマ「豊臣兄弟！」</title>
+    <sub-title lang="ja">＜終＞（48）天下の先に</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213210000 +0900" stop="20261213211500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213211500 +0900" stop="20261213220000 +0900">
+    <title lang="ja">極上！鉄道ごはん旅</title>
+    <sub-title lang="ja">新潟の美味と豪華観光列車 編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213220000 +0900" stop="20261213225000 +0900">
+    <title lang="ja">【プレミアムドラマ】今ここにある危機とぼくの好感度について</title>
+    <sub-title lang="ja">（アンコール）（4）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213225000 +0900" stop="20261213225500 +0900">
+    <title lang="ja">さわやか自然百景5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213225500 +0900" stop="20261213230000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213230000 +0900" stop="20261213233000 +0900">
+    <title lang="ja">はやウタ</title>
+    <sub-title lang="ja">天童よしみ、氷川きよし、川野夏美、伊達悠太、二見颯一</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213233000 +0900" stop="20261213234000 +0900">
+    <title lang="ja">ダーウィンが来た！10min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213234000 +0900" stop="20261213234300 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213234300 +0900" stop="20261213234500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261213234500 +0900" stop="20261214003500 +0900">
+    <title lang="ja">サンデースポーツ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214003500 +0900" stop="20261214012000 +0900">
+    <title lang="ja">NHKのど自慢</title>
+    <sub-title lang="ja">山口から生放送！▽松崎しげる・島谷ひとみ ～シンフォニア岩国（山口県民文化ホールいわくに）から中継～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214012000 +0900" stop="20261214012500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214012500 +0900" stop="20261214013000 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214013000 +0900" stop="20261214030000 +0900">
+    <title lang="ja">ゆったり温泉ひとり旅</title>
+    <sub-title lang="ja">峰の絶景と恵み 飛騨・信州編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214030000 +0900" stop="20261214033000 +0900">
+    <title lang="ja">ヴィランの言い分</title>
+    <sub-title lang="ja">アリ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214033000 +0900" stop="20261214040000 +0900">
+    <title lang="ja">サイエンスZERO</title>
+    <sub-title lang="ja">救急医療の切り札！？“人工血液”への挑戦</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214040000 +0900" stop="20261214043000 +0900">
+    <title lang="ja">ギョギョッとサカナ★スター</title>
+    <sub-title lang="ja">イタチウオ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214043000 +0900" stop="20261214045700 +0900">
+    <title lang="ja">首都圏情報 ネタドリ！</title>
+    <sub-title lang="ja">あなたの疲れた脳“整えて”みませんか？</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214045700 +0900" stop="20261214050000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214050000 +0900" stop="20261214060000 +0900">
+    <title lang="ja">大河ドラマ「豊臣兄弟！」</title>
+    <sub-title lang="ja">＜終＞（48）天下の先に</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214060000 +0900" stop="20261214070000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214070000 +0900" stop="20261214080000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214080000 +0900" stop="20261214081500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（56）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214081500 +0900" stop="20261214095400 +0900">
+    <title lang="ja">あさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214095400 +0900" stop="20261214095500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214095500 +0900" stop="20261214100000 +0900">
+    <title lang="ja">みんなの体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214100000 +0900" stop="20261214100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214100500 +0900" stop="20261214105100 +0900">
+    <title lang="ja">新プロジェクトX ～挑戦者たち～</title>
+    <sub-title lang="ja">誕生 魔法のボールペン～化学者たち 50年の開発劇～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214105100 +0900" stop="20261214110500 +0900">
+    <title lang="ja">さわやか自然百景</title>
+    <sub-title lang="ja">島根 隠岐諸島 島後</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214110500 +0900" stop="20261214115000 +0900">
+    <title lang="ja">【ドラマ10】有罪、とAIは告げた</title>
+    <sub-title lang="ja">＜新＞前編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214115000 +0900" stop="20261214115500 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214115500 +0900" stop="20261214120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214120000 +0900" stop="20261214122000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214122000 +0900" stop="20261214122800 +0900">
+    <title lang="ja">みみより！解説</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214122800 +0900" stop="20261214123000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214123000 +0900" stop="20261214124500 +0900">
+    <title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title>
+    <sub-title lang="ja">（91）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214124500 +0900" stop="20261214130000 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（56）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214130000 +0900" stop="20261214130500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214130500 +0900" stop="20261214145000 +0900">
+    <title lang="ja">列島ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214145000 +0900" stop="20261214145500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214145500 +0900" stop="20261214150000 +0900">
+    <title lang="ja">名曲アルバム</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214150000 +0900" stop="20261214151000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214151000 +0900" stop="20261214155500 +0900">
+    <title lang="ja">SONGS</title>
+    <sub-title lang="ja">高畑充希 ▽竹内まりや・星野源・コブクロ小渕らが語る歌の魅力</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214155500 +0900" stop="20261214164000 +0900">
+    <title lang="ja">先人たちの底力 知恵泉（ちえいず）</title>
+    <sub-title lang="ja">最上義光 “北の関ヶ原”家康に天下をとらせた男</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214164000 +0900" stop="20261214171000 +0900">
+    <title lang="ja">小雪と発酵おばあちゃん</title>
+    <sub-title lang="ja">選 熊本 かずら豆腐の味噌漬け</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214171000 +0900" stop="20261214172000 +0900">
+    <title lang="ja">にほんごであそぼ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214172000 +0900" stop="20261214173500 +0900">
+    <title lang="ja">いないいないばあっ！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214173500 +0900" stop="20261214175900 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214175900 +0900" stop="20261214180000 +0900">
+    <title lang="ja">SDGsのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214180000 +0900" stop="20261214181000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214181000 +0900" stop="20261214182500 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214182500 +0900" stop="20261214185500 +0900">
+    <title lang="ja">ニャンちゅう！宇宙！放送チュー！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214185500 +0900" stop="20261214190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214190000 +0900" stop="20261214193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214193000 +0900" stop="20261214195700 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214195700 +0900" stop="20261214204300 +0900">
+    <title lang="ja">鶴瓶の家族に乾杯</title>
+    <sub-title lang="ja">2026年もありがとうSP 藤本美貴と青森八戸の旅 特別編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214204300 +0900" stop="20261214204500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214204500 +0900" stop="20261214210000 +0900">
+    <title lang="ja">首都圏ニュース845</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214210000 +0900" stop="20261214220000 +0900">
+    <title lang="ja">ニュースウオッチ9</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214220000 +0900" stop="20261214224500 +0900">
+    <title lang="ja">先人たちの底力 知恵泉（ちえいず）</title>
+    <sub-title lang="ja">選 柴田勝家 鬼と呼ばれた秩序の武将</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214224500 +0900" stop="20261214230000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">（29）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214230000 +0900" stop="20261214233000 +0900">
+    <title lang="ja">ねほりんぱほりん</title>
+    <sub-title lang="ja">3股5股する男女</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214233000 +0900" stop="20261214234000 +0900">
+    <title lang="ja">時論公論</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214234000 +0900" stop="20261214234500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261214234500 +0900" stop="20261215002900 +0900">
+    <title lang="ja">国際報道2026</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215002900 +0900" stop="20261215003000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215003000 +0900" stop="20261215003500 +0900">
+    <title lang="ja">きょうの料理ビギナーズ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215003500 +0900" stop="20261215004000 +0900">
+    <title lang="ja">きょうの料理ビギナーズ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215004000 +0900" stop="20261215004500 +0900">
+    <title lang="ja">きょうの料理ビギナーズ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215004500 +0900" stop="20261215011500 +0900">
+    <title lang="ja">すくすく子育て</title>
+    <sub-title lang="ja">“みんなで子育て”の新常識</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215011500 +0900" stop="20261215014000 +0900">
+    <title lang="ja">グレーテルのかまど</title>
+    <sub-title lang="ja">アイスランド 葉っぱのパンと13人のサンタ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215014000 +0900" stop="20261215021000 +0900">
+    <title lang="ja">日本の話芸</title>
+    <sub-title lang="ja">神田松鯉 講談「赤穂義士銘々伝より 神崎の詫び証文」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215021000 +0900" stop="20261215023000 +0900">
+    <title lang="ja">しあわせ気分のフランス語</title>
+    <sub-title lang="ja">（10）天空の村が受け継いだもの</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215023000 +0900" stop="20261215024000 +0900">
+    <title lang="ja">会話が続く！リアル旅英語</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215024000 +0900" stop="20261215024500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215024500 +0900" stop="20261215030000 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215030000 +0900" stop="20261215032500 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215032500 +0900" stop="20261215033000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215033000 +0900" stop="20261215034500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（56）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215034500 +0900" stop="20261215041200 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215041200 +0900" stop="20261215041500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215041500 +0900" stop="20261215050000 +0900">
+    <title lang="ja">鶴瓶の家族に乾杯</title>
+    <sub-title lang="ja">2026年もありがとうSP 藤本美貴と青森八戸の旅 特別編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215050000 +0900" stop="20261215051000 +0900">
+    <title lang="ja">テレビ体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215051000 +0900" stop="20261215052500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">見逃さないで！尿のSOS 血尿が出た！膀胱（ぼうこう）がんのサインかも</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215052500 +0900" stop="20261215055000 +0900">
+    <title lang="ja">趣味の園芸</title>
+    <sub-title lang="ja">ドハマリ人生 わたしの“ガチの園芸”～小竹幸子さん・山梨県北杜市～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215055000 +0900" stop="20261215055500 +0900">
+    <title lang="ja">趣味の園芸 京も一日陽だまり屋</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215055500 +0900" stop="20261215060000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215060000 +0900" stop="20261215070000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215070000 +0900" stop="20261215080000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215080000 +0900" stop="20261215081500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（57）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215081500 +0900" stop="20261215095400 +0900">
+    <title lang="ja">あさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215095400 +0900" stop="20261215095500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215095500 +0900" stop="20261215100000 +0900">
+    <title lang="ja">みんなの体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215100000 +0900" stop="20261215100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215100500 +0900" stop="20261215105000 +0900">
+    <title lang="ja">鶴瓶の家族に乾杯</title>
+    <sub-title lang="ja">2026年もありがとうSP 藤本美貴と青森八戸の旅 特別編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215105000 +0900" stop="20261215111700 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215111700 +0900" stop="20261215112000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215112000 +0900" stop="20261215115000 +0900">
+    <title lang="ja">ねほりんぱほりん</title>
+    <sub-title lang="ja">3股5股する男女</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215115000 +0900" stop="20261215115500 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215115500 +0900" stop="20261215120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215120000 +0900" stop="20261215122000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215122000 +0900" stop="20261215122800 +0900">
+    <title lang="ja">みみより！解説</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215122800 +0900" stop="20261215123000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215123000 +0900" stop="20261215124500 +0900">
+    <title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title>
+    <sub-title lang="ja">（92）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215124500 +0900" stop="20261215130000 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（57）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215130000 +0900" stop="20261215130500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215130500 +0900" stop="20261215145000 +0900">
+    <title lang="ja">列島ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215145000 +0900" stop="20261215145500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215145500 +0900" stop="20261215150000 +0900">
+    <title lang="ja">名曲アルバム</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215150000 +0900" stop="20261215151000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215151000 +0900" stop="20261215152500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">見逃さないで！尿のSOS 血尿が出た！膀胱（ぼうこう）がんのサインかも</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215152500 +0900" stop="20261215154000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">（29）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215154000 +0900" stop="20261215155000 +0900">
+    <title lang="ja">視点・論点</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215155000 +0900" stop="20261215162000 +0900">
+    <title lang="ja">ヴィランの言い分</title>
+    <sub-title lang="ja">アリ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215162000 +0900" stop="20261215164500 +0900">
+    <title lang="ja">小さな旅</title>
+    <sub-title lang="ja">「私の鉄路 どこまでも ～広島県 庄原市～」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215164500 +0900" stop="20261215170000 +0900">
+    <title lang="ja">ノージーのひらめき工房</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215170000 +0900" stop="20261215171000 +0900">
+    <title lang="ja">ピタゴラスイッチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215171000 +0900" stop="20261215172000 +0900">
+    <title lang="ja">えいごであそぼ Meets the World</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215172000 +0900" stop="20261215173500 +0900">
+    <title lang="ja">いないいないばあっ！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215173500 +0900" stop="20261215175900 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215175900 +0900" stop="20261215180000 +0900">
+    <title lang="ja">SDGsのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215180000 +0900" stop="20261215181000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215181000 +0900" stop="20261215182500 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215182500 +0900" stop="20261215185500 +0900">
+    <title lang="ja">天才てれびくんgrow</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215185500 +0900" stop="20261215190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215190000 +0900" stop="20261215193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215193000 +0900" stop="20261215195700 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215195700 +0900" stop="20261215204300 +0900">
+    <title lang="ja">アニマルドック</title>
+    <sub-title lang="ja">ゴリラ「霊長類最強」への進化</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215204300 +0900" stop="20261215204500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215204500 +0900" stop="20261215210000 +0900">
+    <title lang="ja">首都圏ニュース845</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215210000 +0900" stop="20261215220000 +0900">
+    <title lang="ja">ニュースウオッチ9</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215220000 +0900" stop="20261215224500 +0900">
+    <title lang="ja">【ドラマ10】有罪、とAIは告げた</title>
+    <sub-title lang="ja">＜終＞後編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215224500 +0900" stop="20261215230000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">（30）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215230000 +0900" stop="20261215233000 +0900">
+    <title lang="ja">名将たちの勝負メシ</title>
+    <sub-title lang="ja">フェリペ2世</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215233000 +0900" stop="20261215234000 +0900">
+    <title lang="ja">時論公論</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215234000 +0900" stop="20261215234500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261215234500 +0900" stop="20261216002900 +0900">
+    <title lang="ja">国際報道2026</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216002900 +0900" stop="20261216003000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216003000 +0900" stop="20261216011500 +0900">
+    <title lang="ja">おとな時間研究所</title>
+    <sub-title lang="ja">星空に癒されて</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216011500 +0900" stop="20261216014000 +0900">
+    <title lang="ja">きょうの料理</title>
+    <sub-title lang="ja">「はじめての手仕事」ぶりの甘酒みそ漬け</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216014000 +0900" stop="20261216020500 +0900">
+    <title lang="ja">NHK短歌</title>
+    <sub-title lang="ja">きょうの放課後 いつかの放課後</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216020500 +0900" stop="20261216021000 +0900">
+    <title lang="ja">にっぽんカメラアイ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216021000 +0900" stop="20261216023000 +0900">
+    <title lang="ja">しあわせ気分のドイツ語</title>
+    <sub-title lang="ja">（10）「がんばってね」と声をかける表現</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216023000 +0900" stop="20261216024000 +0900">
+    <title lang="ja">会話が続く！リアル旅英語</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216024000 +0900" stop="20261216024500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216024500 +0900" stop="20261216030000 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216030000 +0900" stop="20261216032500 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216032500 +0900" stop="20261216033000 +0900">
+    <title lang="ja">ウルトラ重機大図鑑</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216033000 +0900" stop="20261216034500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（57）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216034500 +0900" stop="20261216041200 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216041200 +0900" stop="20261216041500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216041500 +0900" stop="20261216050000 +0900">
+    <title lang="ja">アニマルドック</title>
+    <sub-title lang="ja">ゴリラ「霊長類最強」への進化</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216050000 +0900" stop="20261216051000 +0900">
+    <title lang="ja">テレビ体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216051000 +0900" stop="20261216052500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">見逃さないで！尿のSOS 尿が出ない！前立腺肥大症に注意</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216052500 +0900" stop="20261216055500 +0900">
+    <title lang="ja">明日から使える 百“家事”典</title>
+    <sub-title lang="ja">（2）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216055500 +0900" stop="20261216060000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216060000 +0900" stop="20261216070000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216070000 +0900" stop="20261216080000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216080000 +0900" stop="20261216081500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（58）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216081500 +0900" stop="20261216095400 +0900">
+    <title lang="ja">あさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216095400 +0900" stop="20261216095500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216095500 +0900" stop="20261216100000 +0900">
+    <title lang="ja">みんなの体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216100000 +0900" stop="20261216100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216100500 +0900" stop="20261216105000 +0900">
+    <title lang="ja">アニマルドック</title>
+    <sub-title lang="ja">ゴリラ「霊長類最強」への進化</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216105000 +0900" stop="20261216111700 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216111700 +0900" stop="20261216112000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216112000 +0900" stop="20261216115000 +0900">
+    <title lang="ja">名将たちの勝負メシ</title>
+    <sub-title lang="ja">フェリペ2世</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216115000 +0900" stop="20261216115500 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216115500 +0900" stop="20261216120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216120000 +0900" stop="20261216122000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216122000 +0900" stop="20261216122800 +0900">
+    <title lang="ja">みみより！解説</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216122800 +0900" stop="20261216123000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216123000 +0900" stop="20261216124500 +0900">
+    <title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title>
+    <sub-title lang="ja">（93）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216124500 +0900" stop="20261216130000 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（58）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216130000 +0900" stop="20261216130500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216130500 +0900" stop="20261216145000 +0900">
+    <title lang="ja">列島ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216145000 +0900" stop="20261216145500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216145500 +0900" stop="20261216150000 +0900">
+    <title lang="ja">名曲アルバム</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216150000 +0900" stop="20261216151000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216151000 +0900" stop="20261216152500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">見逃さないで！尿のSOS 尿が出ない！前立腺肥大症に注意</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216152500 +0900" stop="20261216154000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">（30）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216154000 +0900" stop="20261216155000 +0900">
+    <title lang="ja">視点・論点</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216155000 +0900" stop="20261216163500 +0900">
+    <title lang="ja">おとな時間研究所</title>
+    <sub-title lang="ja">星空に癒されて</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216163500 +0900" stop="20261216172000 +0900">
+    <title lang="ja">歴史探偵</title>
+    <sub-title lang="ja">「第九」と日本人 その数奇な運命</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216172000 +0900" stop="20261216173500 +0900">
+    <title lang="ja">いないいないばあっ！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216173500 +0900" stop="20261216175900 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216175900 +0900" stop="20261216180000 +0900">
+    <title lang="ja">SDGsのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216180000 +0900" stop="20261216181000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216181000 +0900" stop="20261216182500 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216182500 +0900" stop="20261216185500 +0900">
+    <title lang="ja">天才てれびくんgrow</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216185500 +0900" stop="20261216190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216190000 +0900" stop="20261216193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216193000 +0900" stop="20261216195700 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216195700 +0900" stop="20261216204300 +0900">
+    <title lang="ja">世界で開け！ひみつのドアーズ</title>
+    <sub-title lang="ja">モロッコ・寒天の原料 テングサ生産者に“ありがとう”</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216204300 +0900" stop="20261216204500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216204500 +0900" stop="20261216210000 +0900">
+    <title lang="ja">首都圏ニュース845</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216210000 +0900" stop="20261216220000 +0900">
+    <title lang="ja">ニュースウオッチ9</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216220000 +0900" stop="20261216224500 +0900">
+    <title lang="ja">歴史探偵</title>
+    <sub-title lang="ja">秀吉の朝鮮出兵</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216224500 +0900" stop="20261216230000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">（31）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216230000 +0900" stop="20261216233000 +0900">
+    <title lang="ja">未来予測反省会</title>
+    <sub-title lang="ja">＜終＞ 「農業は自動化する」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216233000 +0900" stop="20261216234000 +0900">
+    <title lang="ja">時論公論</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216234000 +0900" stop="20261216234500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261216234500 +0900" stop="20261217002900 +0900">
+    <title lang="ja">国際報道2026</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217002900 +0900" stop="20261217003000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217003000 +0900" stop="20261217011500 +0900">
+    <title lang="ja">チョイス＠病気になったとき</title>
+    <sub-title lang="ja">「尿路結石症 治療と再発予防」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217011500 +0900" stop="20261217014000 +0900">
+    <title lang="ja">きょうの料理</title>
+    <sub-title lang="ja">「おやつのじかん」レンジで簡単！ブッシュ・ド・ノエル</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217014000 +0900" stop="20261217020500 +0900">
+    <title lang="ja">NHK俳句</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217020500 +0900" stop="20261217021000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217021000 +0900" stop="20261217023000 +0900">
+    <title lang="ja">しあわせ気分のスペイン語</title>
+    <sub-title lang="ja">（10）馬とめぐる大自然</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217023000 +0900" stop="20261217024000 +0900">
+    <title lang="ja">会話が続く！リアル旅英語</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217024000 +0900" stop="20261217024500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217024500 +0900" stop="20261217030000 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217030000 +0900" stop="20261217032500 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217032500 +0900" stop="20261217033000 +0900">
+    <title lang="ja">ラーメンJAPAN 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217033000 +0900" stop="20261217034500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（58）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217034500 +0900" stop="20261217041200 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217041200 +0900" stop="20261217041500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217041500 +0900" stop="20261217050000 +0900">
+    <title lang="ja">世界で開け！ひみつのドアーズ</title>
+    <sub-title lang="ja">モロッコ・寒天の原料 テングサ生産者に“ありがとう”</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217050000 +0900" stop="20261217051000 +0900">
+    <title lang="ja">テレビ体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217051000 +0900" stop="20261217052500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">見逃さないで！尿のSOS 排尿時に痛い！それ膀胱（ぼうこう）炎かも？</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217052500 +0900" stop="20261217055500 +0900">
+    <title lang="ja">趣味どきっ！選 シェフの休日 しあわせごはん</title>
+    <sub-title lang="ja">（アンコール）（2）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217055500 +0900" stop="20261217060000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217060000 +0900" stop="20261217070000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217070000 +0900" stop="20261217080000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217080000 +0900" stop="20261217081500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（59）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217081500 +0900" stop="20261217095400 +0900">
+    <title lang="ja">あさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217095400 +0900" stop="20261217095500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217095500 +0900" stop="20261217100000 +0900">
+    <title lang="ja">みんなの体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217100000 +0900" stop="20261217100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217100500 +0900" stop="20261217105000 +0900">
+    <title lang="ja">世界で開け！ひみつのドアーズ</title>
+    <sub-title lang="ja">モロッコ・寒天の原料 テングサ生産者に“ありがとう”</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217105000 +0900" stop="20261217111700 +0900">
+    <title lang="ja">クローズアップ現代</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217111700 +0900" stop="20261217112000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217112000 +0900" stop="20261217115000 +0900">
+    <title lang="ja">未来予測反省会</title>
+    <sub-title lang="ja">＜終＞ 「農業は自動化する」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217115000 +0900" stop="20261217115500 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217115500 +0900" stop="20261217120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217120000 +0900" stop="20261217122000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217122000 +0900" stop="20261217122800 +0900">
+    <title lang="ja">みみより！解説</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217122800 +0900" stop="20261217123000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217123000 +0900" stop="20261217124500 +0900">
+    <title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title>
+    <sub-title lang="ja">（94）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217124500 +0900" stop="20261217130000 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（59）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217130000 +0900" stop="20261217130500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217130500 +0900" stop="20261217145000 +0900">
+    <title lang="ja">列島ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217145000 +0900" stop="20261217145500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217145500 +0900" stop="20261217150000 +0900">
+    <title lang="ja">名曲アルバム</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217150000 +0900" stop="20261217151000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217151000 +0900" stop="20261217152500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">見逃さないで！尿のSOS 排尿時に痛い！それ膀胱（ぼうこう）炎かも？</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217152500 +0900" stop="20261217154000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">（31）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217154000 +0900" stop="20261217155000 +0900">
+    <title lang="ja">視点・論点</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217155000 +0900" stop="20261217161500 +0900">
+    <title lang="ja">Dearにっぽん</title>
+    <sub-title lang="ja">描く、お母さんと私～熊本・人吉～</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217161500 +0900" stop="20261217164500 +0900">
+    <title lang="ja">サイエンスZERO</title>
+    <sub-title lang="ja">救急医療の切り札！？“人工血液”への挑戦</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217164500 +0900" stop="20261217165000 +0900">
+    <title lang="ja">JAPAN DELISH 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217165000 +0900" stop="20261217172000 +0900">
+    <title lang="ja">ギョギョッとサカナ★スター</title>
+    <sub-title lang="ja">イタチウオ</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217172000 +0900" stop="20261217173500 +0900">
+    <title lang="ja">いないいないばあっ！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217173500 +0900" stop="20261217175900 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217175900 +0900" stop="20261217180000 +0900">
+    <title lang="ja">SDGsのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217180000 +0900" stop="20261217181000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217181000 +0900" stop="20261217182500 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217182500 +0900" stop="20261217185500 +0900">
+    <title lang="ja">天才てれびくんgrow</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217185500 +0900" stop="20261217190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217190000 +0900" stop="20261217193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217193000 +0900" stop="20261217204300 +0900">
+    <title lang="ja">経済バックヤード</title>
+    <sub-title lang="ja">ソワソワ♪ワクワク！年末スペシャル</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217204300 +0900" stop="20261217204500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217204500 +0900" stop="20261217210000 +0900">
+    <title lang="ja">首都圏ニュース845</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217210000 +0900" stop="20261217220000 +0900">
+    <title lang="ja">ニュースウオッチ9</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217220000 +0900" stop="20261217224500 +0900">
+    <title lang="ja">SONGS</title>
+    <sub-title lang="ja">MISIA▽クリスマスメドレー▽紅白名場面＆ライブ舞台裏</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217224500 +0900" stop="20261217230000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">＜終＞（32）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217230000 +0900" stop="20261217233000 +0900">
+    <title lang="ja">所さん！事件ですよ</title>
+    <sub-title lang="ja">伊能忠敬界わいがトレンド！？令和の「歩く」新常識</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217233000 +0900" stop="20261217234000 +0900">
+    <title lang="ja">時論公論</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217234000 +0900" stop="20261217234500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261217234500 +0900" stop="20261218002900 +0900">
+    <title lang="ja">国際報道2026</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218002900 +0900" stop="20261218003000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218003000 +0900" stop="20261218010000 +0900">
+    <title lang="ja">芸能きわみ堂</title>
+    <sub-title lang="ja">あつまれ、雅楽の森</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218010000 +0900" stop="20261218010500 +0900">
+    <title lang="ja">まいにちスクスク</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218010500 +0900" stop="20261218011000 +0900">
+    <title lang="ja">まいにちスクスク</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218011000 +0900" stop="20261218011500 +0900">
+    <title lang="ja">浮世絵EDO-LIFE</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218011500 +0900" stop="20261218014000 +0900">
+    <title lang="ja">きょうの料理</title>
+    <sub-title lang="ja">「本田明子のあきっこない料理」たらのみぞれ煮</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218014000 +0900" stop="20261218021000 +0900">
+    <title lang="ja">将棋フォーカス</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218021000 +0900" stop="20261218024000 +0900">
+    <title lang="ja">Eテレであさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218024000 +0900" stop="20261218024500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218024500 +0900" stop="20261218030000 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218030000 +0900" stop="20261218032500 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218032500 +0900" stop="20261218033000 +0900">
+    <title lang="ja">ニッポン創世 神々の道をたどる 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218033000 +0900" stop="20261218034500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（59）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218034500 +0900" stop="20261218045800 +0900">
+    <title lang="ja">経済バックヤード</title>
+    <sub-title lang="ja">ソワソワ♪ワクワク！年末スペシャル</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218045800 +0900" stop="20261218050000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218050000 +0900" stop="20261218051000 +0900">
+    <title lang="ja">テレビ体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218051000 +0900" stop="20261218052500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">ニュース がん検診 最新情報！知って守る 自分の命</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218052500 +0900" stop="20261218055500 +0900">
+    <title lang="ja">Eテレであさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218055500 +0900" stop="20261218060000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218060000 +0900" stop="20261218070000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（6時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218070000 +0900" stop="20261218080000 +0900">
+    <title lang="ja">NHKニュース おはよう日本（7時台）</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218080000 +0900" stop="20261218081500 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（60）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218081500 +0900" stop="20261218095400 +0900">
+    <title lang="ja">あさイチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218095400 +0900" stop="20261218095500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218095500 +0900" stop="20261218100000 +0900">
+    <title lang="ja">みんなの体操</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218100000 +0900" stop="20261218100500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218100500 +0900" stop="20261218104800 +0900">
+    <title lang="ja">【土曜ドラマ】「眠狂四郎」</title>
+    <sub-title lang="ja">前編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218104800 +0900" stop="20261218105000 +0900">
+    <title lang="ja">ミニ番組</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218105000 +0900" stop="20261218105500 +0900">
+    <title lang="ja">JAPAN DELISH 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218105500 +0900" stop="20261218114000 +0900">
+    <title lang="ja">極上！鉄道ごはん旅</title>
+    <sub-title lang="ja">新潟の美味と豪華観光列車 編</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218114000 +0900" stop="20261218114500 +0900">
+    <title lang="ja">ウルトラ重機大図鑑</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218114500 +0900" stop="20261218115000 +0900">
+    <title lang="ja">no art, no life</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218115000 +0900" stop="20261218115500 +0900">
+    <title lang="ja">みんなのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218115500 +0900" stop="20261218120000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218120000 +0900" stop="20261218122000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218122000 +0900" stop="20261218122500 +0900">
+    <title lang="ja">ラーメンJAPAN 5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218122500 +0900" stop="20261218123000 +0900">
+    <title lang="ja">グレートネイチャー5min.</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218123000 +0900" stop="20261218124500 +0900">
+    <title lang="ja">連続テレビ小説・アンコール「ひよっこ」</title>
+    <sub-title lang="ja">（95）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218124500 +0900" stop="20261218130000 +0900">
+    <title lang="ja">連続テレビ小説「ブラッサム」</title>
+    <sub-title lang="ja">（60）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218130000 +0900" stop="20261218130500 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218130500 +0900" stop="20261218145000 +0900">
+    <title lang="ja">列島ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218145000 +0900" stop="20261218145500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218145500 +0900" stop="20261218150000 +0900">
+    <title lang="ja">名曲アルバム</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218150000 +0900" stop="20261218151000 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218151000 +0900" stop="20261218152500 +0900">
+    <title lang="ja">きょうの健康</title>
+    <sub-title lang="ja">ニュース がん検診 最新情報！知って守る 自分の命</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218152500 +0900" stop="20261218154000 +0900">
+    <title lang="ja">【夜ドラ】青の花 器の森</title>
+    <sub-title lang="ja">＜終＞（32）</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218154000 +0900" stop="20261218155000 +0900">
+    <title lang="ja">ミミクリーズ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218155000 +0900" stop="20261218163500 +0900">
+    <title lang="ja">チョイス＠病気になったとき</title>
+    <sub-title lang="ja">「尿路結石症 治療と再発予防」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218163500 +0900" stop="20261218170000 +0900">
+    <title lang="ja">探検ファクトリー</title>
+    <sub-title lang="ja">丈夫さと精度を徹底的に追及！東京・手帳工場</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218170000 +0900" stop="20261218171000 +0900">
+    <title lang="ja">ピタゴラスイッチ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218171000 +0900" stop="20261218172000 +0900">
+    <title lang="ja">あおきいろ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218172000 +0900" stop="20261218173500 +0900">
+    <title lang="ja">いないいないばあっ！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218173500 +0900" stop="20261218175900 +0900">
+    <title lang="ja">おかあさんといっしょ</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218175900 +0900" stop="20261218180000 +0900">
+    <title lang="ja">SDGsのうた</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218180000 +0900" stop="20261218181000 +0900">
+    <title lang="ja">ニュース</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218181000 +0900" stop="20261218182500 +0900">
+    <title lang="ja">みいつけた！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218182500 +0900" stop="20261218185500 +0900">
+    <title lang="ja">天才てれびくんgrow</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218185500 +0900" stop="20261218190000 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218190000 +0900" stop="20261218193000 +0900">
+    <title lang="ja">NHKニュース7</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218193000 +0900" stop="20261218195700 +0900">
+    <title lang="ja">首都圏情報 ネタドリ！</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218195700 +0900" stop="20261218204300 +0900">
+    <title lang="ja">チコちゃんに叱られる！</title>
+    <sub-title lang="ja">（アンコール）選▽カブトムシの謎▽胸やけの謎▽ラムネとサイダー</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218204300 +0900" stop="20261218204500 +0900">
+    <title lang="ja">ワールドウェザー</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218204500 +0900" stop="20261218210000 +0900">
+    <title lang="ja">首都圏ニュース845</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218210000 +0900" stop="20261218220000 +0900">
+    <title lang="ja">ニュースウオッチ9</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218220000 +0900" stop="20261218223000 +0900">
+    <title lang="ja">ドキュメント72時間</title>
+    <sub-title lang="ja">（アンコール）選 真冬の津軽の列車にて</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218223000 +0900" stop="20261218233000 +0900">
+    <title lang="ja">世界ふれあい街歩き</title>
+    <sub-title lang="ja">選「ルアンパバーン～ラオス～」</sub-title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218233000 +0900" stop="20261218234000 +0900">
+    <title lang="ja">時論公論</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218234000 +0900" stop="20261218234500 +0900">
+    <title lang="ja">ニュース・気象情報</title>
+  </programme>
+  <programme channel="NHKWorldPremium.jp@nhk_world_premium" start="20261218234500 +0900" stop="20261219002900 +0900">
+    <title lang="ja">国際報道2026</title>
+  </programme>
+</tv>
